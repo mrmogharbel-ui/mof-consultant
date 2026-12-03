@@ -2,8 +2,9 @@
 
 An independent reference on Lebanese Ministry of Finance laws: each mother law, the laws that amended it, and the Ministry's branch texts (decrees, minister's decisions, circulars, notices), with rates, deadlines and penalties.
 
-- **The website:** `https://<your-github-name>.github.io/mof-consultant/` (works on any phone or computer, no login).
+- **The website:** https://mrmogharbel-ui.github.io/mof-consultant/ (works on any phone or computer, no login).
 - **Kept current by a robot:** every morning GitHub runs `robot/watch.mjs`. It reads the Ministry of Finance pages listed in `data/watch.json` (the Arabic and English homepages, the Laws and Regulatory Texts pages for each tax) and two news feeds. Anything new appears on the site under "Latest from the Ministry", and the robot opens an **Issue** titled "New Ministry of Finance items", so the editors get an email.
+- **Right now** GitHub Actions is paused on the owner's account (billing lock), so a daily Claude task runs the same robot at 06:35 Beirut, adds new texts to the library and pushes the update. Once GitHub billing is fixed, the GitHub robot runs on its own as well.
 - **No accounts or keys needed.** "Ask Claude for a written opinion" copies a question pack (the question plus the closest library entries) and opens Claude; any Claude account works.
 
 This is not a Ministry of Finance website and not legal advice. Check the official text before acting.
