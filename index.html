@@ -1,0 +1,528 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Lebanon MoF Consultant</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Independent reference on Lebanese Ministry of Finance laws, their amendments and branch texts, updated daily by a robot that watches the Ministry's site.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Noto+Naskh+Arabic:wght@500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a professional's reference desk, calm, exact, dense where it matters
+   IDEA the Official Gazette register: each mother law a filed register, its amendments and branch texts entered by date
+   PICTURE the Ask desk with live library answers; in the Library, one time strip per law showing every amendment and branch text since 2017
+   COLOUR white ground, near-black ink, cedar green dominant, flag red marks amending laws
+   TYPE IBM Plex Sans 700 display + IBM Plex Sans text; IBM Plex Sans Arabic and Noto Naskh Arabic for Arabic
+   LAYOUT laptop: green title band with counts at right, tab row, Ask desk wide with a rail of deadlines and MoF news; phone: title, tabs, desk, rail below */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1310);--ink:light-dark(#0f1a15,#e4eee8);--mut:light-dark(#4b5b53,#9cb0a5);--line:light-dark(#dce5df,#23352c);--panel:light-dark(#f2f6f3,#111d18);--cedar:light-dark(#00704a,#3cc187);--band:light-dark(#00553a,#0d281d);--red:light-dark(#c8102e,#ff6b7c);--chip:light-dark(#e3f0e9,#16302a);--warn:light-dark(#8a5a00,#f0c062);--hl:light-dark(#fff4c2,#3a3313)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "IBM Plex Sans","IBM Plex Sans Arabic",system-ui,sans-serif;overflow-x:clip}
+.ar,[lang=ar]{font-family:"IBM Plex Sans Arabic","IBM Plex Sans",sans-serif}
+.naskh{font-family:"Noto Naskh Arabic","IBM Plex Sans Arabic",serif}
+a{color:var(--cedar)}
+.pad{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+header.band{background:var(--band);color:#fff;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 28px);padding-bottom:24px}
+.hgrid{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:end}
+h1{font-size:clamp(32px,4.4vw,48px);line-height:1.05;letter-spacing:-.02em;margin:0;font-weight:700}
+.sub{margin:10px 0 0;max-width:62ch;color:#d7ebe0;font-size:16px}
+.sub .naskh{font-size:19px;color:#fff}
+.counts{display:grid;grid-template-columns:repeat(4,auto);gap:4px 26px;text-align:left}
+.counts b{display:block;font-size:34px;line-height:1;font-weight:600;font-variant-numeric:tabular-nums}
+.counts span{font-size:13px;color:#cfe6da}
+.indep{margin-top:14px;font-size:13px;color:#cfe6da}
+nav.tabs{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+body::before{content:"";position:fixed;left:0;right:0;top:0;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:6}
+.tabrow{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
+.tabrow button{flex:none;appearance:none;border:0;background:none;color:var(--mut);font:600 15px/1 "IBM Plex Sans",sans-serif;padding:16px 14px 14px;border-bottom:3px solid transparent;cursor:pointer;white-space:nowrap;min-height:48px}
+.tabrow button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--cedar)}
+.tabrow button:hover{color:var(--ink)}
+.tabrow button:focus-visible{outline:2px solid var(--cedar);outline-offset:-2px}
+main{padding-block:24px 56px}
+h2{font-size:26px;line-height:1.15;letter-spacing:-.01em;margin:0 0 6px}
+h3{font-size:18px;margin:0 0 8px;line-height:1.25}
+.lead{color:var(--mut);margin:0 0 18px;max-width:72ch}
+.desk{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:28px;align-items:start}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px}
+label.lbl{font-weight:600;font-size:15px;display:block;margin-bottom:8px}
+textarea,input[type=search],select{font:16px/1.45 "IBM Plex Sans","IBM Plex Sans Arabic",sans-serif;color:var(--ink);background:var(--bg);border:1px solid color-mix(in srgb,var(--ink) 30%,transparent);border-radius:8px;padding:12px 14px;width:100%}
+textarea{min-height:96px;resize:vertical}
+textarea:focus,input:focus,select:focus{outline:2px solid var(--cedar);outline-offset:1px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:12px}
+.btn{appearance:none;border:1px solid var(--cedar);background:var(--cedar);color:light-dark(#fff,#062016);font:600 15px/1 "IBM Plex Sans",sans-serif;padding:13px 18px;border-radius:8px;cursor:pointer;min-height:44px;text-decoration:none;display:inline-flex;align-items:center;gap:8px}
+.btn.ghost{background:transparent;color:var(--cedar)}
+.btn:hover{filter:brightness(1.08)}
+.btn:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.btn[disabled]{opacity:.5;cursor:default}
+.row select{width:auto;min-height:44px;padding:8px 12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chip{appearance:none;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:14px/1.3 "IBM Plex Sans","IBM Plex Sans Arabic",sans-serif;padding:9px 12px;border-radius:999px;cursor:pointer;text-align:start}
+.chip:hover,.chip[aria-pressed=true]{border-color:var(--cedar);background:var(--chip)}
+.answer{margin-top:22px}
+.answer h3 .n{color:var(--mut);font-weight:500;font-size:15px}
+.hit{border-top:1px solid var(--line);padding:14px 0;display:grid;grid-template-columns:118px minmax(0,1fr);gap:4px 16px}
+.hit:first-of-type{border-top:0}
+.hit .when{font-variant-numeric:tabular-nums;font-weight:600;font-size:15px}
+.hit .law{font-size:13px;color:var(--mut)}
+.hit .ref{font-weight:600}
+.hit p{margin:2px 0 4px}
+.tag{display:inline-block;font-size:12.5px;font-weight:600;padding:2px 8px;border-radius:5px;margin-right:6px;vertical-align:1px;white-space:nowrap}
+.t-law{background:color-mix(in srgb,var(--red) 14%,transparent);color:var(--red)}
+.t-decree{background:color-mix(in srgb,var(--ink) 10%,transparent);color:var(--ink)}
+.t-decision{background:var(--chip);color:var(--cedar)}
+.t-notice{background:transparent;color:var(--mut);border:1px solid var(--line)}
+.t-draft{background:transparent;color:var(--warn);border:1px dashed var(--warn)}
+.src{font-size:13px;color:var(--mut)}
+.src a{margin-right:6px}
+.base{color:var(--warn)}
+.handoff{margin-top:22px;border-left:4px solid var(--cedar);padding:14px 16px;background:var(--panel);border-radius:0 8px 8px 0}
+.handoff p{margin:0 0 8px}
+.live{white-space:normal;margin-top:14px}
+.live h4{font-size:16px;margin:14px 0 4px}
+.live ul{margin:4px 0;padding-left:20px}
+.note{font-size:14px;color:var(--mut)}
+.rail{display:grid;gap:18px}
+.rail h3{display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.rail h3 small{font-weight:500;color:var(--mut);font-size:13px}
+.due{display:grid;grid-template-columns:64px minmax(0,1fr);gap:2px 12px;padding:10px 0;border-top:1px solid var(--line)}
+.due:first-of-type{border-top:0;padding-top:2px}
+.due .d{font-weight:700;font-size:20px;line-height:1.05;font-variant-numeric:tabular-nums}
+.due .d small{display:block;font-size:13px;font-weight:500;color:var(--mut)}
+.due .w{font-size:14.5px}
+.due .b{font-size:13px;color:var(--mut)}
+.feed{list-style:none;margin:0;padding:0}
+.feed li{padding:10px 0;border-top:1px solid var(--line);font-size:14.5px}
+.feed li:first-child{border-top:0;padding-top:2px}
+.feed .meta{font-size:13px;color:var(--mut);display:block;margin-bottom:2px}
+.newdot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--red);margin-right:6px;vertical-align:1px}
+.tools{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center;margin-bottom:10px}
+.axis{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:20px;position:sticky;top:calc(env(safe-area-inset-top,0px) + 49px);background:var(--bg);z-index:3;padding:8px 0 4px;border-bottom:1px solid var(--line)}
+.axis .scale{position:relative;height:20px}
+.axis .scale span{position:absolute;transform:translateX(-50%);font-size:13px;color:var(--mut);font-variant-numeric:tabular-nums}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:var(--mut);margin:12px 0 2px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:0}
+.lawrow{border-bottom:1px solid var(--line);padding:18px 0}
+.lawhead{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:20px;align-items:center}
+.lawhead .area{font-size:13px;color:var(--cedar);font-weight:600}
+.lawhead h3{margin:2px 0}
+.lawhead .arname{font-size:18px;color:var(--ink);margin:0}
+.lawhead .refl{font-size:14px;color:var(--mut)}
+.strip{position:relative;height:56px;border-radius:6px;background:linear-gradient(to right,color-mix(in srgb,var(--ink) 5%,transparent) 0 14%,transparent 14%)}
+.strip .tick{position:absolute;top:0;bottom:0;width:1px;background:var(--line)}
+.strip .sep{position:absolute;top:0;bottom:0;left:14%;width:1px;background:color-mix(in srgb,var(--ink) 25%,transparent)}
+.strip .bl{position:absolute;left:1%;bottom:2px;font-size:12.5px;color:var(--mut)}
+.dot{position:absolute;width:13px;height:13px;margin-left:-6.5px;border-radius:50%;border:2px solid var(--bg);padding:0;cursor:pointer}
+.dot:focus-visible{outline:2px solid var(--ink);outline-offset:1px}
+.d-law{background:var(--red)}
+.d-decree{background:var(--ink)}
+.d-decision{background:var(--cedar)}
+.d-notice{background:var(--bg);border:2px solid var(--mut)}
+.d-draft{background:var(--bg);border:2px dashed var(--warn)}
+.d-base{background:var(--ink);border-radius:2px;width:12px;height:12px}
+.lawbody{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:20px;margin-top:10px}
+.lawbody .gist{font-size:15px;margin:0}
+.arts{margin:8px 0 0;padding-left:18px;font-size:14px;color:var(--mut)}
+.lawbody .acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.lawbody .acts .btn{padding:9px 12px;min-height:40px;font-size:14px}
+.latest{display:grid;gap:8px;margin-bottom:6px}
+.lt{display:grid;grid-template-columns:120px minmax(0,1fr);gap:12px;font-size:14.5px;padding-bottom:8px;border-bottom:1px dashed var(--line)}
+.lt .nw{font-variant-numeric:tabular-nums;font-weight:600;white-space:nowrap}
+details.branches>summary{cursor:pointer;font-weight:600;font-size:15px;padding:6px 0;color:var(--cedar)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th,td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid var(--line)}
+th{font-size:13px;color:var(--mut);font-weight:600}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+td.nw{white-space:nowrap;font-variant-numeric:tabular-nums}
+tr.flash td{background:var(--hl);transition:background 1.2s}
+.month{display:grid;grid-template-columns:200px minmax(0,1fr);gap:20px;border-top:2px solid var(--ink);padding:16px 0 8px}
+.month>h3{font-size:24px;line-height:1.1;margin:0}
+.month>h3 small{display:block;font-size:14px;color:var(--mut);font-weight:500;margin-top:4px}
+.tl{display:grid;grid-template-columns:90px minmax(0,1fr);gap:4px 16px;padding:10px 0;border-top:1px solid var(--line)}
+.tl:first-child{border-top:0;padding-top:0}
+.tl .day{font-weight:600;font-variant-numeric:tabular-nums}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+.section{margin-top:34px}
+.pill{display:inline-block;font-size:12.5px;padding:2px 8px;border-radius:999px;font-weight:600;white-space:nowrap}
+.p-open{background:var(--chip);color:var(--cedar)}
+.p-past{background:color-mix(in srgb,var(--ink) 8%,transparent);color:var(--mut)}
+ol.steps{margin:0;padding:0;list-style:none;counter-reset:s}
+ol.steps li{display:grid;grid-template-columns:64px minmax(0,1fr);gap:4px 16px;padding:12px 0;border-top:1px solid var(--line)}
+ol.steps li:first-child{border-top:0}
+ol.steps .tm{font-variant-numeric:tabular-nums;color:var(--mut);font-weight:600}
+ul.plain{margin:0;padding-left:20px}
+ul.plain li{margin:6px 0}
+ol.srcs{margin:0;padding-left:28px;font-size:14.5px}
+ol.srcs li{margin:6px 0}
+.how{font-size:12.5px;color:var(--mut);margin-left:6px}
+footer{border-top:1px solid var(--line);padding-block:22px 34px;color:var(--mut);font-size:14px}
+.loading{padding:40px 0;color:var(--mut)}
+.err{color:var(--red)}
+@media (max-width:980px){.desk{grid-template-columns:minmax(0,1fr)}.rail{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media (max-width:900px){.axis{display:none}.lawhead,.lawbody{grid-template-columns:minmax(0,1fr)}.strip .ylab{display:block}.grid2{grid-template-columns:minmax(0,1fr)}}
+@media (min-width:901px){.strip .ylab{display:none}}
+.strip .ylab{position:absolute;bottom:1px;transform:translateX(-50%);font-size:12px;color:var(--mut)}
+@media (max-width:720px){.hgrid{grid-template-columns:minmax(0,1fr)}.counts{grid-template-columns:repeat(4,minmax(0,1fr));gap:4px 12px}.counts b{font-size:26px}.rail{grid-template-columns:minmax(0,1fr)}.month{grid-template-columns:minmax(0,1fr);gap:8px}}
+@media (max-width:600px){.lt{grid-template-columns:minmax(0,1fr);gap:2px}table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0}.stack td::before{content:attr(data-l);color:var(--mut);font-weight:600;flex:none}.stack td>span{text-align:right}.hit{grid-template-columns:minmax(0,1fr)}.tl{grid-template-columns:minmax(0,1fr)}.strip .ylab.minor{display:none}}
+@media (prefers-reduced-motion:reduce){tr.flash td{transition:none}}
+</style>
+</head>
+<body>
+<header class="band pad">
+ <div class="wrap hgrid">
+  <div>
+   <h1>Lebanon MoF Consultant</h1>
+   <p class="sub">An expert-auditor desk for Ministry of Finance laws, their amendments and branch texts. <span class="naskh" lang="ar" dir="rtl">المستشار في قوانين وزارة المالية</span></p>
+   <p class="indep">Independent tool built from public sources. Not a Ministry of Finance website, and not legal advice.</p>
+  </div>
+  <div class="counts" id="counts" aria-label="Library size"></div>
+ </div>
+</header>
+<nav class="tabs pad" aria-label="Sections">
+ <div class="wrap tabrow" role="tablist">
+  <button role="tab" id="t-ask" aria-controls="p-ask" aria-selected="true">Ask the auditor</button>
+  <button role="tab" id="t-library" aria-controls="p-library" aria-selected="false">Law library</button>
+  <button role="tab" id="t-timeline" aria-controls="p-timeline" aria-selected="false">2026 timeline</button>
+  <button role="tab" id="t-rates" aria-controls="p-rates" aria-selected="false">Rates and deadlines</button>
+  <button role="tab" id="t-how" aria-controls="p-how" aria-selected="false">How it is kept current</button>
+ </div>
+</nav>
+<main class="pad">
+ <div class="wrap">
+  <div id="boot" class="loading">Loading the library…</div>
+
+  <section id="p-ask" role="tabpanel" aria-labelledby="t-ask" hidden>
+   <div class="desk">
+    <div>
+     <h2>Ask the auditor</h2>
+     <p class="lead">Type a question in English or Arabic. The desk answers at once from the library, with the law, the amending texts and the Ministry's branch decisions. For a written opinion, send the question pack to Claude.</p>
+     <div class="card">
+      <label class="lbl" for="q">Your question</label>
+      <textarea id="q" dir="auto" placeholder="e.g. What changed in input VAT in the 2026 Budget Law?"></textarea>
+      <div class="row">
+       <button class="btn" id="askBtn" type="button">Find in the law</button>
+       <button class="btn ghost" id="packBtn" type="button">Ask Claude for a written opinion</button>
+       <select id="lang" aria-label="Answer language"><option value="">Answer in my language</option><option value="en">Answer in English</option><option value="ar">أجب بالعربية</option></select>
+      </div>
+      <div class="chips" id="suggest" aria-label="Example questions"></div>
+     </div>
+     <div class="answer" id="answer" aria-live="polite"></div>
+     <div id="handoff"></div>
+    </div>
+    <aside class="rail" aria-label="Deadlines and news">
+     <div class="card"><h3>Coming up <small id="todayLbl"></small></h3><div id="upcoming"></div></div>
+     <div class="card"><h3>Latest from the Ministry <small id="robotLbl"></small></h3><ul class="feed" id="feed"></ul><p class="note" style="margin:10px 0 0">A robot reads the Ministry's lists every morning and adds anything new here.</p></div>
+    </aside>
+   </div>
+  </section>
+
+  <section id="p-library" role="tabpanel" aria-labelledby="t-library" hidden>
+   <h2>Law library</h2>
+   <p class="lead">Each mother law with every amending law and branch text we have, filed by date. Square: the original law. Dots: what came after it. Click a dot to open the entry.</p>
+   <div class="tools"><input type="search" id="libq" placeholder="Search laws, decisions, numbers, Arabic or English" aria-label="Search the library" dir="auto"><button class="btn ghost" id="openAll" type="button">Open all</button></div>
+   <div class="chips" id="areas" aria-label="Filter by area"></div>
+   <div class="legend"><span><i class="d-law"></i>Amending law</span><span><i class="d-decree"></i>Decree</span><span><i class="d-decision"></i>Minister's decision</span><span><i class="d-notice" style="border:2px solid var(--mut)"></i>Notice, memo, circular</span><span><i class="d-draft" style="border:2px dashed var(--warn)"></i>Draft</span></div>
+   <div class="axis" aria-hidden="true"><div></div><div class="scale" id="scale"></div></div>
+   <div id="laws"></div>
+  </section>
+
+  <section id="p-timeline" role="tabpanel" aria-labelledby="t-timeline" hidden>
+   <h2>What changed in 2026</h2>
+   <p class="lead" id="tlLead"></p>
+   <div id="tl"></div>
+  </section>
+
+  <section id="p-rates" role="tabpanel" aria-labelledby="t-rates" hidden>
+   <h2>Rates and deadlines</h2>
+   <p class="lead">Current rates with their legal basis, the deadlines moved by the 2026 suspension law, and the penalty tables. Lebanon extends deadlines often: check the Ministry's latest notice before telling a client a date.</p>
+   <div class="grid2">
+    <div><h3>Key rates</h3><div class="scroll"><table class="stack" id="rateT"></table></div></div>
+    <div><h3>Deadlines moved in 2026</h3><div class="scroll"><table class="stack" id="dlT"></table></div></div>
+   </div>
+   <div class="grid2 section">
+    <div><h3>Beneficial-owner penalties</h3><p class="note" id="uboNote"></p><div class="scroll"><table id="uboT"></table></div></div>
+    <div><h3>Penalty reductions until 30/12/2026</h3><p class="note" id="redNote"></p><div class="scroll"><table class="stack" id="redT"></table></div></div>
+   </div>
+   <div class="section"><h3>Related, not Ministry of Finance</h3><div class="scroll"><table class="stack" id="relT"></table></div></div>
+  </section>
+
+  <section id="p-how" role="tabpanel" aria-labelledby="t-how" hidden>
+   <h2>How it is kept current</h2>
+   <p class="lead">The site lives on GitHub. A robot reads the Ministry of Finance pages every morning, records anything new and opens an alert for the editors, who add it to the library. Below: the robot's last run, how this library was built, what was checked, and every source.</p>
+   <div class="grid2">
+    <div><h3>Robot: last run</h3><p class="note" id="robotRun"></p><div class="scroll"><table class="stack" id="robotT"></table></div></div>
+    <div><h3>Add a new law or decision</h3>
+     <ol class="plain" style="padding-left:20px">
+      <li>Open the alert the robot raised (GitHub, Issues tab), or the item in "Latest from the Ministry".</li>
+      <li>Read the Ministry's document from its link.</li>
+      <li>On GitHub, open <code>data/laws.json</code>, press the pencil, and copy an existing entry under the right mother law. Change the type, number, date, what it does and the link.</li>
+      <li>Press "Commit changes". The site updates itself in about a minute.</li>
+     </ol>
+     <p class="note">The README file in the repository explains each field.</p>
+    </div>
+   </div>
+   <div class="grid2 section">
+    <div><h3>How this library was built</h3><ol class="steps" id="steps"></ol></div>
+    <div><h3>Checks and open points</h3><ul class="plain" id="checks"></ul><h3 style="margin-top:18px">Not inside yet</h3><ul class="plain" id="notin"></ul></div>
+   </div>
+   <div class="section"><h3>Sources</h3><p class="note">MoF = read on the Ministry's own site. Read = read in full. Excerpt = taken from a search excerpt of the page.</p><ol class="srcs" id="srcs"></ol></div>
+  </section>
+ </div>
+</main>
+<footer class="pad"><div class="wrap">Built by Mohammad Mogharbel with Claude. Library as of <span id="asof"></span>. A reference tool from public sources: check the official text before acting. Official sources: <a href="https://www.finance.gov.lb/ar-lb/">finance.gov.lb</a> · <a href="https://eservices.finance.gov.lb/Tax_SearchEngine.aspx">MoF tax legislation search</a>.</div></footer>
+<script>
+{
+const $=(s,r=document)=>r.querySelector(s);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const MON=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+const MONL=["January","February","March","April","May","June","July","August","September","October","November","December"];
+const TYPE={law:"Amending law",decree:"Decree",decision:"Minister's decision",notice:"Notice or memo",draft:"Draft"};
+const fd=d=>{if(!d)return"";const p=d.split("-");if(p.length===3)return(+p[2])+" "+MON[+p[1]-1]+" "+p[0];if(p.length===2)return MON[+p[1]-1]+" "+p[0];return p[0]};
+const isAr=s=>/[؀-ۿ]/.test(s);
+let D={},SRC={},SIDX={},ALL=[];
+
+async function getJSON(f){const r=await fetch(f,{cache:"no-cache"});if(!r.ok)throw new Error(f+" "+r.status);return r.json()}
+async function load(){
+ try{
+  const [laws,sources,ref,work]=await Promise.all(["data/laws.json","data/sources.json","data/reference.json","data/worklog.json"].map(getJSON));
+  const [upd,rst]=await Promise.all(["data/updates.json","data/robot-status.json"].map(f=>getJSON(f).catch(()=>null)));
+  D={laws:laws.laws,asOf:laws.asOf,sources:sources.sources,ref,work,upd:upd||{items:[]},rst};
+ }catch(e){$("#boot").innerHTML='<p class="err">The library files could not be loaded. Open the site from its web address (not as a file on disk). '+esc(e.message)+'</p>';return}
+ D.sources.forEach((s,i)=>{SRC[s.id]=s;SIDX[s.id]=i+1});
+ ALL=[];D.laws.forEach(L=>L.branches.forEach((b,i)=>ALL.push({L,b,i})));
+ $("#boot").remove();
+ renderCounts();renderAsk();renderLibrary();renderTimeline();renderRates();renderHow();
+ $("#asof").textContent=fd(D.asOf);
+ route();
+}
+
+function srcLinks(ids){
+ if(!ids||!ids.length)return '<span class="base">Base reference: check the text</span>';
+ return ids.map(id=>SRC[id]?`<a href="${esc(SRC[id].url)}" target="_blank" rel="noopener" title="${esc(SRC[id].title)}">[${SIDX[id]}]</a>`:"").join("");
+}
+function tag(t){return `<span class="tag t-${t}">${esc(TYPE[t]||t)}</span>`}
+
+function renderCounts(){
+ const mothers=D.laws.filter(l=>l.date).length;
+ const amend=new Set(ALL.filter(x=>x.b.type==="law").map(x=>x.b.ref.split(" (")[0].split(",")[0])).size;
+ const branch=ALL.filter(x=>x.b.type!=="law").length;
+ $("#counts").innerHTML=[[mothers,"mother laws"],[amend,"amending laws"],[branch,"branch texts"],[D.sources.length,"sources"]].map(([n,l])=>`<div><b>${n}</b><span>${l}</span></div>`).join("");
+}
+
+/* ---------- search ---------- */
+const norm=s=>String(s||"").toLowerCase().replace(/[ً-ْـ]/g,"").replace(/[إأآا]/g,"ا").replace(/ى/g,"ي").replace(/ة/g,"ه").replace(/ؤ/g,"و").replace(/ئ/g,"ي");
+const SYN=[["vat","value added","القيمه المضافه","tva"],["stamp","طابع","g20","غ20"],["salary","salaries","wage","wages","payroll","رواتب","اجور","r10","ر10","r8"],["inheritance","estate","gift","transfer fee","انتقال","تركات","هبات","ارث"],["penalty","penalties","fine","fines","غرامه","غرامات"],["deadline","deadlines","extension","extended","مهله","مهل","تمديد"],["beneficial","ubo","beneficial owner","صاحب الحق الاقتصادي","م18","m18"],["built property","property tax","rental","الاملاك المبنيه","ك21","k21"],["customs","import","imports","imported","جمارك","استيراد"],["budget","موازنه"],["sayrafa","صيرفه"],["non-resident","non resident","nonresident","غير المقيمين","41-42"],["revaluation","revalue","اعاده تقييم","330"],["income tax","profit","profits","ضريبه الدخل","ارباح"],["dividend","dividends","distribution"],["interest","فوائد"],["real estate","land","land registry","عقار","عقاري","السجل العقاري"],["bearer","حامله","shares","اسهم"],["refund","refunds","استرداد"],["exchange rate","sayrafa rate","89,500","سعر الصرف"],["war","israeli","attacks","اعتداءات","donations","هبات"]];
+const STOP=new Set("the a an of and or to in on for is are was what which how do does did we our my i it this that with by be can from at as about any there their his her ما هل في من على عن الى إلى او أو و ثم هذا هذه التي الذي ان أن كيف ماذا".split(" "));
+function terms(q){
+ const nq=norm(q);
+ const toks=nq.split(/[^0-9a-z؀-ۿ\/\-.%]+/).filter(t=>t.length>1&&!STOP.has(t));
+ const set=new Map();toks.forEach(t=>set.set(t,/\d/.test(t)?4:1));
+ SYN.forEach(g=>{if(g.some(w=>nq.includes(norm(w))))g.forEach(w=>{const n=norm(w);if(!set.has(n))set.set(n,n.includes(" ")?2:1.5)})});
+ return [...set.entries()];
+}
+function textOf(L,b){return norm([L.en,L.ar,L.area,L.ref,b?b.ref:"",b?b.gist:L.gist,b?b.type:"",b?b.date:"",b?(b.dateLabel||""):""].join(" "))}
+function search(q,limit=8){
+ const T=terms(q);if(!T.length)return[];
+ const scored=ALL.map(x=>{const tx=textOf(x.L,x.b);let s=0,hits=0;T.forEach(([t,w])=>{if(tx.includes(t)){s+=w;hits++}});if(hits>1)s*=1+0.25*(hits-1);if(x.b.date&&x.b.date>="2026")s*=1.12;return{...x,s}}).filter(x=>x.s>0);
+ scored.sort((a,b)=>b.s-a.s||(b.b.date||"").localeCompare(a.b.date||""));
+ return scored.slice(0,limit);
+}
+
+/* ---------- Ask ---------- */
+const SUGG=["What changed in input VAT in the 2026 Budget Law?","Which deadlines did Law 46/2026 move?","Explain the Sayrafa 17% tax and its decisions","ما هي غرامات عدم التصريح عن صاحب الحق الاقتصادي؟","How are USD salaries converted for salary tax?","Inheritance exemptions after the 2026 Budget","Penalty reductions available before 30/12/2026"];
+const EXAMPLE="A client imported goods in October 2026 but never filed its 2023 income tax return. What applies at customs?";
+function renderAsk(){
+ $("#suggest").innerHTML=SUGG.map(s=>`<button class="chip" type="button" dir="auto">${esc(s)}</button>`).join("");
+ $("#suggest").addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;$("#q").value=b.textContent;answer()});
+ $("#askBtn").addEventListener("click",answer);
+ $("#packBtn").addEventListener("click",handoff);
+ $("#q").addEventListener("keydown",e=>{if(e.key==="Enter"&&(e.ctrlKey||e.metaKey)){e.preventDefault();answer()}});
+ let draft="";try{draft=localStorage.getItem("mofc-q")||""}catch(e){}
+ $("#q").value=draft||EXAMPLE;
+ answer();
+ renderUpcoming();renderFeed();
+}
+function answer(){
+ const q=$("#q").value.trim();try{localStorage.setItem("mofc-q",q)}catch(e){}
+ $("#handoff").innerHTML="";
+ if(!q){$("#answer").innerHTML="";return}
+ const hits=search(q,8);
+ if(!hits.length){$("#answer").innerHTML=`<h3>Nothing in the library matches yet</h3><p class="note">Try other words (Arabic or English), a decision number such as 642/1, or ask Claude for a written opinion. The Ministry's own search: <a href="https://eservices.finance.gov.lb/Tax_SearchEngine.aspx" target="_blank" rel="noopener">tax legislation search</a>.</p>`;return}
+ $("#answer").innerHTML=`<h3>From the library <span class="n">· ${hits.length} closest entries, newest rules first where equal</span></h3>`+hits.map(h=>{
+  const b=h.b,L=h.L;return `<div class="hit"><div><div class="when">${esc(b.dateLabel||fd(b.date))}</div>${tag(b.type)}</div><div><div class="law">${esc(L.en)} · ${esc(L.ref)}</div><div class="ref" dir="auto">${esc(b.ref)}</div><p dir="auto">${esc(b.gist)}</p><div class="src">${b.link?`<a href="${esc(b.link)}" target="_blank" rel="noopener">Ministry document</a>`:""}${srcLinks(b.sources)} · <a href="#library" data-open="${esc(L.id)}:${h.i}">Show in library</a></div></div></div>`}).join("");
+}
+document.addEventListener("click",e=>{const a=e.target.closest("[data-open]");if(!a)return;e.preventDefault();const[id,i]=a.dataset.open.split(":");go("library");openBranch(id,+i)});
+
+const RULES=`You are a senior tax auditor of the Lebanese Ministry of Finance (مراقب ضرائب أول), acting as a consultant to an auditor at a Lebanese audit firm. You know the mother laws, every amending law and their branch texts (decrees, minister's decisions, circulars, notices).
+Answer rules:
+1. Start with the direct answer in 2-4 sentences.
+2. Then these headings: Legal basis (mother law and article) / Amendments / Branch texts (number and date) / Auditor's view (risks, documents, penalties) / Check before acting.
+3. Use only numbers and dates from the LIBRARY EXTRACT below or ones you are certain of; mark anything else "(general knowledge, verify)". Never invent a decision number or date. If the extract lacks something, say so and point to finance.gov.lb, the Official Gazette or the MoF tax legislation search.
+4. Lebanese deadlines and rates move often; say when something may have changed after the library date.
+5. Show calculations step by step. Be short and practical. End with: Draft for review, not a legal opinion.`;
+function packText(q,lang,n){
+ const hits=search(q,n);
+ const lines=hits.map(h=>`- ${h.L.en} (${h.L.ref}${h.L.date?", "+fd(h.L.date):""}) > ${TYPE[h.b.type]}: ${h.b.ref}, ${h.b.dateLabel||fd(h.b.date)}: ${h.b.gist}${h.b.link?" ["+h.b.link+"]":""}`);
+ const up=D.ref.upcoming.map(u=>`- ${fd(u.date)}: ${u.what} (${u.basis})`);
+ const ln=lang==="ar"?"\nأجب باللغة العربية.":lang==="en"?"\nAnswer in English.":"";
+ return `${RULES}\n\nQUESTION:\n${q}${ln}\n\nLIBRARY EXTRACT (Lebanon MoF Consultant, as of ${fd(D.asOf)}):\n${lines.join("\n")||"- (no close match in the library)"}\n\nUPCOMING DATES:\n${up.join("\n")}`;
+}
+async function handoff(){
+ const q=$("#q").value.trim();if(!q){$("#q").focus();return}
+ const lang=$("#lang").value;
+ const full=packText(q,lang,12);
+ let copied=false;try{await navigator.clipboard.writeText(full);copied=true}catch(e){}
+ let short=full;let n=12;while(encodeURIComponent(short).length>12000&&n>2){n-=2;short=packText(q,lang,n)}
+ const url=encodeURIComponent(short).length<=12000?"https://claude.ai/new?q="+encodeURIComponent(short):"https://claude.ai/new";
+ $("#handoff").innerHTML=`<div class="handoff"><p><b>Question pack ready.</b> ${copied?"It is copied to your clipboard.":"Copy it from the box below."} It holds your question, the auditor's rules and the ${Math.min(12,search(q,12).length)} closest library entries.</p><div class="row" style="margin-top:6px"><a class="btn" href="${esc(url)}" target="_blank" rel="noopener">Open Claude with the question</a>${copied?"":'<button class="btn ghost" id="cp2" type="button">Copy</button>'}</div><p class="note" style="margin-top:10px">If Claude opens with an empty box, paste (Ctrl+V). Any Claude account works; nothing is sent from this site.</p><details style="margin-top:8px"><summary class="note" style="cursor:pointer">See the question pack</summary><textarea readonly style="min-height:180px;margin-top:8px;font-size:14px" id="packBox" dir="auto">${esc(full)}</textarea></details><div id="liveBox"></div></div>`;
+ const cp=$("#cp2");if(cp)cp.addEventListener("click",async()=>{try{await navigator.clipboard.writeText(full);cp.textContent="Copied"}catch(e){$("#packBox").select()}});
+ liveOffer(full);
+}
+/* When opened inside the Claude app as an artifact, answer right here. On the web this stays hidden. */
+let sampleP=null;
+function liveOffer(prompt){
+ if(!window.claude||typeof window.claude.use!=="function")return;
+ sampleP=sampleP||window.claude.use("sample").catch(()=>null);
+ sampleP.then(sample=>{
+  if(!sample)return;const box=$("#liveBox");if(!box)return;
+  box.innerHTML='<div class="row"><button class="btn ghost" id="liveBtn" type="button">Answer here with Claude</button></div><div class="live" id="liveOut" dir="auto"></div>';
+  $("#liveBtn").addEventListener("click",async()=>{
+   const btn=$("#liveBtn"),out=$("#liveOut");btn.disabled=true;out.textContent="Thinking…";
+   try{await sample(prompt,{cache:false,onText:({text})=>{out.innerHTML=md(text)}})}
+   catch(e){out.textContent=e&&e.code==="not_granted"?"Claude was not allowed for this page.":(e&&e.text)||"Claude could not answer just now. Use the button above instead."}
+   finally{btn.disabled=false}
+  });
+ });
+}
+function md(t){
+ const L=esc(t).split("\n");let h="",ul=false;
+ const inl=s=>s.replace(/\*\*(.+?)\*\*/g,"<b>$1</b>");
+ for(const raw of L){const l=raw.trim();
+  if(/^#{1,4}\s/.test(l)){if(ul){h+="</ul>";ul=false}h+="<h4>"+inl(l.replace(/^#+\s/,""))+"</h4>"}
+  else if(/^([-*•]|\d+[.)])\s/.test(l)){if(!ul){h+="<ul>";ul=true}h+="<li>"+inl(l.replace(/^([-*•]|\d+[.)])\s/,""))+"</li>"}
+  else if(!l){if(ul){h+="</ul>";ul=false}}
+  else{if(ul){h+="</ul>";ul=false}h+="<p>"+inl(l)+"</p>"}}
+ return h+(ul?"</ul>":"");
+}
+function renderUpcoming(){
+ const now=new Date();now.setHours(0,0,0,0);
+ $("#todayLbl").textContent="from "+now.getDate()+" "+MON[now.getMonth()]+" "+now.getFullYear();
+ const list=D.ref.upcoming.map(u=>({...u,dt:new Date(u.date+"T00:00:00")})).filter(u=>u.dt>=now).slice(0,6);
+ $("#upcoming").innerHTML=list.length?list.map(u=>{const days=Math.round((u.dt-now)/864e5);return `<div class="due"><div class="d">${u.dt.getDate()}<small>${MON[u.dt.getMonth()]} ${u.dt.getFullYear()}</small></div><div><div class="w">${esc(u.what)}</div><div class="b">${days===0?"Today":days===1?"Tomorrow":"In "+days+" days"} · ${esc(u.basis)}${u.base?" · base date, watch for extensions":""}${u.link?` · <a href="${esc(u.link)}" target="_blank" rel="noopener">MoF</a>`:""}</div></div></div>`}).join(""):'<p class="note">No dates on file after today. Check the Ministry\'s latest notices.</p>';
+}
+function renderFeed(){
+ const it=(D.upd.items||[]).slice(0,7);
+ const last=D.upd.lastRun?new Date(D.upd.lastRun):null;
+ $("#robotLbl").textContent=last?"robot ran "+last.getDate()+" "+MON[last.getMonth()]:"";
+ $("#feed").innerHTML=it.length?it.map(x=>`<li>${x.status==="new"?'<span class="newdot" title="New, not yet in the library"></span>':""}<span class="meta">${esc(x.shown||"")}${x.kind==="press"?" · news":" · Ministry"}${x.status==="new"?" · new":" · in library"}</span><a href="${esc(x.url)}" target="_blank" rel="noopener" dir="auto" lang="${isAr(x.title)?"ar":"en"}">${esc(x.title)}</a></li>`).join(""):'<li class="note">Nothing new since the last check.</li>';
+}
+
+/* ---------- Library ---------- */
+let AREA="All";
+const X0=2017,X1=2027;
+const xpos=(d,i,n)=>{const y=+d.slice(0,4);if(y<X0)return 2+(n>1?i*(10/(n-1)):5);const p=d.split("-");const dec=y+((p[1]?+p[1]-1:0)+(p[2]?(+p[2]-1)/31:0))/12;return 16+(dec-X0)/(X1-X0)*82};
+function renderLibrary(){
+ const areas=["All",...new Set(D.laws.map(l=>l.area))];
+ $("#areas").innerHTML=areas.map(a=>`<button class="chip" type="button" aria-pressed="${a===AREA}">${esc(a)}</button>`).join("");
+ $("#areas").addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;AREA=b.textContent;$("#areas").querySelectorAll(".chip").forEach(c=>c.setAttribute("aria-pressed",c===b));drawLaws()});
+ let t;$("#libq").addEventListener("input",()=>{clearTimeout(t);t=setTimeout(drawLaws,180)});
+ $("#openAll").addEventListener("click",()=>{const ds=[...document.querySelectorAll("details.branches")];const open=ds.some(d=>!d.open);ds.forEach(d=>d.open=open);$("#openAll").textContent=open?"Close all":"Open all"});
+ const yrs=[];for(let y=X0;y<=X1;y++)yrs.push(y);
+ $("#scale").innerHTML=`<span style="left:7%">before 2017</span>`+yrs.filter(y=>y%2===0).map(y=>`<span style="left:${xpos(y+"-01-01")}%">${y}</span>`).join("");
+ drawLaws();
+}
+function stripHTML(L,shown){
+ const old=L.branches.filter(b=>+b.date.slice(0,4)<X0);
+ const items=[];
+ if(L.date)items.push({base:true,date:L.date,label:L.ref+", "+fd(L.date),x:0});
+ L.branches.forEach((b,i)=>items.push({b,i,date:b.date}));
+ const oldAll=items.filter(it=>+it.date.slice(0,4)<X0);
+ oldAll.forEach((it,k)=>it.x=xpos(it.date,k,oldAll.length));
+ items.filter(it=>+it.date.slice(0,4)>=X0).forEach(it=>it.x=xpos(it.date));
+ items.sort((a,b)=>a.x-b.x);
+ const lanes=[-99,-99,-99];
+ items.forEach(it=>{let l=lanes.findIndex(v=>it.x-v>2.3);if(l<0)l=lanes.indexOf(Math.min(...lanes));lanes[l]=it.x;it.lane=l});
+ const ticks=[];for(let y=X0;y<=X1;y+=1)ticks.push(`<div class="tick" style="left:${xpos(y+"-01-01")}%"></div>`);
+ const ylab=[2018,2020,2022,2024,2026].map(y=>`<span class="ylab${y%4?" minor":""}" style="left:${xpos(y+"-07-01")}%">${y}</span>`).join("");
+ const dots=items.map(it=>{const top=6+it.lane*13;
+  if(it.base)return `<span class="dot d-base" style="left:${it.x}%;top:${top}px;cursor:default" title="${esc(it.label)}"></span>`;
+  const b=it.b;const dim=shown&&!shown.has(it.i)?";opacity:.25":"";
+  return `<button class="dot d-${b.type}" style="left:${it.x}%;top:${top}px${dim}" data-law="${esc(L.id)}" data-i="${it.i}" title="${esc((b.dateLabel||fd(b.date))+" · "+b.ref)}" aria-label="${esc(TYPE[b.type]+": "+b.ref+", "+(b.dateLabel||fd(b.date)))}"></button>`}).join("");
+ return `<div class="strip">${ticks.join("")}<div class="sep"></div><span class="bl">base</span>${ylab}${dots}</div>`;
+}
+function drawLaws(){
+ const q=$("#libq").value.trim();const T=q?terms(q):null;
+ const html=D.laws.filter(L=>AREA==="All"||L.area===AREA).map(L=>{
+  let shown=null;
+  if(T){const lawHit=T.some(([t])=>norm([L.en,L.ar,L.ref,L.gist,L.area].join(" ")).includes(t));shown=new Set();L.branches.forEach((b,i)=>{if(T.some(([t])=>textOf(L,b).includes(t)))shown.add(i)});if(!lawHit&&!shown.size)return"";if(lawHit&&!shown.size)shown=null}
+  const rows=[...L.branches.map((b,i)=>({b,i}))].sort((a,b)=>(b.b.date||"").localeCompare(a.b.date||"")).filter(x=>!shown||shown.has(x.i)).map(({b,i})=>`<tr id="b-${esc(L.id)}-${i}"><td class="nw" data-l="Date"><span>${esc(b.dateLabel||fd(b.date))}</span></td><td data-l="Type"><span>${tag(b.type)}</span></td><td data-l="Text"><span dir="auto"><b>${esc(b.ref)}</b><br>${esc(b.gist)}</span></td><td data-l="Source"><span class="src">${b.link?`<a href="${esc(b.link)}" target="_blank" rel="noopener">MoF</a>`:""}${srcLinks(b.sources)}</span></td></tr>`).join("");
+  return `<article class="lawrow" id="law-${esc(L.id)}"><div class="lawhead"><div><div class="area">${esc(L.area)}</div><h3>${esc(L.en)}</h3><p class="arname naskh" lang="ar" dir="rtl">${esc(L.ar)}</p><div class="refl">${esc(L.ref)}${L.date?", "+fd(L.date):""} · ${esc(L.status)}</div></div>${stripHTML(L,shown)}</div>
+  <div class="lawbody"><div><p class="gist">${esc(L.gist)}</p>${L.articles&&L.articles.length?`<ul class="arts">${L.articles.map(a=>`<li>${esc(a)}</li>`).join("")}</ul>`:""}<div class="acts"><button class="btn ghost" type="button" data-ask="${esc(L.id)}">Ask about this law</button>${L.mofPage?`<a class="btn ghost" href="${esc(L.mofPage)}" target="_blank" rel="noopener">Official texts on MoF</a>`:""}</div><div class="src" style="margin-top:8px">Mother law: ${srcLinks(L.sources)}</div></div>
+  <div>${shown?"":`<div class="latest">${[...L.branches].sort((a,b)=>(b.date||"").localeCompare(a.date||"")).slice(0,3).map(b=>`<div class="lt"><span class="nw">${esc(b.dateLabel||fd(b.date))}</span><span>${tag(b.type)}<b dir="auto">${esc(b.ref)}</b> <span class="note" dir="auto">${esc(b.gist.length>150?b.gist.slice(0,147)+"…":b.gist)}</span></span></div>`).join("")}</div>`}<details class="branches"${shown?" open":""}><summary>${shown?shown.size+" matching of ":""}${L.branches.length} amendments and branch texts</summary><div class="scroll"><table class="stack"><thead><tr><th>Date</th><th>Type</th><th>What it does</th><th>Source</th></tr></thead><tbody>${rows}</tbody></table></div></details></div></div></article>`}).join("");
+ $("#laws").innerHTML=html||'<p class="note">No law matches. Try another word or number.</p>';
+}
+$("#laws").addEventListener("click",e=>{
+ const d=e.target.closest("button.dot");if(d){openBranch(d.dataset.law,+d.dataset.i);return}
+ const a=e.target.closest("[data-ask]");if(a){const L=D.laws.find(l=>l.id===a.dataset.ask);$("#q").value=`Explain ${L.en} (${L.ref}): its key articles, the amendments and the branch texts in force now, and what an MoF auditor checks.`;go("ask");answer();window.scrollTo({top:0,behavior:"smooth"})}
+});
+function openBranch(id,i){
+ if($("#libq").value){$("#libq").value="";drawLaws()}
+ const art=$("#law-"+id);if(!art){AREA="All";drawLaws()}
+ const row=document.getElementById("b-"+id+"-"+i);if(!row)return;
+ row.closest("details").open=true;row.scrollIntoView({block:"center",behavior:"smooth"});
+ row.classList.add("flash");setTimeout(()=>row.classList.remove("flash"),1800);
+}
+
+/* ---------- Timeline ---------- */
+function renderTimeline(){
+ const seen=new Set();const items=ALL.filter(x=>(x.b.date||"").startsWith("2026")).filter(x=>{const k=x.b.ref+x.b.date;if(seen.has(k))return false;seen.add(k);return true});
+ items.sort((a,b)=>b.b.date.localeCompare(a.b.date));
+ $("#tlLead").textContent=`${items.length} entries from the library, newest first: the 2026 Budget Law, the suspension of deadlines, and the Ministry's decisions and notices that apply them.`;
+ const by={};items.forEach(x=>{const m=+x.b.date.slice(5,7);(by[m]=by[m]||[]).push(x)});
+ $("#tl").innerHTML=Object.keys(by).sort((a,b)=>b-a).map(m=>`<div class="month"><h3>${MONL[m-1]}<small>${by[m].length} ${by[m].length===1?"entry":"entries"}</small></h3><div>${by[m].map(x=>`<div class="tl"><div class="day">${esc(x.b.dateLabel||fd(x.b.date))}</div><div>${tag(x.b.type)}<b dir="auto">${esc(x.b.ref)}</b> <span class="note">· ${esc(x.L.area)}</span><p style="margin:4px 0" dir="auto">${esc(x.b.gist)}</p><div class="src">${x.b.link?`<a href="${esc(x.b.link)}" target="_blank" rel="noopener">MoF</a>`:""}${srcLinks(x.b.sources)}</div></div></div>`).join("")}</div></div>`).join("");
+}
+
+/* ---------- Rates ---------- */
+function dmy(s){const m=/(\d{1,2})\/(\d{1,2})\/(\d{4})\s*$/.exec(s);return m?new Date(+m[3],+m[2]-1,+m[1]):null}
+function renderRates(){
+ const R=D.ref;
+ $("#rateT").innerHTML=`<thead><tr><th>Item</th><th>Rate or rule</th><th>Basis</th></tr></thead><tbody>`+R.rates.map(r=>`<tr><td data-l="Item"><span>${esc(r.item)}</span></td><td data-l="Rate"><span><b>${esc(r.value)}</b></span></td><td data-l="Basis"><span class="src">${esc(r.basis)} ${srcLinks(r.sources)}</span></td></tr>`).join("")+"</tbody>";
+ const now=new Date();now.setHours(0,0,0,0);
+ $("#dlT").innerHTML=`<thead><tr><th>Obligation</th><th>Form</th><th>Was</th><th>Now</th><th></th></tr></thead><tbody>`+R.deadlines.map(d=>{const dt=dmy(d.now);const open=dt&&dt>=now;return `<tr><td data-l="Obligation"><span>${esc(d.what)}<br><span class="src">${esc(d.basis)}</span></span></td><td data-l="Form" class="nw"><span lang="ar">${esc(d.form)}</span></td><td data-l="Was" class="nw"><span>${esc(d.was||"—")}</span></td><td data-l="Now" class="nw"><span><b>${esc(d.now)}</b></span></td><td data-l="Status"><span class="pill ${open?"p-open":"p-past"}">${open?"open":"passed"}</span></td></tr>`}).join("")+"</tbody>";
+ $("#uboNote").innerHTML=esc(R.ubo.basis)+" "+srcLinks(R.ubo.sources);
+ $("#uboT").innerHTML=`<thead><tr><th>Violation</th>${R.ubo.cols.map(c=>`<th class="num">${esc(c)}</th>`).join("")}</tr></thead><tbody>`+R.ubo.rows.map(r=>`<tr><td>${esc(r[0])}</td>${r.slice(1).map(v=>`<td class="num">${v}</td>`).join("")}</tr>`).join("")+"</tbody>";
+ $("#redNote").innerHTML=esc(R.reductions.basis)+". "+esc(R.reductions.note)+" "+srcLinks(R.reductions.sources);
+ $("#redT").innerHTML=`<thead><tr><th>Penalty</th><th>Assessment</th><th class="num">Cut</th></tr></thead><tbody>`+R.reductions.rows.map(r=>`<tr><td data-l="Penalty"><span>${esc(r[0])}</span></td><td data-l="Assessment"><span>${esc(r[1])}</span></td><td data-l="Cut" class="num"><span><b>${esc(r[2])}</b></span></td></tr>`).join("")+"</tbody>";
+ $("#relT").innerHTML=`<thead><tr><th>Item</th><th>Rule</th><th>Source</th></tr></thead><tbody>`+R.related.map(r=>`<tr><td data-l="Item"><span>${esc(r.item)}</span></td><td data-l="Rule"><span>${esc(r.value)}</span></td><td data-l="Source"><span class="src">${srcLinks(r.sources)}</span></td></tr>`).join("")+"</tbody>";
+}
+
+/* ---------- How ---------- */
+function renderHow(){
+ const W=D.work,S=D.rst;
+ if(S){const t=new Date(S.lastRun);$("#robotRun").textContent=`Last run ${t.getDate()} ${MON[t.getMonth()]} ${t.getFullYear()}, ${String(t.getHours()).padStart(2,"0")}:${String(t.getMinutes()).padStart(2,"0")}. ${S.sources.filter(s=>s.ok).length} of ${S.sources.length} pages read; ${S.newThisRun} new item(s).`;
+  $("#robotT").innerHTML=`<thead><tr><th>Page watched</th><th class="num">Items</th><th>Status</th></tr></thead><tbody>`+S.sources.map(s=>`<tr><td data-l="Page"><span>${esc(s.name)}</span></td><td data-l="Items" class="num"><span>${s.items}</span></td><td data-l="Status"><span class="pill ${s.ok?"p-open":"p-past"}">${s.ok?"read":"failed"}</span>${s.ok?"":` <span class="src">${esc(s.note)}</span>`}</td></tr>`).join("")+"</tbody>"}
+ else $("#robotRun").textContent="The robot has not run yet.";
+ $("#steps").innerHTML=W.steps.map(s=>`<li><span class="tm">${esc(s.time)}</span><div><b>${esc(s.what)}</b><br><span class="note" style="color:var(--ink)">${esc(s.detail)}</span></div></li>`).join("");
+ $("#checks").innerHTML=W.checks.map(c=>`<li>${esc(c)}</li>`).join("");
+ $("#notin").innerHTML=W.notInside.map(c=>`<li>${esc(c)}</li>`).join("");
+ $("#srcs").innerHTML=D.sources.map(s=>`<li id="src-${esc(s.id)}"><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a><span class="how">${s.how==="mof"?"MoF":s.how==="read"?"Read":"Excerpt"}</span></li>`).join("");
+}
+
+/* ---------- tabs ---------- */
+const TABS=["ask","library","timeline","rates","how"];
+function go(t){if(location.hash!=="#"+t)history.replaceState(null,"","#"+t);show(t)}
+function show(t){TABS.forEach(x=>{$("#p-"+x).hidden=x!==t;$("#t-"+x).setAttribute("aria-selected",x===t)})}
+function route(){const h=location.hash.slice(1);show(TABS.includes(h)?h:"ask")}
+document.querySelector(".tabrow").addEventListener("click",e=>{const b=e.target.closest("button[role=tab]");if(b)go(b.id.slice(2))});
+document.querySelector(".tabrow").addEventListener("keydown",e=>{if(e.key!=="ArrowRight"&&e.key!=="ArrowLeft")return;const i=TABS.findIndex(t=>$("#t-"+t).getAttribute("aria-selected")==="true");const n=TABS[(i+(e.key==="ArrowRight"?1:TABS.length-1))%TABS.length];go(n);$("#t-"+n).focus()});
+addEventListener("hashchange",route);
+load();
+}
+</script>
+</body>
+</html>

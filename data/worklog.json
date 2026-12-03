@@ -1,0 +1,54 @@
+{
+ "asOf": "2026-12-03",
+ "steps": [
+  {
+   "time": "14:45",
+   "what": "Took the order",
+   "detail": "Build a consultant app that acts as an expert Ministry of Finance auditor, knows the mother laws, every amendment and the branch texts (decrees, decisions, circulars), and keeps itself up to date."
+  },
+  {
+   "time": "14:47",
+   "what": "Gathered the kit",
+   "detail": "Loaded Ben and the Lebanese audit-firm skill. Searched Google Drive for MoF law files: none there (only CVs and an old article), so everything comes from the web."
+  },
+  {
+   "time": "14:50",
+   "what": "Researched the mother laws and budget laws",
+   "detail": "Read the MoF Citizen Budget 2026 in full, six PwC Lebanon pages (reviewed 1 Jul 2026) and the MoF deadline table under Law 46. Confirmed the 2026 Budget is Law 40 of 10 Feb 2026 from two sources."
+  },
+  {
+   "time": "14:52",
+   "what": "Researched the branch texts",
+   "detail": "Collected about 25 MoF decisions of 2026 from Forvis Mazars tax alerts, Regfollower, An-Nahar, Al-Modon, L'Orient Today, LBCI and Tayyar."
+  },
+  {
+   "time": "15:10",
+   "what": "Chose the home",
+   "detail": "Mohammad chose a free GitHub website with no AI keys, so friends can open it and another person can edit it."
+  },
+  {
+   "time": "15:16",
+   "what": "Read the Ministry's own list",
+   "detail": "Read the MoF Arabic homepage (1,150 items) and its Laws and Regulatory Texts pages. Added about 45 official MoF items from 2026, each linked to the MoF document."
+  },
+  {
+   "time": "15:30",
+   "what": "Built the site and the robot",
+   "detail": "Library, 2026 timeline, rates and deadlines, an Ask box that searches the library and hands a ready question to Claude, and a daily GitHub robot that watches the MoF lists and opens an alert when something new appears."
+  }
+ ],
+ "checks": [
+  "Decision 616/1: one alert calls it 'Law No. 40/2023 (2024 Budget Law)'. The decision's own text cites Law 40 of 10/2/2026 (and art. 93 of Law 324/2024 for the older tax). The app uses the decision's text.",
+  "NSSF end-of-service rate: PwC shows 5%, Ben's firm notes say 8.5%. Flagged, not resolved.",
+  "Inheritance donation caps: the report writes the currency as 'SYP', clearly a typo. Flagged so the decision text is checked.",
+  "Budget article numbers come from the MoF Citizen Budget. Where its layout was unclear, entries give the article range shown there.",
+  "MoF's VAT regulatory page stops at 2023, so 2026 items come from the MoF homepage list, which is current to 1 Dec 2026.",
+  "Mother-law numbers and dates with no source link (for example Legislative Decree 144/1959, Decree 4461/2000) are base references from Ben's firm knowledge: check the text before quoting."
+ ],
+ "notInside": [
+  "Full article texts of the mother laws. Use the MoF tax legislation search for those.",
+  "Some decision numbers that public reports leave out (for example the September 2026 fine decisions).",
+  "NSSF and labour rules, except short side notes.",
+  "The Lebanese Code of Commerce (Decree-Law 304), which is a separate project."
+ ]
+}

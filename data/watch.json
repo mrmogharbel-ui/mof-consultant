@@ -1,0 +1,20 @@
+{
+ "about": "Pages and feeds the robot reads every day. Add a page by copying one line. kind: mof-list (MoF homepage news list), mof-docs (MoF regulatory-text pages with PDF links), rss (news feed). official: true for Ministry of Finance pages.",
+ "keywords": ["قانون", "مرسوم", "قرار", "تعميم", "إعلام", "اعلام", "إعلان", "تمديد", "مهلة", "مهل", "ضريب", "رسم", "موازنة", "تسوية", "غرامات", "تكليف", "law", "decree", "decision", "circular", "deadline", "tax", "budget", "notice", "fee"],
+ "exclude": ["مناقصة", "عروض أسعار", "تلزيم", "وظيف", "يستقبل", "يلتقي", "لقاء", "يترأس", "tender", "REOI", "TOR -", "vacanc", "Expression of Interest"],
+ "sources": [
+  {"id": "mof-ar", "name": "MoF homepage (Arabic): decisions, notices, news", "url": "https://www.finance.gov.lb/ar-lb/", "kind": "mof-list", "official": true},
+  {"id": "mof-en", "name": "MoF homepage (English)", "url": "https://www.finance.gov.lb/en-us/", "kind": "mof-list", "official": true},
+  {"id": "lrt", "name": "MoF Laws and Regulatory Texts", "url": "https://www.finance.gov.lb/ar-lb/Taxation/LRT/Pages/default.aspx", "kind": "mof-docs", "official": true},
+  {"id": "lrt-tp", "name": "MoF texts: tax procedures", "url": "https://www.finance.gov.lb/ar-lb/Taxation/LRT/TP/Pages/default.aspx", "kind": "mof-docs", "official": true},
+  {"id": "lrt-profits", "name": "MoF texts: income tax on profits (Title I)", "url": "https://www.finance.gov.lb/ar-lb/Taxation/LRT/TOC-NCP/Pages/default.aspx", "kind": "mof-docs", "official": true},
+  {"id": "lrt-salary", "name": "MoF texts: salaries and wages (Title II)", "url": "https://www.finance.gov.lb/ar-lb/Taxation/LRT/DASS/Pages/default.aspx", "kind": "mof-docs", "official": true},
+  {"id": "lrt-capital", "name": "MoF texts: movable capital (Title III)", "url": "https://www.finance.gov.lb/ar-lb/Taxation/LRT/CGT/Pages/default.aspx", "kind": "mof-docs", "official": true},
+  {"id": "lrt-vat", "name": "MoF texts: VAT", "url": "https://www.finance.gov.lb/ar-lb/Taxation/LRT/VAT/Pages/default.aspx", "kind": "mof-docs", "official": true},
+  {"id": "lrt-bpt", "name": "MoF texts: built property tax", "url": "https://www.finance.gov.lb/ar-lb/Taxation/LRT/BPT/Pages/default.aspx", "kind": "mof-docs", "official": true},
+  {"id": "lrt-inherit", "name": "MoF texts: transfer fee (inheritance)", "url": "https://www.finance.gov.lb/ar-lb/Taxation/LRT/Inherit/Pages/default.aspx", "kind": "mof-docs", "official": true},
+  {"id": "lrt-indirect", "name": "MoF texts: indirect taxes and stamp duty", "url": "https://www.finance.gov.lb/ar-lb/Taxation/LRT/IndTax/Pages/default.aspx", "kind": "mof-docs", "official": true},
+  {"id": "news-ar", "name": "Google News (Arabic): Lebanese MoF decisions", "url": "https://news.google.com/rss/search?q=%D9%88%D8%B2%D9%8A%D8%B1+%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9+%D9%84%D8%A8%D9%86%D8%A7%D9%86+%D9%82%D8%B1%D8%A7%D8%B1&hl=ar&gl=LB&ceid=LB:ar", "kind": "rss", "official": false},
+  {"id": "news-en", "name": "Google News (English): Lebanon Ministry of Finance tax", "url": "https://news.google.com/rss/search?q=Lebanon+%22Ministry+of+Finance%22+tax&hl=en-US&gl=US&ceid=US:en", "kind": "rss", "official": false}
+ ]
+}

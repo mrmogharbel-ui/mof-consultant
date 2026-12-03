@@ -1,0 +1,45 @@
+name: MoF watch
+
+# Every morning the robot reads the Ministry of Finance pages listed in data/watch.json,
+# records anything new in data/updates.json (shown on the site) and opens an Issue
+# so the editors get an email. It can also be run by hand: Actions > MoF watch > Run workflow.
+on:
+  schedule:
+    - cron: "17 4 * * *"   # 04:17 UTC = 06:17 Beirut in winter, 07:17 in summer
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency: mof-watch
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Read the Ministry of Finance pages
+        run: node robot/watch.mjs
+
+      - name: Save what the robot found
+        run: |
+          git config user.name "mof-watch robot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/updates.json data/robot-state.json data/robot-status.json
+          git diff --cached --quiet || git commit -m "Robot: daily MoF check $(date -u +%F)"
+          git push
+
+      - name: Raise an alert for new items
+        if: hashFiles('new-items.md') != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh label create "new-law" --color C8102E --description "New Ministry of Finance item found by the robot" 2>/dev/null || true
+          gh issue create --title "New Ministry of Finance items: $(date -u +%F)" --body-file new-items.md --label new-law

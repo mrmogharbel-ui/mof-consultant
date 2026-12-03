@@ -1,0 +1,504 @@
+{
+ "rates": [
+  {
+   "item": "Corporate income tax (real profit)",
+   "value": "17%",
+   "basis": "Income Tax Law",
+   "sources": [
+    "pwcCIT"
+   ]
+  },
+  {
+   "item": "Deemed profit (contractors 10-15%, insurers 5-10%)",
+   "value": "17% on the deemed profit; moved to the lump-sum method from 1/1/2026",
+   "basis": "Notification 4913",
+   "sources": [
+    "pwcCIT"
+   ]
+  },
+  {
+   "item": "Individuals' business profits",
+   "value": "4% to 25% (brackets LBP 540m to 13.5bn)",
+   "basis": "ITL art. 32; Law 324/2024",
+   "sources": [
+    "pwcPIT"
+   ]
+  },
+  {
+   "item": "Salary tax",
+   "value": "2% to 25% (2025 brackets LBP 360m to 13.5bn); half for pensions",
+   "basis": "ITL Title II; 2025 Budget",
+   "sources": [
+    "pwcOT",
+    "pwcPIT"
+   ]
+  },
+  {
+   "item": "Family deductions (2025)",
+   "value": "LBP 450m single; +225m dependent spouse; +45m per child",
+   "basis": "2025 Budget",
+   "sources": [
+    "pwcOT"
+   ]
+  },
+  {
+   "item": "Exchange rate for salary tax",
+   "value": "LBP 89,500 per USD since 1/4/2024",
+   "basis": "Decision 959",
+   "sources": [
+    "pwcOT"
+   ]
+  },
+  {
+   "item": "Dividend distribution tax",
+   "value": "10%",
+   "basis": "ITL Title III",
+   "sources": [
+    "pwcCIT"
+   ]
+  },
+  {
+   "item": "Interest tax",
+   "value": "7%",
+   "basis": "Law 64/2017",
+   "sources": [
+    "pwcPIT"
+   ]
+  },
+  {
+   "item": "Non-resident withholding",
+   "value": "8.5% services, 3.4% goods; quarterly; in the payment's currency",
+   "basis": "ITL arts. 41-42; Law 324/2024",
+   "sources": [
+    "pwcCIT",
+    "pwcPIT"
+   ]
+  },
+  {
+   "item": "Capital gains on fixed assets",
+   "value": "15%",
+   "basis": "ITL art. 45",
+   "sources": [
+    "pwcOT"
+   ]
+  },
+  {
+   "item": "Sale of non-residential real estate by listed persons",
+   "value": "1% until 31/12/2026",
+   "basis": "Law 330/2024",
+   "sources": [
+    "pwcOT"
+   ]
+  },
+  {
+   "item": "Shares in real-estate SALs sold by individuals",
+   "value": "3% resident, 5% non-resident (half between shareholders or family)",
+   "basis": "Law 10/2022",
+   "sources": [
+    "pwcPIT"
+   ]
+  },
+  {
+   "item": "Sayrafa profits (purchases above USD 100,000, 2021-2023)",
+   "value": "Extra 17% on net profit; salaries excluded",
+   "basis": "Law 40/2026 art. 52; Decision 616/1",
+   "sources": [
+    "cb26",
+    "f29"
+   ]
+  },
+  {
+   "item": "Advance tax on imports by non-filers",
+   "value": "1.5% of import value",
+   "basis": "Law 40/2026 art. 27; Decision 801/1",
+   "sources": [
+    "rf801"
+   ]
+  },
+  {
+   "item": "VAT",
+   "value": "11%; exports zero-rated; banking and insurance exempt",
+   "basis": "Law 379/2001",
+   "sources": [
+    "pwcOT"
+   ]
+  },
+  {
+   "item": "VAT registration",
+   "value": "Turnover above LBP 5bn",
+   "basis": "Law 324/2024",
+   "sources": [
+    "pwcOT"
+   ]
+  },
+  {
+   "item": "VAT refund minimum",
+   "value": "LBP 200m",
+   "basis": "Law 40/2026",
+   "sources": [
+    "pwcOT",
+    "cb26"
+   ]
+  },
+  {
+   "item": "Built property tax",
+   "value": "4% to 14% (brackets LBP 1.2bn to 6bn)",
+   "basis": "BPT Law; Law 324/2024",
+   "sources": [
+    "pwcOT"
+   ]
+  },
+  {
+   "item": "Stamp duty",
+   "value": "0.4% proportional; fixed duty per schedule",
+   "basis": "Decree 67/1967",
+   "sources": [
+    "pwcOT"
+   ]
+  },
+  {
+   "item": "Real estate registration",
+   "value": "About 6% of value",
+   "basis": "Land registry fees",
+   "sources": [
+    "pwcOT"
+   ]
+  },
+  {
+   "item": "Survey and registration flat fee",
+   "value": "LBP 9m (under 3,000 m²) to 60m (100,000 m² and above)",
+   "basis": "Law 40/2026",
+   "sources": [
+    "cb26"
+   ]
+  },
+  {
+   "item": "Inheritance exemption (from 16/11/2022)",
+   "value": "LBP 2.4bn per child, spouse or parent; 960m; 480m",
+   "basis": "Law 40/2026 art. 45",
+   "sources": [
+    "rf45"
+   ]
+  },
+  {
+   "item": "Extra customs fee",
+   "value": "3% on VAT-able imports (payment deadline to 31/12/2030)",
+   "basis": "Law 144/2019 art. 59; Law 40/2026 art. 42",
+   "sources": [
+    "pwcOT",
+    "cb26"
+   ]
+  },
+  {
+   "item": "Customs fee on imports with local substitutes and luxury items",
+   "value": "10% for five years",
+   "basis": "As reported by PwC",
+   "sources": [
+    "pwcOT"
+   ]
+  },
+  {
+   "item": "Fixed and minimum tax penalties",
+   "value": "25 times the previous amounts from 2026",
+   "basis": "Law 40/2026",
+   "sources": [
+    "cb26",
+    "pwcDEV"
+   ]
+  }
+ ],
+ "deadlines": [
+  {
+   "what": "2025 income tax return: capital companies (SAL, SARL, offshore), holdings, banks, insurers",
+   "form": "ش1, هـ1, ب1",
+   "was": "31/5/2026",
+   "now": "31/10/2026",
+   "basis": "Law 46/2026; memo 2714/ص1"
+  },
+  {
+   "what": "Beneficial-owner statement, capital companies",
+   "form": "م18",
+   "was": "31/5/2026",
+   "now": "31/10/2026",
+   "basis": "Law 46/2026; memo 2714/ص1"
+  },
+  {
+   "what": "Annual arts. 41-42 declaration, capital companies",
+   "form": "5ج",
+   "was": "31/5/2026",
+   "now": "31/10/2026",
+   "basis": "Law 46/2026; memo 2714/ص1"
+  },
+  {
+   "what": "Law 330 revaluation request for 2025, capital companies",
+   "form": "",
+   "was": "31/5/2026",
+   "now": "31/10/2026",
+   "basis": "Law 46/2026; memo 2714/ص1"
+  },
+  {
+   "what": "Law 330 revaluation of inventory and fixed assets, 2023 and 2024",
+   "form": "",
+   "was": "10/5/2026",
+   "now": "10/10/2026",
+   "basis": "Law 40/2026 art. 40; Law 46/2026"
+  },
+  {
+   "what": "2025 return: real-profit individuals and partnerships, with M18",
+   "form": "2ف, 1أ, م18",
+   "was": "31/3/2026",
+   "now": "31/8/2026",
+   "basis": "Law 46/2026; memo 2714/ص1"
+  },
+  {
+   "what": "Built property declaration for 2025",
+   "form": "ك21",
+   "was": "31/3/2026",
+   "now": "31/8/2026",
+   "basis": "Law 46/2026; memo 2714/ص1"
+  },
+  {
+   "what": "Salary tax statement, Q1 and Q2 2026",
+   "form": "ر10",
+   "was": "15/4 and 15/7/2026",
+   "now": "15/8/2026",
+   "basis": "Law 46/2026; memo 2714/ص1"
+  },
+  {
+   "what": "Non-resident tax, Q1 and Q2 2026",
+   "form": "10ج",
+   "was": "15/4 and 15/7/2026",
+   "now": "15/8/2026",
+   "basis": "Law 46/2026; memo 2714/ص1"
+  },
+  {
+   "what": "Stamp duty, February to June 2026",
+   "form": "غ20",
+   "was": "15th of the next month",
+   "now": "15/8/2026",
+   "basis": "Law 46/2026; memo 2714/ص1"
+  },
+  {
+   "what": "VAT returns, Q1 and Q2 2026",
+   "form": "ق1-2",
+   "was": "30/4 and 31/7/2026",
+   "now": "31/8/2026",
+   "basis": "Law 46/2026; memo 2714/ص1"
+  },
+  {
+   "what": "Personal salary return R8 for 2025",
+   "form": "ر8",
+   "was": "30/4/2026",
+   "now": "30/9/2026",
+   "basis": "Law 46/2026; memo 2714/ص1"
+  },
+  {
+   "what": "Auditor's report 2023-2024, capital companies",
+   "form": "ت/م",
+   "was": "",
+   "now": "30/9/2026",
+   "basis": "memo 2714/ص1"
+  },
+  {
+   "what": "Sayrafa profits: declaration and payment",
+   "form": "5ت, ص18",
+   "was": "9/9/2026",
+   "now": "1/10/2026",
+   "basis": "memo 2714/ص1"
+  },
+  {
+   "what": "Auditor's report 2025, partnerships that must file one",
+   "form": "ت/م",
+   "was": "",
+   "now": "31/10/2026",
+   "basis": "memo 2714/ص1"
+  },
+  {
+   "what": "VAT return Q3 2026",
+   "form": "ق1-2",
+   "was": "31/10/2026",
+   "now": "30/11/2026",
+   "basis": "Decision 942/1"
+  },
+  {
+   "what": "Auditor's report 2025, capital companies",
+   "form": "ت/م",
+   "was": "",
+   "now": "31/1/2027",
+   "basis": "memo 2714/ص1"
+  }
+ ],
+ "upcoming": [
+  {
+   "date": "2026-12-06",
+   "what": "Bearer shares and shares to order must be replaced with registered shares",
+   "basis": "MoF notice, 1 Oct 2026",
+   "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1641",
+   "base": false
+  },
+  {
+   "date": "2026-12-15",
+   "what": "Stamp duty G20 for November 2026",
+   "basis": "15 days after month end",
+   "link": null,
+   "base": true
+  },
+  {
+   "date": "2026-12-30",
+   "what": "Last day to pay fines with the tax and keep the Decision 642/1 reductions",
+   "basis": "Decision 642/1",
+   "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1606",
+   "base": false
+  },
+  {
+   "date": "2026-12-31",
+   "what": "Law 330 windows end: 1% rate on non-residential property sales; yearly revaluation for lump-sum taxpayers",
+   "basis": "Law 330/2024",
+   "link": null,
+   "base": false
+  },
+  {
+   "date": "2027-01-15",
+   "what": "Salary tax R10 and non-resident tax (10ج) for Q4 2026",
+   "basis": "15 days after the quarter",
+   "link": null,
+   "base": true
+  },
+  {
+   "date": "2027-01-31",
+   "what": "VAT return Q4 2026 (one month after the quarter)",
+   "basis": "Law 40/2026",
+   "link": null,
+   "base": true
+  },
+  {
+   "date": "2027-01-31",
+   "what": "Auditor's report for 2025, capital companies",
+   "basis": "memo 2714/ص1",
+   "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1613",
+   "base": false
+  }
+ ],
+ "ubo": {
+  "basis": "Law 40/2026 (Tax Procedures Law art. 117 bis), amounts in LBP million; multiplied for repeat violations",
+  "cols": [
+   "Joint-stock companies",
+   "Partnerships, SARLs, exempt bodies",
+   "Individuals and others"
+  ],
+  "rows": [
+   [
+    "Late declaration, no change of owner",
+    300,
+    200,
+    25
+   ],
+   [
+    "Late declaration, owner changed",
+    600,
+    400,
+    50
+   ],
+   [
+    "Incomplete or wrong declaration",
+    750,
+    500,
+    50
+   ],
+   [
+    "Required records not kept",
+    750,
+    500,
+    50
+   ],
+   [
+    "Information not updated on time",
+    750,
+    500,
+    50
+   ],
+   [
+    "Refusing to give information",
+    350,
+    350,
+    350
+   ]
+  ],
+  "sources": [
+   "cb26"
+  ]
+ },
+ "reductions": {
+  "basis": "Decision 642/1 of 10/7/2026: the fine must be paid with the tax between 10/7/2026 and 30/12/2026",
+  "rows": [
+   [
+    "Proportional penalties (all taxes except VAT and salary tax)",
+    "Self-assessment or administration assessment",
+    "85%"
+   ],
+   [
+    "Fixed penalties",
+    "Any",
+    "60%"
+   ],
+   [
+    "Late-payment penalties (all taxes except VAT and salary tax)",
+    "Self-assessment or administration assessment",
+    "75%"
+   ],
+   [
+    "Late-payment penalties, VAT and salary tax",
+    "Administration assessment",
+    "50%"
+   ],
+   [
+    "Late-payment penalties, VAT and salary tax",
+    "Self-assessment",
+    "0%"
+   ]
+  ],
+  "note": "Read from the decision table as summarised by Forvis Mazars; check the decision before applying it.",
+  "sources": [
+   "f32"
+  ]
+ },
+ "related": [
+  {
+   "item": "NSSF sickness and maternity",
+   "value": "8% employer + 3% employee, ceiling LBP 120m a month (from Aug 2025)",
+   "sources": [
+    "pwcOT"
+   ]
+  },
+  {
+   "item": "NSSF family allowances",
+   "value": "6% employer, ceiling LBP 18m a month (memo 793, July 2025); changed again in April 2026, check the NSSF memo",
+   "sources": [
+    "pwcOT",
+    "f23"
+   ]
+  },
+  {
+   "item": "NSSF end of service",
+   "value": "Sources disagree: PwC shows 5%, Ben's firm notes say 8.5%. Check with NSSF before using.",
+   "sources": [
+    "pwcOT"
+   ]
+  },
+  {
+   "item": "Minimum wage",
+   "value": "LBP 28m a month from 1/8/2025 (Decree 699)",
+   "sources": [
+    "pwcOT"
+   ]
+  },
+  {
+   "item": "NSSF in fresh USD; NSSF deadlines under Law 46",
+   "value": "NSSF circular 1461; NSSF memo 843",
+   "sources": [
+    "f31",
+    "f35"
+   ]
+  }
+ ]
+}

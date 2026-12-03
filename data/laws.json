@@ -1,0 +1,1438 @@
+{
+ "asOf": "2026-12-03",
+ "laws": [
+  {
+   "id": "itl",
+   "area": "Income tax",
+   "en": "Income Tax Law: business profits and movable capital (Titles I and III)",
+   "ar": "قانون ضريبة الدخل (الباب الأول والباب الثالث)",
+   "ref": "Legislative Decree 144",
+   "date": "1959-06-12",
+   "status": "In force, amended by almost every budget law",
+   "gist": "Taxes income by type. Title I: profits of industrial, commercial and non-commercial activity (17% for companies, 4% to 25% for individuals). Title III: dividends, interest and other income from movable capital. Articles 41 and 42 tax payments to non-residents.",
+   "articles": [
+    "Art. 32: progressive rates on individuals' business profits",
+    "Arts. 41-42: tax on payments to non-residents",
+    "Art. 45: revaluation of fixed assets and capital gains (15%)",
+    "Art. 51: tax on interest and similar income (monthly ث15/ث16 returns)"
+   ],
+   "mofPage": "https://www.finance.gov.lb/ar-lb/Taxation/LRT/TOC-NCP/Pages/default.aspx",
+   "sources": [
+    "mofLRT"
+   ],
+   "branches": [
+    {
+     "type": "law",
+     "ref": "Law 64/2017",
+     "date": "2017-10-26",
+     "gist": "Tax package: interest tax 7%; capital gains on real estate 15% (was 10%). MoF keeps its tax amendments as a separate text.",
+     "sources": [
+      "pwcPIT",
+      "mofLRT"
+     ]
+    },
+    {
+     "type": "law",
+     "ref": "Law 66/2017",
+     "date": "2017-11-07",
+     "gist": "Further tax amendments, listed by MoF next to Law 64/2017.",
+     "sources": [
+      "mofLRT"
+     ]
+    },
+    {
+     "type": "law",
+     "ref": "Law 144/2019 (2019 Budget)",
+     "date": "2019-07-31",
+     "gist": "Art. 24 amended art. 32 (profit rates 4% to 25%); art. 57 defined tax evasion; art. 59 added a 3% customs fee on VAT-able imports.",
+     "sources": [
+      "pwcPIT",
+      "pwcOI",
+      "mofLRT"
+     ]
+    },
+    {
+     "type": "decision",
+     "ref": "Decision 193/1",
+     "date": "2019-08-01",
+     "gist": "Interest tax at 10% for three years (1 Aug 2019 to 31 Jul 2022), then back to 7%.",
+     "sources": [
+      "pwcCIT"
+     ],
+     "dateLabel": "Aug 2019"
+    },
+    {
+     "type": "law",
+     "ref": "Law 6/2020 (2020 Budget)",
+     "date": "2020-03-05",
+     "gist": "2020 budget law; MoF keeps its tax provisions on the Laws and Regulatory Texts page.",
+     "sources": [
+      "mofLRT"
+     ]
+    },
+    {
+     "type": "law",
+     "ref": "Law 10/2022 (2022 Budget)",
+     "date": "2022-11-15",
+     "gist": "Non-resident tax made quarterly (within 15 days of the quarter end); profit brackets LBP 27m to 675m; 3% or 5% tax on individuals selling shares in real-estate SALs.",
+     "sources": [
+      "pwcCIT",
+      "pwcPIT"
+     ]
+    },
+    {
+     "type": "decision",
+     "ref": "Decision 323",
+     "date": "2023-05-15",
+     "gist": "Individuals selling shares: 10% on SARL shares, 17% when it is a commercial activity, exempt for foreign SAL shares.",
+     "sources": [
+      "pwcPIT"
+     ]
+    },
+    {
+     "type": "law",
+     "ref": "Law 324/2024 (2024 Budget)",
+     "date": "2024-02-12",
+     "gist": "Non-resident tax 8.5% on services and 3.4% on goods from Q2 2024, paid in the payment's currency; profit brackets LBP 540m to 13.5bn; art. 93: first exceptional tax on Sayrafa profits.",
+     "sources": [
+      "pwcCIT",
+      "pwcPIT",
+      "d616"
+     ],
+     "dateLabel": "12 Feb 2024 (Gazette 15 Feb)"
+    },
+    {
+     "type": "decision",
+     "ref": "Decision 647/1",
+     "date": "2024-06-04",
+     "gist": "First Sayrafa-tax mechanism (dollar purchases above USD 15,000). Replaced in 2026 by Decision 616/1.",
+     "sources": [
+      "f29",
+      "loSay"
+     ]
+    },
+    {
+     "type": "law",
+     "ref": "Law 330/2024",
+     "date": "2024-12-05",
+     "gist": "Revaluation of fixed assets and inventory. Lump-sum taxpayers may revalue yearly from end-2023 to 31/12/2026. Listed persons pay 1% instead of 15% on selling non-residential real estate until 31/12/2026.",
+     "sources": [
+      "pwcOT"
+     ]
+    },
+    {
+     "type": "notice",
+     "ref": "Notification 4913",
+     "date": "2025-12-24",
+     "gist": "Deemed-profit taxpayers move to the lump-sum method from 1 Jan 2026 and file online.",
+     "sources": [
+      "pwcCIT"
+     ]
+    },
+    {
+     "type": "decision",
+     "ref": "Extension of 2023-2024 returns",
+     "date": "2026-01-20",
+     "gist": "Annual income tax returns and beneficial-owner statements for 2023 and 2024 that were due 15/1/2026 extended (to 30/1/2026); same for 2024 returns of real-profit individuals and partnerships.",
+     "sources": [
+      "mofAR",
+      "tayyar"
+     ],
+     "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1481"
+    },
+    {
+     "type": "law",
+     "ref": "Law 40/2026 (2026 Budget), income tax articles",
+     "date": "2026-02-10",
+     "gist": "Art. 27: 1.5% advance tax on imports by non-filers. Art. 28: fixed-asset ceiling for new industrial enterprises raised to LBP 23bn. Art. 40: Law 330 revaluation deadline extended. Art. 52: exceptional 17% tax on Sayrafa profits above USD 100,000 (salaries excluded).",
+     "sources": [
+      "cb26",
+      "law40"
+     ],
+     "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1504"
+    },
+    {
+     "type": "decision",
+     "ref": "Extensions for lump-sum taxpayers",
+     "date": "2026-02-04",
+     "gist": "2025 annual return, beneficial-owner statement and payment extended for lump-sum taxpayers and exempt non-company institutions (decisions of 4 Feb, 13 Mar and 24 Mar 2026).",
+     "sources": [
+      "mofAR"
+     ],
+     "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1535",
+     "dateLabel": "Feb to Mar 2026"
+    },
+    {
+     "type": "notice",
+     "ref": "Customs collects 1.5% on imports",
+     "date": "2026-03-24",
+     "gist": "MoF authorises Customs to collect 1.5% of each import as a deposit on account of tax (art. 27).",
+     "sources": [
+      "mofAR"
+     ],
+     "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1534"
+    },
+    {
+     "type": "notice",
+     "ref": "Law 330 revaluation deadline",
+     "date": "2026-03-24",
+     "gist": "Notice extending the Law 330/2024 period to revalue inventory and fixed assets, under art. 40 of Law 40/2026.",
+     "sources": [
+      "mofAR"
+     ],
+     "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1533"
+    },
+    {
+     "type": "notice",
+     "ref": "Revaluation reports sent by Liban Post",
+     "date": "2026-04-23",
+     "gist": "Companies that sent Law 330 revaluation reports through Liban Post must complete the filing, with copies of the receipts, within the art. 40 deadline.",
+     "sources": [
+      "f22"
+     ],
+     "dateLabel": "Apr 2026"
+    },
+    {
+     "type": "decision",
+     "ref": "Decision 464/1",
+     "date": "2026-04-29",
+     "gist": "Q1 2026 non-resident (arts. 41-42) declaration and payment extended to 29/5/2026.",
+     "sources": [
+      "f24",
+      "mofAR"
+     ],
+     "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1570"
+    },
+    {
+     "type": "decision",
+     "ref": "Decision 522/1",
+     "date": "2026-05-22",
+     "gist": "2025 annual return (due 31/5/2026) extended to 8/6/2026, with the annual arts. 41-42 declaration and Title III taxes.",
+     "sources": [
+      "f26"
+     ]
+    },
+    {
+     "type": "decision",
+     "ref": "Decision 551/1",
+     "date": "2026-06-08",
+     "gist": "2025 annual income tax returns and payment extended to 15/6/2026.",
+     "sources": [
+      "f27",
+      "mofAR"
+     ],
+     "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1590"
+    },
+    {
+     "type": "decision",
+     "ref": "Decision 571/1",
+     "date": "2026-06-15",
+     "gist": "Further extension of 2025 returns, the M18 beneficial-owner statement and the annual arts. 41-42 declaration.",
+     "sources": [
+      "f28",
+      "mofAR"
+     ],
+     "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1594"
+    },
+    {
+     "type": "decision",
+     "ref": "Decision 616/1",
+     "date": "2026-06-29",
+     "gist": "Applies art. 52 (Sayrafa): who is covered, how the profit is measured, separate declaration and payment within two months; refunds of any excess paid under Decision 647/1.",
+     "sources": [
+      "f29",
+      "d616",
+      "loSay",
+      "mofAR"
+     ],
+     "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1600"
+    },
+    {
+     "type": "notice",
+     "ref": "Sayrafa tax notice",
+     "date": "2026-08-12",
+     "gist": "Reminder to declare and pay the Sayrafa tax (art. 52). The Law 46 schedule moved the deadline from 9/9/2026 to 1/10/2026.",
+     "sources": [
+      "mofAR",
+      "f36"
+     ],
+     "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1620"
+    },
+    {
+     "type": "decision",
+     "ref": "Decision 801/1",
+     "date": "2026-09-15",
+     "gist": "Details of art. 27: Customs collects 1.5% of the import value from taxpayers missing income tax or VAT returns for any of the three years before the import; credited against tax, excess refundable on request; those who regularised before publication are excluded.",
+     "sources": [
+      "rf801",
+      "mofAR"
+     ],
+     "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1630",
+     "dateLabel": "15 Sep 2026 (published 19 Sep)"
+    },
+    {
+     "type": "draft",
+     "ref": "2027 Draft Budget, art. 17",
+     "date": "2026-10-07",
+     "gist": "Six-month window to declare and pay tax on previously undeclared foreign-source income; taxes on holding and offshore companies roughly fourfold (as reported). Not law yet.",
+     "sources": [
+      "nh2027a",
+      "lo2027",
+      "mofAR"
+     ],
+     "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1644",
+     "dateLabel": "Draft, before Parliament"
+    }
+   ]
+  },
+  {
+   "id": "sal",
+   "area": "Income tax",
+   "en": "Income Tax Law: salaries, wages and pensions (Title II)",
+   "ar": "الضريبة على الرواتب والأجور (الباب الثاني)",
+   "ref": "Legislative Decree 144",
+   "date": "1959-06-12",
+   "status": "In force; brackets reset by each budget",
+   "gist": "Employers withhold and declare tax on salaries, wages and pensions at progressive rates of 2% to 25% (half rates for pensions), after family deductions.",
+   "articles": [
+    "Quarterly R10 (ر10) statement and payment",
+    "Annual R5, R6, R7 employer returns",
+    "Annual R8 (ر8) personal return for people with several employers or a pension"
+   ],
+   "mofPage": "https://www.finance.gov.lb/ar-lb/Taxation/LRT/DASS/Pages/default.aspx",
+   "sources": [
+    "mofLRT"
+   ],
+   "branches": [
+    {
+     "type": "law",
+     "ref": "Law 10/2022 (2022 Budget)",
+     "date": "2022-11-15",
+     "gist": "Salary brackets LBP 18m to 675m from 1/1/2022.",
+     "sources": [
+      "pwcPIT"
+     ]
+    },
+    {
+     "type": "law",
+     "ref": "Law 324/2024 (2024 Budget)",
+     "date": "2024-02-12",
+     "gist": "Brackets LBP 317.25m to 11.9bn for 2024; family deduction LBP 393.75m for a single person from 16/2/2024; art. 92: payroll returns are matched with NSSF, penalty ten times any difference.",
+     "sources": [
+      "pwcOT"
+     ]
+    },
+    {
+     "type": "decision",
+     "ref": "Decision 959",
+     "date": "2024-09-05",
+     "gist": "Foreign-currency salaries: Q1 2024 at 15,000 (fresh) or 8,000 / 1,507.5 (bank); from 1/4/2024 at LBP 89,500 per USD whatever the payment method.",
+     "sources": [
+      "pwcOT"
+     ]
+    },
+    {
+     "type": "decision",
+     "ref": "Decision 1311/1",
+     "date": "2024-12-31",
+     "gist": "Severance payments exempt from salary tax for payments made 15/2/2024 to 31/12/2025.",
+     "sources": [
+      "pwcDEV"
+     ]
+    },
+    {
+     "type": "law",
+     "ref": "2025 Budget (Decree 56)",
+     "date": "2025-03-11",
+     "gist": "Brackets LBP 360m to 13.5bn for 2025; family deduction LBP 450m single, plus 225m for a dependent spouse and 45m per child.",
+     "sources": [
+      "pwcOT",
+      "cb25"
+     ]
+    },
+    {
+     "type": "decision",
+     "ref": "Q4 2025 R10 extension",
+     "date": "2026-01-15",
+     "gist": "Q4 2025 salary-tax statement and payment extended to 26/1/2026.",
+     "sources": [
+      "tayyar"
+     ],
+     "dateLabel": "Jan 2026"
+    },
+    {
+     "type": "decision",
+     "ref": "R5, R6, R7 for 2025",
+     "date": "2026-03-13",
+     "gist": "Annual salary returns R5, R6 and R7 for 2025 extended.",
+     "sources": [
+      "mofAR"
+     ],
+     "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1522"
+    },
+    {
+     "type": "decision",
+     "ref": "Decision 429/1",
+     "date": "2026-04-21",
+     "gist": "Q1 2026 R10 statement and payment postponed.",
+     "sources": [
+      "f21",
+      "mofAR"
+     ],
+     "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1566"
+    },
+    {
+     "type": "decision",
+     "ref": "Decision 465/1",
+     "date": "2026-04-29",
+     "gist": "2025 R8 personal return postponed (people with several employers, a pension or life allowances).",
+     "sources": [
+      "f24",
+      "mofAR"
+     ],
+     "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1572"
+    },
+    {
+     "type": "decision",
+     "ref": "Decision 835/1",
+     "date": "2026-09-18",
+     "gist": "Settlement of verification and collection fines on salary tax under self-assessment documents issued from 16/11/2022.",
+     "sources": [
+      "mofAR"
+     ],
+     "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1632"
+    },
+    {
+     "type": "decision",
+     "ref": "Extension of Decision 835/1",
+     "date": "2026-11-16",
+     "gist": "Decision 835/1 (salary-tax fine settlement) extended.",
+     "sources": [
+      "mofAR"
+     ],
+     "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1659"
+    }
+   ]
+  },
+  {
+   "id": "tpl",
+   "area": "Procedures and penalties",
+   "en": "Tax Procedures Law",
+   "ar": "قانون الإجراءات الضريبية",
+   "ref": "Law 44",
+   "date": "2008-11-11",
+   "status": "In force; penalties raised 25 times from 2026",
+   "gist": "One procedure for all taxes the MoF administers: registration, returns, assessment, objections, collection, statute of limitations, professional secrecy and penalties.",
+   "articles": [
+    "Arts. 107-144: fixed and minimum penalties",
+    "Art. 117 bis: beneficial-owner penalties",
+    "Art. 134: late or missing returns",
+    "Art. 25: professional secrecy",
+    "Statute of limitations: 4 years from the end of the year after the tax year; books kept 10 years"
+   ],
+   "mofPage": "https://www.finance.gov.lb/ar-lb/Taxation/LRT/TP/Pages/default.aspx",
+   "sources": [
+    "cb26",
+    "pwcADM"
+   ],
+   "branches": [
+    {
+     "type": "law",
+     "ref": "Law 662/2005",
+     "date": "2005-02-04",
+     "gist": "Penalty settlement law. Its art. 1(3) is the basis of later reduction schemes (amended by Law 10/2022 art. 22 and Law 40/2026 art. 15).",
+     "sources": [
+      "lbci"
+     ]
+    },
+    {
+     "type": "law",
+     "ref": "Law 55/2016",
+     "date": "2016-10-27",
+     "gist": "Exchange of information for tax purposes (on request and automatic, CRS); penalties LBP 100m to 200m.",
+     "sources": [
+      "pwcOI"
+     ]
+    },
+    {
+     "type": "decision",
+     "ref": "Decision 1472/1",
+     "date": "2018-09-27",
+     "gist": "Beneficial-owner statement M18 (م18), filed every year.",
+     "sources": [
+      "pwcADM"
+     ]
+    },
+    {
+     "type": "notice",
+     "ref": "Notification 3045/1",
+     "date": "2019-10-04",
+     "gist": "Beneficial owner: a person with 20% or more of the capital, the majority of votes or decision rights, or a senior management role.",
+     "sources": [
+      "pwcADM"
+     ]
+    },
+    {
+     "type": "law",
+     "ref": "Law 324/2024, arts. 74 and 77",
+     "date": "2024-02-12",
+     "gist": "Changed the rates and minimums of assessment and late-payment penalties.",
+     "sources": [
+      "pwcADM"
+     ]
+    },
+    {
+     "type": "law",
+     "ref": "Law 40/2025",
+     "date": "2025-06-30",
+     "gist": "Suspension of legal, judicial and contractual deadlines (listed on the MoF site).",
+     "sources": [
+      "mofLRT"
+     ],
+     "dateLabel": "2025"
+    },
+    {
+     "type": "law",
+     "ref": "Law 40/2026 (2026 Budget), penalty articles",
+     "date": "2026-02-10",
+     "gist": "Art. 15 updates the penalty-settlement basis. Fixed and minimum penalties multiplied by 25. New beneficial-owner penalty scale. Taxpayers must report changes (name, address, activity, legal form, capital, partners, beneficial owners).",
+     "sources": [
+      "cb26",
+      "lbci"
+     ],
+     "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1504",
+     "dateLabel": "10 Feb 2026, arts. 15-18"
+    },
+    {
+     "type": "decision",
+     "ref": "Penalty settlement decision",
+     "date": "2026-02-23",
+     "gist": "Settlement of assessment and collection penalties on notices issued from 16/11/2022; deadline 30/6/2026.",
+     "sources": [
+      "lbci",
+      "mofAR"
+     ],
+     "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1508"
+    },
+    {
+     "type": "notice",
+     "ref": "Announcement 849/1",
+     "date": "2026-03-13",
+     "gist": "Taxpayers with beneficial-owner duties update the electronic form to 31/3/2026 by 30/4/2026. MoF also posted notices on the amended beneficial-owner rules.",
+     "sources": [
+      "pwcADM",
+      "mofAR"
+     ],
+     "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1530"
+    },
+    {
+     "type": "decision",
+     "ref": "Decision 404/1",
+     "date": "2026-03-31",
+     "gist": "All deadlines falling 2/1/2026 to 31/3/2026 extended to 29/5/2026.",
+     "sources": [
+      "f19",
+      "mofAR"
+     ],
+     "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1559"
+    },
+    {
+     "type": "notice",
+     "ref": "Announcement 1281/1",
+     "date": "2026-04-28",
+     "gist": "Beneficial-owner update deadline extended.",
+     "sources": [
+      "f25",
+      "mofAR"
+     ],
+     "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1571"
+    },
+    {
+     "type": "decision",
+     "ref": "Decision 642/1",
+     "date": "2026-07-10",
+     "gist": "Penalty reductions (income tax, built property, VAT, indirect taxes and fees) if the fine is paid with the tax between 10/7/2026 and 30/12/2026: up to 85% on proportional and 60% on fixed penalties, 75% on late-payment penalties; smaller cuts for VAT and salary tax.",
+     "sources": [
+      "f32",
+      "mofAR"
+     ],
+     "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1606"
+    },
+    {
+     "type": "law",
+     "ref": "Law 46/2026",
+     "date": "2026-07-27",
+     "gist": "Suspension of legal deadlines (Official Gazette No. 32, 30/7/2026). MoF published the new end dates.",
+     "sources": [
+      "f34"
+     ]
+    },
+    {
+     "type": "notice",
+     "ref": "Memo 2714/ص1: new deadline table",
+     "date": "2026-08-05",
+     "gist": "MoF table of new end dates for taxpayers' duties and rights after Law 46 (income tax, built property, inheritance, indirect taxes, VAT).",
+     "sources": [
+      "f36",
+      "mofAR"
+     ],
+     "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1613"
+    },
+    {
+     "type": "decision",
+     "ref": "Two fine-settlement decisions",
+     "date": "2026-09-22",
+     "gist": "Reductions on fixed fines and 75% on late-payment fines until 30/10/2026; more than 100 large firms referred to the Financial Prosecutor (as reported).",
+     "sources": [
+      "nh0922"
+     ],
+     "dateLabel": "Sep 2026"
+    },
+    {
+     "type": "notice",
+     "ref": "Bearer shares to registered shares",
+     "date": "2026-10-01",
+     "gist": "Notice setting 6/12/2026 as the date to replace bearer shares and shares to order with registered shares.",
+     "sources": [
+      "mofAR"
+     ],
+     "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1641"
+    },
+    {
+     "type": "notice",
+     "ref": "Printing of declaration forms",
+     "date": "2026-10-08",
+     "gist": "Prior approvals to print declaration forms extended.",
+     "sources": [
+      "mofAR"
+     ],
+     "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1647"
+    },
+    {
+     "type": "decision",
+     "ref": "Decision 941/1",
+     "date": "2026-11-04",
+     "gist": "How Law 46 applies to tax deadlines, rights and duties.",
+     "sources": [
+      "rf943",
+      "mofAR"
+     ],
+     "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1656"
+    }
+   ]
+  },
+  {
+   "id": "vat",
+   "area": "VAT",
+   "en": "Value Added Tax Law",
+   "ar": "قانون الضريبة على القيمة المضافة",
+   "ref": "Law 379",
+   "date": "2001-12-14",
+   "status": "In force; 11%",
+   "gist": "VAT on supplies of goods and services and on imports. Exports and international transport are zero-rated; banking, financial services and insurance are exempt.",
+   "articles": [
+    "Rate 11%",
+    "Registration above LBP 5bn turnover (2024 Budget)",
+    "Arts. 30, 35, 39, 59: returns and refunds, now one month after the period",
+    "Art. 16(5): exempt bodies"
+   ],
+   "mofPage": "https://www.finance.gov.lb/ar-lb/Taxation/LRT/VAT/Pages/default.aspx",
+   "sources": [
+    "mofVAT",
+    "pwcOT"
+   ],
+   "branches": [
+    {
+     "type": "decree",
+     "ref": "Decree 7308",
+     "date": "2002-01-01",
+     "gist": "Implementing decree of the VAT Law; its art. 18 sets the exchange rate for VAT.",
+     "sources": [
+      "pwcOT",
+      "mofVAT"
+     ],
+     "dateLabel": "2002"
+    },
+    {
+     "type": "law",
+     "ref": "Law 64/2017",
+     "date": "2017-10-26",
+     "gist": "VAT raised from 10% to 11%.",
+     "sources": []
+    },
+    {
+     "type": "law",
+     "ref": "Law 10/2022 (2022 Budget)",
+     "date": "2022-11-15",
+     "gist": "Solar power equipment exempt until 31/12/2023.",
+     "sources": [
+      "pwcOT"
+     ]
+    },
+    {
+     "type": "decision",
+     "ref": "Decision 50/1",
+     "date": "2023-01-24",
+     "gist": "Settlement of verification and collection fines for violations before 15/11/2022.",
+     "sources": [
+      "mofVAT"
+     ]
+    },
+    {
+     "type": "decree",
+     "ref": "Decree 11230",
+     "date": "2023-04-27",
+     "gist": "Replaced art. 18 of Decree 7308: foreign-currency prices are converted at the Sayrafa rate until a unified rate exists.",
+     "sources": [
+      "pwcOT",
+      "mofVAT"
+     ]
+    },
+    {
+     "type": "law",
+     "ref": "Law 324/2024 (2024 Budget)",
+     "date": "2024-02-12",
+     "gist": "Mandatory registration threshold raised from LBP 100m to LBP 5bn.",
+     "sources": [
+      "pwcOT"
+     ]
+    },
+    {
+     "type": "decision",
+     "ref": "Q4 2025 VAT extension",
+     "date": "2026-01-15",
+     "gist": "Q4 2025 VAT return and payment extended to 30/1/2026.",
+     "sources": [
+      "tayyar"
+     ],
+     "dateLabel": "Jan 2026"
+    },
+    {
+     "type": "law",
+     "ref": "Law 40/2026 (2026 Budget), arts. 30-32, 41, 51",
+     "date": "2026-02-10",
+     "gist": "Input VAT on cars capped at USD 30,000 (car rental, taxis and hotels of 4 stars and above excepted). No deduction on water, electricity, telecom, internet and fuel. Refund when the credit is LBP 200m or more, decided within 3 months (extendable once) with interest on delay. Full refund on fixed assets for listed exempt sectors. Two-month window for 2024 refunds. Returns due one month after the period.",
+     "sources": [
+      "cb26",
+      "pwcOT"
+     ],
+     "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1504"
+    },
+    {
+     "type": "notice",
+     "ref": "One-month period and art. 59 refunds",
+     "date": "2026-03-24",
+     "gist": "Notice on the one-month period in VAT Law arts. 30, 35, 39 and 59, and an exceptional period for art. 59 refund requests.",
+     "sources": [
+      "mofAR"
+     ],
+     "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1531"
+    },
+    {
+     "type": "notice",
+     "ref": "Art. 16(5) notice",
+     "date": "2026-05-22",
+     "gist": "Notice to bodies and institutions not covered by art. 16(5) of the VAT Law.",
+     "sources": [
+      "mofAR"
+     ],
+     "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1589"
+    },
+    {
+     "type": "decision",
+     "ref": "Decision 834/1",
+     "date": "2026-09-18",
+     "gist": "Settlement of VAT verification and collection fines on self-assessment documents issued from 16/11/2022.",
+     "sources": [
+      "rf943",
+      "mofAR"
+     ],
+     "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1633"
+    },
+    {
+     "type": "decision",
+     "ref": "Decision 942/1",
+     "date": "2026-11-04",
+     "gist": "Q3 2026 VAT return, refund requests and payment extended to 30/11/2026.",
+     "sources": [
+      "rf943",
+      "mofAR"
+     ],
+     "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1657"
+    },
+    {
+     "type": "decision",
+     "ref": "Decision 943/1",
+     "date": "2026-11-04",
+     "gist": "Decision 834/1 (VAT fine settlement) extended to 30/11/2026.",
+     "sources": [
+      "rf943",
+      "mofAR"
+     ],
+     "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1658"
+    }
+   ]
+  },
+  {
+   "id": "bpt",
+   "area": "Property",
+   "en": "Built Property Tax Law",
+   "ar": "قانون ضريبة الأملاك المبنية",
+   "ref": "Law of 17/9/1962",
+   "date": "1962-09-17",
+   "status": "In force; 4% to 14%",
+   "gist": "Annual progressive tax of 4% to 14% on the rental income of built property, declared by owners.",
+   "articles": [
+    "Progressive rates 4% to 14%",
+    "Personal declaration K21 (ك21) per property or unit, for income above LBP 1.2bn"
+   ],
+   "mofPage": "https://www.finance.gov.lb/ar-lb/Taxation/LRT/BPT/Pages/default.aspx",
+   "sources": [
+    "pwcOT"
+   ],
+   "branches": [
+    {
+     "type": "law",
+     "ref": "Law 10/2022 (2022 Budget)",
+     "date": "2022-11-15",
+     "gist": "Net income brackets amended from 2022.",
+     "sources": [
+      "pwcOT"
+     ]
+    },
+    {
+     "type": "law",
+     "ref": "Law 324/2024 (2024 Budget)",
+     "date": "2024-02-12",
+     "gist": "Brackets reset to run from LBP 1.2bn to LBP 6bn from 2024.",
+     "sources": [
+      "pwcOT"
+     ]
+    },
+    {
+     "type": "decision",
+     "ref": "Law 11/2025 art. 14",
+     "date": "2026-01-28",
+     "gist": "Details of the non-residential rent law (Law 11 of 5/6/2025): exemption from transfer fee and built property tax.",
+     "sources": [
+      "mofAR"
+     ],
+     "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1482"
+    },
+    {
+     "type": "notice",
+     "ref": "Rental value statements",
+     "date": "2026-02-04",
+     "gist": "Circular extending the validity of rental value statements issued in 2025.",
+     "sources": [
+      "mofAR"
+     ],
+     "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1491"
+    },
+    {
+     "type": "notice",
+     "ref": "K21 declaration for 2025",
+     "date": "2026-02-25",
+     "gist": "Notices on the personal built-property declaration for 2025 income, and the list of properties whose owners must visit the tax unit.",
+     "sources": [
+      "mofAR"
+     ],
+     "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1525",
+     "dateLabel": "Feb to Mar 2026"
+    },
+    {
+     "type": "notice",
+     "ref": "Mount Lebanon 2026 rolls",
+     "date": "2026-07-21",
+     "gist": "Basic 2026 built-property assessment rolls for Mount Lebanon put into collection.",
+     "sources": [
+      "mofAR"
+     ],
+     "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1608"
+    },
+    {
+     "type": "notice",
+     "ref": "Key money (بدلات الخلو)",
+     "date": "2026-08-10",
+     "gist": "Treatment of key money after the release of leases whose original term ended before 23/7/1992.",
+     "sources": [
+      "mofAR"
+     ],
+     "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1617"
+    }
+   ]
+  },
+  {
+   "id": "inh",
+   "area": "Property",
+   "en": "Inheritance and Gift Transfer Fee",
+   "ar": "رسم الانتقال على التركات والهبات",
+   "ref": "Legislative Decree 146",
+   "date": "1959-06-12",
+   "status": "In force; rewritten by the 2026 Budget",
+   "gist": "Transfer fee on estates and gifts, by degree of kinship, after exemptions.",
+   "articles": [
+    "Exempt shares and rates by heir category",
+    "Heirs' declaration and clearance before property moves"
+   ],
+   "mofPage": "https://www.finance.gov.lb/ar-lb/Taxation/LRT/Inherit/Pages/default.aspx",
+   "sources": [],
+   "branches": [
+    {
+     "type": "law",
+     "ref": "Law 40/2026 (2026 Budget), art. 45",
+     "date": "2026-02-10",
+     "gist": "Rewrote exemptions, reductions and rates, with separate rules for events before 1/1/2007 (exempt), 2007 to 15/11/2022, and from 16/11/2022.",
+     "sources": [
+      "rf45",
+      "cb26"
+     ],
+     "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1504"
+    },
+    {
+     "type": "notice",
+     "ref": "Estates before 2007",
+     "date": "2026-04-21",
+     "gist": "Notice: events before 1/1/2007 are exempt from transfer fees.",
+     "sources": [
+      "mofAR"
+     ],
+     "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1565"
+    },
+    {
+     "type": "decision",
+     "ref": "Art. 45 implementing decision",
+     "date": "2026-10-01",
+     "gist": "From 16/11/2022: exempt share LBP 2.4bn per descendant, spouse and parent; 960m for other ascendants and siblings; 480m for others. Aid from public funds exempt. Donation caps as reported: 96m, or 6bn for listed institutions; check the currency in the text. Unpaid fees after 16/11/2022 recalculated, instalments included.",
+     "sources": [
+      "rf45",
+      "mofAR"
+     ],
+     "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1640"
+    }
+   ]
+  },
+  {
+   "id": "stamp",
+   "area": "Stamp duty",
+   "en": "Fiscal Stamp Duty Law",
+   "ar": "قانون رسم الطابع المالي",
+   "ref": "Legislative Decree 67",
+   "date": "1967-08-05",
+   "status": "In force",
+   "gist": "Fixed and proportional stamp duty on deeds, contracts, invoices, receipts and payslips.",
+   "articles": [
+    "Proportional duty 0.4% on deeds and contracts that state amounts",
+    "Fixed duty on invoices, receipts, debit and credit notes and payslips, per schedule",
+    "Form G20 (غ20): monthly declaration within 15 days"
+   ],
+   "mofPage": "https://www.finance.gov.lb/ar-lb/Taxation/LRT/IndTax/Pages/default.aspx",
+   "sources": [
+    "pwcOT"
+   ],
+   "branches": [
+    {
+     "type": "law",
+     "ref": "Law 10/2022 (2022 Budget)",
+     "date": "2022-11-15",
+     "gist": "Fixed duty on invoices and receipts paid by monthly declaration within 15 days, from 1/1/2023.",
+     "sources": [
+      "pwcOT"
+     ]
+    },
+    {
+     "type": "decision",
+     "ref": "Decision 684",
+     "date": "2022-11-23",
+     "gist": "Foreign-currency contracts converted at the Sayrafa rate for stamp duty.",
+     "sources": [
+      "pwcOT"
+     ]
+    },
+    {
+     "type": "law",
+     "ref": "Law 324/2024 (2024 Budget)",
+     "date": "2024-02-12",
+     "gist": "Marking machines allowed for duty up to LBP 3bn.",
+     "sources": [
+      "pwcOT"
+     ]
+    },
+    {
+     "type": "law",
+     "ref": "2025 Budget (Decree 56)",
+     "date": "2025-03-11",
+     "gist": "Government receipts issued in USD or EUR carry a stamp of 2 USD or 2 EUR.",
+     "sources": [
+      "pwcOT"
+     ]
+    },
+    {
+     "type": "notice",
+     "ref": "Notification 2665/1",
+     "date": "2025-08-01",
+     "gist": "G20 filed electronically with payment advice S17 from 1/8/2025.",
+     "sources": [
+      "pwcOT"
+     ]
+    },
+    {
+     "type": "decision",
+     "ref": "Decision 873/1",
+     "date": "2025-10-24",
+     "gist": "Stamp-duty exemption for citizens' applications, petitions and certificates (amended July 2026).",
+     "sources": [
+      "mofAR"
+     ],
+     "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1603"
+    },
+    {
+     "type": "notice",
+     "ref": "Form ص14 stopped",
+     "date": "2026-01-01",
+     "gist": "Collection companies stop collecting stamp duty on form ص14.",
+     "sources": [
+      "nhStamp"
+     ],
+     "dateLabel": "From 1 Jan 2026"
+    },
+    {
+     "type": "law",
+     "ref": "Law 40/2026 (2026 Budget), arts. 24, 25, 35",
+     "date": "2026-02-10",
+     "gist": "Licensed stamp sellers, with a 5% commission. Monthly electronic declaration within 15 days for every issuer of invoices and receipts (machine users exempt). Physical stamps used from 15/11/2022 to 10/2/2026 count as valid.",
+     "sources": [
+      "cb26",
+      "pwcOT"
+     ],
+     "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1504"
+    },
+    {
+     "type": "decision",
+     "ref": "G20 for February 2026",
+     "date": "2026-03-24",
+     "gist": "G20 for February 2026 extended.",
+     "sources": [
+      "mofAR"
+     ],
+     "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1536"
+    },
+    {
+     "type": "decision",
+     "ref": "Decision 401/2",
+     "date": "2026-04-07",
+     "gist": "Mechanism for reducing stamp duty penalties, with an MoF notice.",
+     "sources": [
+      "f20",
+      "mofAR"
+     ],
+     "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1564"
+    },
+    {
+     "type": "decision",
+     "ref": "Decision 427/1",
+     "date": "2026-04-20",
+     "gist": "G20 for March 2026 moved to 29/5/2026.",
+     "sources": [
+      "f21",
+      "mofAR"
+     ],
+     "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1567"
+    },
+    {
+     "type": "decision",
+     "ref": "Amendment of Decision 873/1",
+     "date": "2026-07-14",
+     "gist": "Amends the stamp-duty exemption for citizens' applications and certificates.",
+     "sources": [
+      "mofAR"
+     ],
+     "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1603"
+    },
+    {
+     "type": "decision",
+     "ref": "LBP value for stamp duty",
+     "date": "2026-07-27",
+     "gist": "Sets the LBP value of foreign-currency amounts, deeds and writings for stamp duty.",
+     "sources": [
+      "mofAR"
+     ],
+     "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1611"
+    }
+   ]
+  },
+  {
+   "id": "ind",
+   "area": "Indirect taxes and fees",
+   "en": "Indirect taxes and licence fees",
+   "ar": "الضرائب غير المباشرة والرسوم",
+   "ref": "Several laws",
+   "date": null,
+   "status": "In force",
+   "gist": "Consumption taxes and annual licence fees (alcohol, tobacco, energy drinks), exit fees, entertainment tax, the 5% fee on food, drink and lodging, and service fees.",
+   "articles": [
+    "Monthly forms غ1 (5% on food, drink, lodging), غ6 (exit fee), غ18 (entertainment tax)"
+   ],
+   "mofPage": "https://www.finance.gov.lb/ar-lb/Taxation/LRT/IndTax/Pages/default.aspx",
+   "sources": [
+    "f36"
+   ],
+   "branches": [
+    {
+     "type": "law",
+     "ref": "Law 40/2026 (2026 Budget), arts. 23, 36, 39, 44",
+     "date": "2026-02-10",
+     "gist": "USD 50 fee on foreign trucks; new General Security fees; maritime, port and yacht fees (yachts LBP 2.5m to 22m a year); quarry licence LBP 2.3bn plus LBP 75,000 per cubic metre.",
+     "sources": [
+      "cb26"
+     ],
+     "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1504"
+    },
+    {
+     "type": "decision",
+     "ref": "Alcohol, tobacco and energy drinks",
+     "date": "2026-02-04",
+     "gist": "Mechanisms and deadline extensions for the consumption tax on local and re-exported alcohol, annual fees on tobacco sale points and energy drinks, liquor-shop licences and smoking permits in tourist places (2025 and 2026).",
+     "sources": [
+      "mofAR"
+     ],
+     "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1489",
+     "dateLabel": "Feb 2026"
+    },
+    {
+     "type": "decision",
+     "ref": "Passenger exit fee",
+     "date": "2026-07-27",
+     "gist": "Rules for collecting the exit fee on travellers by air or sea.",
+     "sources": [
+      "mofAR"
+     ],
+     "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1612"
+    }
+   ]
+  },
+  {
+   "id": "re",
+   "area": "Property",
+   "en": "Real estate registration and land registry fees",
+   "ar": "رسوم التسجيل العقاري",
+   "ref": "Land registry fee texts",
+   "date": null,
+   "status": "In force",
+   "gist": "Fees of about 6% on transfers of real estate, collected by the land registry (Directorate General of Land Registry and Cadastre, Ministry of Finance).",
+   "articles": [],
+   "mofPage": null,
+   "sources": [
+    "pwcOT"
+   ],
+   "branches": [
+    {
+     "type": "law",
+     "ref": "Law 40/2026 (2026 Budget), arts. 47-49",
+     "date": "2026-02-10",
+     "gist": "Fees on contracts registered in the daily register before 1/1/2020 at LBP 1,500 per USD; flat survey and registration fee of LBP 9m to 60m by area; exemption from extra construction fees if changes are registered and paid before 30/6/2026.",
+     "sources": [
+      "cb26"
+     ],
+     "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1504"
+    },
+    {
+     "type": "notice",
+     "ref": "Sale of unbuilt land",
+     "date": "2026-02-23",
+     "gist": "Conditions for registering the sale of unbuilt land.",
+     "sources": [
+      "mofAR"
+     ],
+     "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1507"
+    },
+    {
+     "type": "notice",
+     "ref": "Unsurveyed property",
+     "date": "2026-03-13",
+     "gist": "Circular on certificates for unsurveyed property and on moving abandoned property and common land to municipalities or individuals.",
+     "sources": [
+      "mofAR"
+     ],
+     "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1524"
+    },
+    {
+     "type": "notice",
+     "ref": "Mount Lebanon land registries",
+     "date": "2026-09-25",
+     "gist": "Unified working of the land registry offices in Mount Lebanon.",
+     "sources": [
+      "mofAR"
+     ],
+     "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1637"
+    }
+   ]
+  },
+  {
+   "id": "cus",
+   "area": "Customs",
+   "en": "Customs Law",
+   "ar": "قانون الجمارك",
+   "ref": "Decree 4461",
+   "date": "2000-12-15",
+   "status": "In force; Cabinet may legislate by decree until 2028",
+   "gist": "Customs duties on imports under the Harmonised System tariff, collected by the Customs Administration under the Minister of Finance.",
+   "articles": [],
+   "mofPage": null,
+   "sources": [],
+   "branches": [
+    {
+     "type": "law",
+     "ref": "Law 144/2019 (2019 Budget), art. 59",
+     "date": "2019-07-31",
+     "gist": "3% extra customs fee on VAT-able imports (fuel, industrial equipment and raw materials excluded), later extended to 31/12/2024.",
+     "sources": [
+      "pwcOT"
+     ]
+    },
+    {
+     "type": "notice",
+     "ref": "Customs exchange rate",
+     "date": "2022-12-01",
+     "gist": "Customs values converted at a rate about ten times higher (MoF letter to the central bank).",
+     "sources": [
+      "aaw"
+     ],
+     "dateLabel": "Dec 2022"
+    },
+    {
+     "type": "law",
+     "ref": "Law 38/2026",
+     "date": "2026-01-05",
+     "gist": "New customs tariff (Schedule No. 1).",
+     "sources": [
+      "md38"
+     ]
+    },
+    {
+     "type": "law",
+     "ref": "Law 40/2026 (2026 Budget), arts. 42, 53, 55",
+     "date": "2026-02-10",
+     "gist": "3% fee payment deadline extended to 31/12/2030. Electric cars: 100% off customs and consumption tax; hybrids 80%; 70% off first registration (five years). Cabinet may legislate on customs by decree until 31/12/2028.",
+     "sources": [
+      "cb26",
+      "nh55"
+     ],
+     "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1504"
+    },
+    {
+     "type": "draft",
+     "ref": "Duties on production inputs",
+     "date": "2026-09-21",
+     "gist": "Draft to bring duties on production inputs back to the Law 38/2026 tariff rates (as reported).",
+     "sources": [
+      "md38"
+     ],
+     "dateLabel": "Sep 2026, draft"
+    }
+   ]
+  },
+  {
+   "id": "pf",
+   "area": "Public finance",
+   "en": "Public Accounting Law and the annual budget",
+   "ar": "قانون المحاسبة العمومية والموازنة العامة",
+   "ref": "Decree 14969",
+   "date": "1963-12-30",
+   "status": "In force",
+   "gist": "How the state budget is prepared, voted and spent. Constitution arts. 81 to 83: taxes and the budget only by law. Art. 86: the government may issue the budget by decree if Parliament does not vote it in time. Art. 12 of the Public Accounting Law: provisional twelfths.",
+   "articles": [
+    "Art. 3: definition of the budget",
+    "Art. 12: provisional twelfth rule",
+    "Constitution art. 86: budget by decree"
+   ],
+   "mofPage": "https://www.finance.gov.lb/en-us/Finance/BI/ABDP/",
+   "sources": [
+    "rfPA",
+    "cb26"
+   ],
+   "branches": [
+    {
+     "type": "law",
+     "ref": "2025 Budget (Decree 56)",
+     "date": "2025-03-11",
+     "gist": "Budget of LBP 445,214bn put in force by decree under Constitution art. 86; published 13/3/2025.",
+     "sources": [
+      "cb25"
+     ]
+    },
+    {
+     "type": "notice",
+     "ref": "Online payment of treasury fees",
+     "date": "2025-11-01",
+     "gist": "Treasury fees collected only by online payment from 1/11/2025.",
+     "sources": [
+      "fs15"
+     ]
+    },
+    {
+     "type": "law",
+     "ref": "Law 40/2026 (2026 Budget)",
+     "date": "2026-02-10",
+     "gist": "LBP 538,415bn of revenue and spending (about USD 6bn at 89,500), zero calculated deficit. Art. 22: currency used to collect taxes and fees.",
+     "sources": [
+      "cb26",
+      "law40",
+      "mofAR"
+     ],
+     "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1504"
+    },
+    {
+     "type": "notice",
+     "ref": "Companies collecting for the Treasury",
+     "date": "2026-03-24",
+     "gist": "Instructions to companies that collect taxes and fees for the Treasury.",
+     "sources": [
+      "mofAR"
+     ],
+     "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1532"
+    },
+    {
+     "type": "law",
+     "ref": "Extra credit for public salaries",
+     "date": "2026-07-20",
+     "gist": "LBP 56.5 trillion added to the 2026 budget for six extra salaries, retroactive (as reported).",
+     "sources": [
+      "nhSal"
+     ],
+     "dateLabel": "Jul 2026"
+    },
+    {
+     "type": "decision",
+     "ref": "Decision 745/1",
+     "date": "2026-09-07",
+     "gist": "Applies art. 22(ج) of Law 40/2026: collecting part of tax revenue in cash dollars.",
+     "sources": [
+      "md745",
+      "mofAR"
+     ],
+     "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1629",
+     "dateLabel": "Sep 2026"
+    },
+    {
+     "type": "decision",
+     "ref": "Contracting collection companies",
+     "date": "2026-09-22",
+     "gist": "Mechanism for contracting companies and institutions to collect taxes and fees.",
+     "sources": [
+      "mofAR"
+     ],
+     "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1631"
+    },
+    {
+     "type": "draft",
+     "ref": "2027 Draft Budget",
+     "date": "2026-09-02",
+     "gist": "About LBP 615 trillion (about USD 6.87bn, up 14.2%), zero-deficit target. Sent to the Cabinet 2/9/2026 and to Parliament 7/10/2026; citizen budget 30/10/2026; Minister's report (فذلكة) 25/11/2026. Not law yet.",
+     "sources": [
+      "nh2027b",
+      "lo2027b",
+      "mofAR"
+     ],
+     "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1644",
+     "dateLabel": "Sep to Nov 2026, draft"
+    },
+    {
+     "type": "notice",
+     "ref": "Paying taxes in cash",
+     "date": "2026-11-01",
+     "gist": "Taxes and fees payable in cash USD or LBP, or by bank card (as reported).",
+     "sources": [
+      "nhCash"
+     ]
+    },
+    {
+     "type": "law",
+     "ref": "Law 72/2026",
+     "date": "2026-11-13",
+     "gist": "Additional credit of LBP 8,950bn in the budget reserve to pay part of EDL dues owed by public bodies.",
+     "sources": [
+      "nh72"
+     ]
+    },
+    {
+     "type": "decision",
+     "ref": "Decision 974/1, amended",
+     "date": "2026-11-18",
+     "gist": "Committee to regulate licensing and monitoring of companies that collect taxes and fees for the Treasury; amended 1/12/2026.",
+     "sources": [
+      "mofAR"
+     ],
+     "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1665",
+     "dateLabel": "18 Nov 2026, amended 1 Dec"
+    }
+   ]
+  },
+  {
+   "id": "special",
+   "area": "Relief and temporary laws",
+   "en": "Special and temporary relief laws",
+   "ar": "قوانين استثنائية ومؤقتة",
+   "ref": "Several laws",
+   "date": null,
+   "status": "Time-limited",
+   "gist": "War-relief exemptions and other temporary measures that cut across several taxes.",
+   "articles": [],
+   "mofPage": null,
+   "sources": [],
+   "branches": [
+    {
+     "type": "law",
+     "ref": "Law 22/2025",
+     "date": "2025-07-11",
+     "gist": "Tax and fee exemptions and suspended deadlines for those hit by the Israeli attacks; art. 5 covers donations and aid.",
+     "sources": [
+      "f26",
+      "mofAR"
+     ]
+    },
+    {
+     "type": "decision",
+     "ref": "Art. 10 of Law 22/2025",
+     "date": "2026-02-11",
+     "gist": "Details of art. 10 (exemptions for those affected).",
+     "sources": [
+      "mofAR"
+     ],
+     "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1498"
+    },
+    {
+     "type": "decision",
+     "ref": "Decision 495/1",
+     "date": "2026-05-15",
+     "gist": "Applies art. 5: exemptions on donations and aid.",
+     "sources": [
+      "f26",
+      "mofAR"
+     ],
+     "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1587"
+    },
+    {
+     "type": "decision",
+     "ref": "Decision 643/1",
+     "date": "2026-07-14",
+     "gist": "Replaces the art. 5 mechanism: exemptions from customs, port fees, consumption tax and VAT on aid from 1/9/2024 to 17/7/2027 for public-law beneficiaries; statement to MoF within one month of the last exempt operation.",
+     "sources": [
+      "f33",
+      "mofAR"
+     ],
+     "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1607"
+    },
+    {
+     "type": "law",
+     "ref": "Law 47/2026",
+     "date": "2026-07-27",
+     "gist": "NSSF late-payment surcharges waived and NSSF debts payable in instalments. This is NSSF, not MoF, but it touches payroll files.",
+     "sources": [
+      "f34"
+     ]
+    }
+   ]
+  }
+ ]
+}

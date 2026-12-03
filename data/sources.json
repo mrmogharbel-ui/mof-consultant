@@ -1,0 +1,310 @@
+{
+ "sources": [
+  {
+   "id": "mofAR",
+   "title": "Ministry of Finance, Arabic homepage: list of decisions, notices and news (1,150 items read)",
+   "url": "https://www.finance.gov.lb/ar-lb/",
+   "how": "mof"
+  },
+  {
+   "id": "mofLRT",
+   "title": "Ministry of Finance, Taxation: Laws and Regulatory Texts",
+   "url": "https://www.finance.gov.lb/ar-lb/Taxation/LRT/Pages/default.aspx",
+   "how": "mof"
+  },
+  {
+   "id": "mofVAT",
+   "title": "Ministry of Finance, VAT laws and regulatory texts (243 items, newest 2023)",
+   "url": "https://www.finance.gov.lb/ar-lb/Taxation/LRT/VAT/Pages/default.aspx",
+   "how": "mof"
+  },
+  {
+   "id": "cb26",
+   "title": "MoF / Institut des Finances Basil Fuleihan, Citizen Budget 2026 (English)",
+   "url": "https://institutdesfinances.gov.lb/sites/default/files/2026-04/Citizen%20Budget%202026-Apr26-En-final_0.pdf",
+   "how": "read"
+  },
+  {
+   "id": "cb25",
+   "title": "MoF / Institut des Finances, Citizen Budget 2025 (Arabic)",
+   "url": "https://institutdesfinances.gov.lb/sites/default/files/2025-05/Budget%20Ar%20IoF%202025.pdf",
+   "how": "excerpt"
+  },
+  {
+   "id": "law40",
+   "title": "L'Orient Today: Aoun issues 2026 budget law, Law 40 of 10 Feb 2026",
+   "url": "https://today.lorientlejour.com/article/1494440/aoun-issues-2026-state-budget-law.html",
+   "how": "excerpt"
+  },
+  {
+   "id": "pwcOT",
+   "title": "PwC Worldwide Tax Summaries, Lebanon: other taxes (reviewed 1 Jul 2026)",
+   "url": "https://taxsummaries.pwc.com/lebanon/corporate/other-taxes",
+   "how": "read"
+  },
+  {
+   "id": "pwcCIT",
+   "title": "PwC Worldwide Tax Summaries, Lebanon: taxes on corporate income",
+   "url": "https://taxsummaries.pwc.com/lebanon/corporate/taxes-on-corporate-income",
+   "how": "read"
+  },
+  {
+   "id": "pwcADM",
+   "title": "PwC Worldwide Tax Summaries, Lebanon: tax administration",
+   "url": "https://taxsummaries.pwc.com/lebanon/corporate/tax-administration",
+   "how": "read"
+  },
+  {
+   "id": "pwcOI",
+   "title": "PwC Worldwide Tax Summaries, Lebanon: other issues",
+   "url": "https://taxsummaries.pwc.com/lebanon/corporate/other-issues",
+   "how": "read"
+  },
+  {
+   "id": "pwcPIT",
+   "title": "PwC Worldwide Tax Summaries, Lebanon: taxes on personal income",
+   "url": "https://taxsummaries.pwc.com/lebanon/individual/taxes-on-personal-income",
+   "how": "read"
+  },
+  {
+   "id": "pwcDEV",
+   "title": "PwC Worldwide Tax Summaries, Lebanon: individual significant developments",
+   "url": "https://taxsummaries.pwc.com/lebanon/individual/significant-developments",
+   "how": "read"
+  },
+  {
+   "id": "f36",
+   "title": "Forvis Mazars Lebanon, Tax Alert 36-2026: MoF memo 2714/ص1 deadline schedule (table read in full)",
+   "url": "https://www.forvismazars.com/lb/fr/content/download/1310289/file/Tax%20Alert%2036-2026%20-%20Schedule%20for%20updated%20legal%20deadlines.pdf",
+   "how": "read"
+  },
+  {
+   "id": "f34",
+   "title": "Forvis Mazars Lebanon, Tax Alert 34-2026: Laws 46 and 47",
+   "url": "https://www.forvismazars.com/lb/fr/content/download/1308523/file/Tax%20Alert%2034-2026%20-%20suspension%20of%20leagal%20deadline%20and%20NSSF%20late%20payment%20waiver%20and%20instalment%20of%20debts.pdf",
+   "how": "excerpt"
+  },
+  {
+   "id": "f32",
+   "title": "Forvis Mazars Lebanon, Tax Alert 32-2026: Decision 642/1 penalty reductions",
+   "url": "https://www.forvismazars.com/lb/fr/content/download/1303119/file/Tax%20Alert%2032-2026%20-%20Penalties%20reduction.pdf",
+   "how": "excerpt"
+  },
+  {
+   "id": "f29",
+   "title": "Forvis Mazars Lebanon, Tax Alert 29-2026: Decision 616/1 (Sayrafa)",
+   "url": "https://www.forvismazars.com/lb/fr/content/download/1301952/file/Tax%20Alert%2029-2026.pdf",
+   "how": "excerpt"
+  },
+  {
+   "id": "d616",
+   "title": "Text of Decision 616/1 (Al-Markazia PDF)",
+   "url": "https://almarkazia.com/uploads/429855/pdf-33476.pdf",
+   "how": "excerpt"
+  },
+  {
+   "id": "f19",
+   "title": "Forvis Mazars Lebanon, Tax Alert 19-2026: Decision 404/1",
+   "url": "https://www.forvismazars.com/lb/en/content/download/1289208/file/Alert%2019-2026%20-%20MOF%20decision%20404-1%20-%20Extension%20of%20Tax%20Deadlines.pdf",
+   "how": "excerpt"
+  },
+  {
+   "id": "f20",
+   "title": "Forvis Mazars Lebanon, Tax Alert 20-2026: Decision 401/2",
+   "url": "https://www.forvismazars.com/lb/en/content/download/1290071/file/Alert%2020-2026%20-%20Stamp%20duty%20penalty%20reduction.pdf",
+   "how": "excerpt"
+  },
+  {
+   "id": "f21",
+   "title": "Forvis Mazars Lebanon, Tax Alert 21-2026: Decisions 427/1 and 429/1",
+   "url": "https://www.forvismazars.com/lb/en/content/download/1292212/file/Alert%2021-2026%20-%20Q1%202026-%20R10%20and%20March%202026%20stamp%20duty%20postponement%20.pdf",
+   "how": "excerpt"
+  },
+  {
+   "id": "f22",
+   "title": "Forvis Mazars Lebanon, Tax Alert 22-2026: Law 330 reports sent via Liban Post",
+   "url": "https://www.forvismazars.com/lb/en/content/download/1293124/file/Alert%2022-2026%20-%20MOF%20notice%20regarding%20revaluation%20reports%20submitted%20via%20Liban%20Post.pdf",
+   "how": "excerpt"
+  },
+  {
+   "id": "f23",
+   "title": "Forvis Mazars Lebanon, Tax Alert 23-2026: NSSF family branch changes",
+   "url": "https://www.forvismazars.com/lb/en/content/download/1293126/file/Alert%2023-2026-%20Amendments%20to%20NSSF%20family%20and%20education%20branch%20.pdf",
+   "how": "excerpt"
+  },
+  {
+   "id": "f24",
+   "title": "Forvis Mazars Lebanon, Tax Alert 24-2026: Decisions 464/1 and 465/1",
+   "url": "https://www.forvismazars.com/lb/fr/content/download/1293623/file/Alert%2024-2026%20-%20Q1-2026%20Non%20resident%20and%202025-R8%20deadline%20extension%20.pdf",
+   "how": "excerpt"
+  },
+  {
+   "id": "f25",
+   "title": "Forvis Mazars Lebanon, Tax Alert 25-2026: Announcement 1281/1 (beneficial owner)",
+   "url": "https://www.forvismazars.com/lb/fr/content/download/1294072/file/Alert%2025-2026%20-%20UBO%2031-03-2026%20deadline%20extension%20.pdf",
+   "how": "excerpt"
+  },
+  {
+   "id": "f26",
+   "title": "Forvis Mazars Lebanon, Tax Alert 26-2026: Decisions 495/1 and 522/1",
+   "url": "https://www.forvismazars.com/lb/fr/content/download/1296408/file/Alert%2026-2026%20-%20MOF%20decision%20495-1%20-%20Exemptions%20on%20donations%20against%20Israeli%20attacks%20-%20Deadline%20extension.pdf",
+   "how": "excerpt"
+  },
+  {
+   "id": "f27",
+   "title": "Forvis Mazars Lebanon, Tax Alert 27-2026: Decision 551/1",
+   "url": "https://www.forvismazars.com/lb/fr/content/download/1298834/file/Tax%20Alert%2027-2026%20-%20CIT%202025%20deadline%20extension.pdf",
+   "how": "excerpt"
+  },
+  {
+   "id": "f28",
+   "title": "Forvis Mazars Lebanon, Tax Alert 28-2026: Decision 571/1",
+   "url": "https://www.forvismazars.com/lb/fr/content/download/1299669/file/Tax%20Alert%2028-2026.pdf",
+   "how": "excerpt"
+  },
+  {
+   "id": "f31",
+   "title": "Forvis Mazars Lebanon, Tax Alert 31-2026: NSSF circular 1461 (fresh USD)",
+   "url": "https://www.forvismazars.com/lb/fr/content/download/1303112/file/Tax%20Alert%2031-2026%20-%20NSSF%20circular%201461-%20payment%20of%20dues%20in%20Fresh%20USD.pdf",
+   "how": "excerpt"
+  },
+  {
+   "id": "f33",
+   "title": "Forvis Mazars Lebanon, Tax Alert 33-2026: Decision 643/1",
+   "url": "https://www.forvismazars.com/lb/fr/content/download/1303882/file/Tax%20Alert%2033-2026%20-%20MOF%20643-1%20%20donations%27%20exemptions%20against%20Israeli%20attacks%20-%20MOL%203402%20-%20schooling%20allowances.pdf",
+   "how": "excerpt"
+  },
+  {
+   "id": "f35",
+   "title": "Forvis Mazars Lebanon, Tax Alert 35-2026: NSSF memo 843",
+   "url": "https://www.forvismazars.com/lb/fr/content/download/1310004/file/Tax%20Alert%2035-2026-%20NSSF%20suspension%20of%20Legal%20deadlines.pdf",
+   "how": "excerpt"
+  },
+  {
+   "id": "fs15",
+   "title": "Forvis Mazars Lebanon, FS Alert 15-2025: online payment of treasury fees",
+   "url": "https://www.forvismazars.com/lb/fr/content/download/1266183/file/FS%20Alert%2015-2025%20-%20Amendment",
+   "how": "excerpt"
+  },
+  {
+   "id": "rf943",
+   "title": "Regfollower: MoF decisions 941/1, 942/1, 943/1",
+   "url": "https://regfollower.com/lebanon-mof-issues-three-decisions-on-tax-deadlines-vat-fines/",
+   "how": "excerpt"
+  },
+  {
+   "id": "rf801",
+   "title": "Regfollower: Decision 801/1, 1.5% advance tax on imports",
+   "url": "https://regfollower.com/lebanon-sets-import-tax-payment-rules/",
+   "how": "excerpt"
+  },
+  {
+   "id": "rf45",
+   "title": "Regfollower: inheritance tax procedures under art. 45",
+   "url": "https://regfollower.com/lebanon-sets-inheritance-tax-procedures-under-2026-budget-law/",
+   "how": "read"
+  },
+  {
+   "id": "rfPA",
+   "title": "Regfollower: 2026 draft budget (cites Public Accounting Law, Decree 14969 of 30/12/1963)",
+   "url": "https://regfollower.com/?p=72491",
+   "how": "excerpt"
+  },
+  {
+   "id": "lbci",
+   "title": "LBCI: penalty settlement decision, deadline 30 Jun 2026",
+   "url": "https://www.lbcgroup.tv/news/lebanon-news/906513/lebanons-finance-minister-sets-june-2026-deadline-for-settlement-of-ta/en",
+   "how": "excerpt"
+  },
+  {
+   "id": "nh0922",
+   "title": "An-Nahar: two decisions on settling and reducing tax fines (22 Sep 2026)",
+   "url": "https://www.annahar.com/economy/350022/لبنان-جابر-يحيل-أكثر-من-مئة-مؤسسة-كبرى-إلى-النيابة-المالية",
+   "how": "excerpt"
+  },
+  {
+   "id": "nh72",
+   "title": "An-Nahar: Law 72 of 13 Nov 2026 (additional credit for EDL dues)",
+   "url": "https://www.annahar.com/lebanon/366266/قانون-فتح-اعتماد-إضافي-لتسديد-مستحقات-كهربا-لبنان-ينشر-في-الجريدة-الرسمية",
+   "how": "excerpt"
+  },
+  {
+   "id": "nh55",
+   "title": "An-Nahar: art. 55 of the 2026 budget (customs by decree)",
+   "url": "https://www.annahar.com/economy/279794/%D8%A3%D8%AB%D8%B1-%D8%AA%D8%B6%D8%AE%D9%85%D9%8A-%D9%85%D8%A4%D9%83%D8%AF-%D9%84%D9%84%D8%B6%D8%B1%D8%A7%D8%A6%D8%A8-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%88%D8%B1%D9%81%D8%B6-%D9%85%D8%B1%D8%AA%D9%82%D8%A8-%D9%84%D8%B1%D9%81%D8%B9-%D8%A7%D9%84%D9%80tva-%D9%81%D9%8A-%D8%A7%D9%84%D8%A8%D8%B1%D9%84%D9%85%D8%A7%D9%86-%D8%A7%D9%84%D9%84%D8%A8%D9%86%D8%A7%D9%86%D9%8A",
+   "how": "excerpt"
+  },
+  {
+   "id": "md745",
+   "title": "Al-Modon: Decision 745/1 (collecting taxes in cash dollars)",
+   "url": "https://www.almodon.com/economy/2026/09/07/%D8%A2%D9%84%D9%8A%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%84%D8%A7%D9%85%D8%AA%D8%B5%D8%A7%D8%B5-%D8%AF%D9%88%D9%84%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B3%D9%88%D9%82-%D9%84%D8%B5%D8%A7%D9%84%D8%AD-%D8%A7%D9%84%D8%AE%D8%B2%D9%8A%D9%86%D8%A9",
+   "how": "excerpt"
+  },
+  {
+   "id": "md38",
+   "title": "Al-Modon: production-input duties and the Law 38/2026 tariff",
+   "url": "https://www.almodon.com/economy/2026/09/21/%D8%AC%D8%A7%D8%A8%D8%B1-%D9%8A%D8%AE%D9%81%D8%B6-%D8%A7%D9%84%D8%B1%D8%B3%D9%88%D9%85-%D8%B9%D9%84%D9%89-%D9%85%D8%AF%D8%AE%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%A5%D9%86%D8%AA%D8%A7%D8%AC",
+   "how": "excerpt"
+  },
+  {
+   "id": "nh2027a",
+   "title": "An-Nahar: 2027 draft budget, art. 17 (foreign-source income)",
+   "url": "https://www.annahar.com/economy/347565/من-المطربين-إلى-الحلاقين-المالية-توسع-دائرة-الضرائب-على-إيرادات-الخارج",
+   "how": "excerpt"
+  },
+  {
+   "id": "nh2027b",
+   "title": "An-Nahar: 2027 draft budget figures",
+   "url": "https://annahar.com/economy/343934/مشروع-موازنة-2027-الرواتب-والمنافع-الاجتماعية-تبتلع-نصف-النفقات-العامة",
+   "how": "excerpt"
+  },
+  {
+   "id": "lo2027",
+   "title": "L'Orient Today: 2027 draft, taxes on holding and offshore companies",
+   "url": "https://today.lorientlejour.com/article/1546499/2027-draft-budget-fourfold-increase-in-taxes-on-holding-and-offshore-companies.html",
+   "how": "excerpt"
+  },
+  {
+   "id": "lo2027b",
+   "title": "L'Orient Today: Salam on the 2027 draft sent to Parliament",
+   "url": "https://today.lorientlejour.com/article/1550113/lebanon-economy-set-to-contract-64-salam-says-while-announcing-spending-to-reduce-the-burden-on-households.html",
+   "how": "excerpt"
+  },
+  {
+   "id": "loSay",
+   "title": "L'Orient Today: new Sayrafa tax mechanism, threshold USD 100,000",
+   "url": "https://today.lorientlejour.com/article/1539802/finance-ministry-sets-new-mechanism-for-sayrafa-tax-raises-threshold-to-100000.html",
+   "how": "excerpt"
+  },
+  {
+   "id": "nhStamp",
+   "title": "An-Nahar: stamp duty no longer collected on form ص14 from 1 Jan 2026",
+   "url": "https://www.annahar.com/economy/265954/%D9%82%D8%B1%D8%A7%D8%B1-%D9%84%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D9%85%D8%A7%D9%84-%D8%AD%D9%88%D9%84-%D8%B7%D8%B1%D9%82-%D8%AA%D8%A3%D8%AF%D9%8A%D8%A9-%D8%B1%D8%B3%D9%85-%D8%A7%D9%84%D8%B7%D8%A7%D8%A8%D8%B9-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A",
+   "how": "excerpt"
+  },
+  {
+   "id": "nhCash",
+   "title": "An-Nahar: taxes payable in cash USD or LBP, or by card (1 Nov 2026)",
+   "url": "https://www.annahar.com/lebanon/362396/تسديد-الضرائب-والرسوم-بالدولار-متاحا-نقدا-بالدولار-والليرة-أو-عبر-البطاقات-المصرفية",
+   "how": "excerpt"
+  },
+  {
+   "id": "nhSal",
+   "title": "An-Nahar: additional LBP 56.5 trillion credit for six extra salaries",
+   "url": "https://www.annahar.com/economy/331575/قوانين-جديدة-تثقل-المالية-العامة-اللبنانية-حاصباني-تشريع-بلا-دراسة-ونفقات-تتجاوز-الإيرادات",
+   "how": "excerpt"
+  },
+  {
+   "id": "tayyar",
+   "title": "Tayyar.org: January 2026 extensions (VAT Q4 2025, R10, 2023-2024 returns)",
+   "url": "https://www.tayyar.org/News/Lebanon/701203",
+   "how": "excerpt"
+  },
+  {
+   "id": "aaw",
+   "title": "Asharq Al-Awsat: tenfold increase in the customs exchange rate (Dec 2022)",
+   "url": "https://english.aawsat.com/home/article/4005611/lebanon-tenfold-increase-customs-duties",
+   "how": "excerpt"
+  }
+ ]
+}
