@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-03",
+ "asOf": "2026-12-04",
  "laws": [
   {
    "id": "itl",
@@ -130,6 +130,16 @@
      ]
     },
     {
+     "type": "notice",
+     "ref": "Notice 4957/ص1 (Sayrafa)",
+     "date": "2025-12-30",
+     "gist": "Under Decision 647/1 and art. 93 of Law 324/2024: extra 17% tax on Sayrafa profits for anyone whose Sayrafa operations exceeded USD 15,000 in 2021, 2022 or 2023, even if the profit was already declared; return on form 5ت on paper at Liban Post, payment on form ص18. Verification penalty 10% a month from 1/6/2025 and late-payment 2% a month, with reductions under Decision 1065/1 of 30/12/2025. MoF clarifications published 5/1/2026.",
+     "sources": [
+      "nhSay0105"
+     ],
+     "link": "https://www.annahar.com/economy/267058/"
+    },
+    {
      "type": "decision",
      "ref": "Extension of 2023-2024 returns",
      "date": "2026-01-20",
@@ -141,17 +151,6 @@
      "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1481"
     },
     {
-     "type": "law",
-     "ref": "Law 40/2026 (2026 Budget), income tax articles",
-     "date": "2026-02-10",
-     "gist": "Art. 27: 1.5% advance tax on imports by non-filers. Art. 28: fixed-asset ceiling for new industrial enterprises raised to LBP 23bn. Art. 40: Law 330 revaluation deadline extended. Art. 52: exceptional 17% tax on Sayrafa profits above USD 100,000 (salaries excluded).",
-     "sources": [
-      "cb26",
-      "law40"
-     ],
-     "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1504"
-    },
-    {
      "type": "decision",
      "ref": "Extensions for lump-sum taxpayers",
      "date": "2026-02-04",
@@ -161,6 +160,17 @@
      ],
      "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1535",
      "dateLabel": "Feb to Mar 2026"
+    },
+    {
+     "type": "law",
+     "ref": "Law 40/2026 (2026 Budget), income tax articles",
+     "date": "2026-02-10",
+     "gist": "Art. 27: 1.5% advance tax on imports by non-filers. Art. 28: fixed-asset ceiling for new industrial enterprises raised to LBP 23bn. Art. 40: Law 330 revaluation deadline extended. Art. 52: exceptional 17% tax on Sayrafa profits above USD 100,000 (salaries excluded).",
+     "sources": [
+      "cb26",
+      "law40"
+     ],
+     "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1504"
     },
     {
      "type": "notice",
@@ -394,6 +404,17 @@
     },
     {
      "type": "decision",
+     "ref": "Amendment of Decision 1022/1 (transport allowance)",
+     "date": "2026-07-08",
+     "dateLabel": "Jul 2026",
+     "gist": "Amends art. 2 of Decision 1022/1 of 11/11/2016: employers may pay a transport allowance for hard-to-document expenses of up to LBP 3 million per working day in Lebanon and LBP 9 million per working day abroad. In force on publication in the Official Gazette.",
+     "sources": [
+      "mtv0708"
+     ],
+     "link": "https://www.mtv.com.lb/news/1715254"
+    },
+    {
+     "type": "decision",
      "ref": "Decision 835/1",
      "date": "2026-09-18",
      "gist": "Settlement of verification and collection fines on salary tax under self-assessment documents issued from 16/11/2022.",
@@ -473,6 +494,47 @@
      ]
     },
     {
+     "type": "decision",
+     "ref": "Fine settlement decision 2022",
+     "date": "2022-05-12",
+     "dateLabel": "May 2022",
+     "gist": "Under Law 662/2005, for violations from 1/8/2019: proportional verification fines cut 85%, fixed fines 60% (minimum LBP 50,000 per tax period), late-payment fines 75%; reductions above LBP 1bn need Cabinet approval; valid to 31/12/2022.",
+     "sources": [
+      "mtv2022"
+     ],
+     "link": "https://www.mtv.com.lb/news/1281175"
+    },
+    {
+     "type": "decision",
+     "ref": "Press report 2022-11-24",
+     "date": "2022-11-24",
+     "gist": "MoF document, not read yet: وزير الماليّة يُصدر 6 قرارات مهمّة... إليكم تفاصيلها (صور)",
+     "sources": [
+      "gnewsAR"
+     ],
+     "link": "https://news.google.com/rss/articles/CBMixwNBVV95cUxPTk9JbWczQWI4dlhJNXJkcjdwNGJPWkpMaDZQdjd4SVBaeTFCNlliXzZOWmNyX2ZUeVFpcDJmeXE1RE10R3RMUTB5am1nOHpQOTVLMXVmbjNDUFpab1ppYWl1RjBZQnI1U3Etdm4waGNuTlVmNTdYUlRnZzF5RUpUN1dvblRHVnpmZWNKT1NmYXNZTW5wOXlKcDFrdncyU3g4czB2cVh1QTdkQm45YzQzT213V3Mxa0VYem9EWHBCTlpsOWhkcmdtSGNJdDFuRTladXVkV01yb1JzdVh5d2hETV9QTkZNbkdpTW4wMkR5c2xtd2hCNTVTWC1hYTZIdGdTbThoTEVfaWhOazJyVDNTTGx4ZW5NQ2VZam5URzM4TmN6TjFfQXZoUVZEYkYzcHhzZWFDSVl4eUJHd2tIR1hqX3R4QVo0LUZ0ZHJMbEsybDJmVmJaRjZrMDBsODBaX2oya1VYV2s4MThYb19wLWJLYzIzLWxMN1JZT3ZUUHNfQ0ctNm5BTUpBZkEyVUNjUTZvLU0yekNyM3JkRkpIc1ZpRV9TbWdxcXNucmZJazlQd3dQaU12WXNLdndlOGR0dlBLZVdiM3FORQ?oc=5"
+    },
+    {
+     "type": "decision",
+     "ref": "Press report 2023-01-10",
+     "date": "2023-01-10",
+     "gist": "MoF document, not read yet: قرار لوزير المالية... ماذا جاء فيه؟",
+     "sources": [
+      "gnewsAR"
+     ],
+     "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxNXzFYVncyLVRxYng1NXJxMUR1cFdHelFHaVplRmpRc3RxT2xJVGJLQmxDZWdubnNnT3dqNlZ4TF9YNGU0VWVaNHB5QkFBNjVYTXFDZng4SDZJNjhsUHROdnp4TzFVYk5TTEFmdmM4SFc1NUtiNnlKQ2ROd2xZdktzd0hXNXc1bXRwQkQzdEg1T015TUl4dmJvZU9RaHg5RlZwbWZSQmhOb2hjbDREZVdYQ3lNZEp6NS1SQ09ubUlxc2plYnp4SDFVMEN2dE9yV2V6Y25iY3hGd3JqUVRCV3VNR2lQUmkxM3dRbUN0SnUwRzhHVS16MXVpTFU3Z1g1R09WdjVReVQ4WU5zRDFfMTZrNTlVV0ZONzZHdDA4YWNqOEFVdnUxTUk1cjB3REF2R2xUWU5KRGVObnd1cDZ2TW84OFotbFAyVTBuVlRFVWZtX2w?oc=5"
+    },
+    {
+     "type": "decision",
+     "ref": "Press report 2023-12-21",
+     "date": "2023-12-21",
+     "gist": "MoF document, not read yet: قرار لوزير المالية حول تسوية الغرامات",
+     "sources": [
+      "gnewsAR"
+     ],
+     "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxNVTZTcFVRX0JUN21xN0ZZamNZY3lBci1UV05oZC16UkNZMVVFcTJmcjNmOEgteTh0d0dvLXVVa0RJM3BCSEdhS0hJR1VILVRBbE1aaEJGVlEtOTBGRWkzdE5RUG5CeDhKSlluS2RZSVNtX05HMEVtWHVwWjZGZXZFb3JVNWhBcy1IZXFNYVlLeElNWllXX2diVmJ2UEplbmF3Qm82MGlkOS1tdUVyVmJYZHFHT0kxZGwyNHdfeTJlWHBxWnR2SGpET25HcHVVVWU4LVYzd0E3N2Z1dlVHbFNyOW9hbG9NTkpuVm1jTFI2R2pWYWxwQXgweXY5TkMwTDN1VFYxRVV5aUNPaTFEZENhVWc0aXBHakJfcW5sMEhaUl9mYmdWcXVRam1TLTZtT2RsbmRmME4tUm14QmRZR29mYkpWMXNZSldWWGJ6emE1UnA3QQ?oc=5"
+    },
+    {
      "type": "law",
      "ref": "Law 324/2024, arts. 74 and 77",
      "date": "2024-02-12",
@@ -480,6 +542,67 @@
      "sources": [
       "pwcADM"
      ]
+    },
+    {
+     "type": "decision",
+     "ref": "Press report 2024-02-20",
+     "date": "2024-02-20",
+     "gist": "MoF document, not read yet: 3 قرارات لوزير المالية تتعلق بتمديد مهل",
+     "sources": [
+      "gnewsAR"
+     ],
+     "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxQVm5IZkFuS05TWURKZUJfUHFzTGpDczdHaXd0RTJhamtXZjJiWHdXY01McmlObUNtVFlXVjBtYmdaYm56SkJIT0xPbTU1SlVZUmoyeXltcHIxbDVfOTdRc3BTM0RydHhZU0pLWmtoVzllTkZpRUFoVzQtak9seWFuWFNWMks0cDU4WmVTV0JiNndIMkswMmIza3FHMDdyeWlxcDlDbzZCMWlVTmRrSnJlbVVpSGNtTjVkdmRsMGMyRTI4T2xmSy1mdWN6V1BIbksycDFETVlWUV9iSjlQTVJBM2RnZEY3aWhETUQtSlVOZHQ5bFdKcHFOQlcxMGo3SU52MjNpOXVJeWY4TzhZV3hkM1ZZSU84SEV5Z2hZcmxJcGlkOXhVVUVwQkhIeEFRZ1FmRG1xbUZJTXhBaVJRaHRNLVl1dkR1cG9EVUVnblZwWDhoX1pk?oc=5"
+    },
+    {
+     "type": "decision",
+     "ref": "Press report 2024-07-19",
+     "date": "2024-07-19",
+     "gist": "MoF document, not read yet: قرار لوزير المالية… هذا ما جاء فيه",
+     "sources": [
+      "gnewsAR"
+     ],
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE85WWJ4UVVmNjM0cHI5N0hsY2RCZUNIdW5ublJZY0pxNFdjQXNJaVpYdFFLR0p0T2x1Q2J6Mk43aDVKSGFGa0RCNE5aS0w2cVpjWEtYT0JQQUFoR1RQa2N1WVRsbVIyQdIBa0FVX3lxTE9XV3NSNTlaQUxpMzFMcERLUWFCUUN2akREdHozOVo3ek5KYTdGalc3ZjVvQUU0WUw3VTBDTDRJalZ6SVpNQm1XWWFVbGw2TGtfbV9vTkRMVll6akJDMVE1R1drdmRERkRxMjlr?oc=5"
+    },
+    {
+     "type": "decision",
+     "ref": "Press report 2025-01-14",
+     "date": "2025-01-14",
+     "gist": "MoF document, not read yet: قرار جديد لوزير المالية",
+     "sources": [
+      "gnewsAR"
+     ],
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9QNHNRNndkcHBsTE9lSUwwem5mdGk4bWpRa1V4T0plaFJiTmlCZ0JHaml6ZERoWWRIb1hudVNsX0ZRa21od3dseGJLZkY2SUdITFB4TXZsTDJLTkZYZXQzWXBUejFSZ9IBa0FVX3lxTFAyOUlzODBVandaUXRUenV3TklLc1AwTXdHNFVoa21kYm5uQ2l0c3QwSmFONkpuNHdYVnhKTzhPNTJ4bEVRdm9xY3dJUEVKNldwb2s3X3dJZlhuN2xDYzZ4X2xiQWg2bzctSWVJ?oc=5"
+    },
+    {
+     "type": "decision",
+     "ref": "Press report 2025-01-15",
+     "date": "2025-01-15",
+     "gist": "MoF document, not read yet: وزير المالية أصدر قرارين يتعلقان بتمديد مهل تصاريح وتأدية ضريبة",
+     "sources": [
+      "gnewsAR"
+     ],
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9oaFJHQVRZMklqcjRDWWdYZTlyYXVndlNTSW91d1lZdnJyRnloRUNwNkJlazA4SVQ3cXhONGZ5ZFpqVzZUTnNFZDhpdnFFMGhjdG5EMFBlTE43SmVUWENrTjV2enQ?oc=5"
+    },
+    {
+     "type": "decision",
+     "ref": "Decision 336/1",
+     "date": "2025-03-12",
+     "dateLabel": "Mar 2025",
+     "gist": "Settlement of verification and collection fines: reductions up to 75%, and up to 100% for public administrations, public institutions and municipalities; deadlines by category, the last on 30/9/2025.",
+     "sources": [
+      "lbc336"
+     ],
+     "link": "https://www.lbcgroup.tv/news/lebanon-news/842913/lebanons-finance-minister-issues-decision-to-reduce-tax-fines/en"
+    },
+    {
+     "type": "decision",
+     "ref": "Press report 2025-06-25",
+     "date": "2025-06-25",
+     "gist": "MoF document, not read yet: وزير المال يعدّل هذا القرار",
+     "sources": [
+      "gnewsAR"
+     ],
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5BTmZpZ1BxVUxCVUV4Q2diZTR4OVRnaTVRSDVGcDd5b3kyNzVqVm5ldVJPRHJqVXZtUld5Zm9mUGhIeXFKeVpMQWhEZw?oc=5"
     },
     {
      "type": "law",
@@ -490,6 +613,37 @@
       "mofLRT"
      ],
      "dateLabel": "2025"
+    },
+    {
+     "type": "decision",
+     "ref": "Press report 2025-07-17",
+     "date": "2025-07-17",
+     "gist": "MoF document, not read yet: قرار جديد من وزير المالية.. ماذا يتضمن؟",
+     "sources": [
+      "gnewsAR"
+     ],
+     "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxPbE9ZY3JBQ1Y3T1lmQWJvMWx0YWVBNkQ2a3FCNDZ0bXZzZXJBalF6VVdKWl9EdkZjREVaWmRMQkQzbm5SanRSdmVNRWhyUWFyRWZjeENYckxJd3lkbXJtUTZBZWp1WkNOVnZWWVJQcXQ1b2J4SzNER3NPczUta1l6THdaeDNUTUUza05pcVl1amhhWGllaWpLbWZhZ0NINGt2X1pBUHBaeVJiWHJ2WURpbDhmTXduSW1jeXI1V0hPR3lQTTZsVzMwRi1HcGRTaGpoblo4U1VTSmVOQml1Z042Rk5pSHJVYk1pUTU0aGhRM2NUdTUwdzhHMW51UVUtTTljZUp5VDYxNnNfS0xtdElHUERheGwzdXJvZ0pTQnAydEIyOVl4SEpmQjFEc05BSGZTOFp5VlVWMVNPU3lvcnR6U21femw?oc=5"
+    },
+    {
+     "type": "decision",
+     "ref": "Decision 768/1 (2025)",
+     "date": "2025-09-03",
+     "gist": "Q2 2025 fines on salary tax, non-resident tax and VAT (returns due 15/7/2025 and 21/7/2025): proportional fines cut up to 85%, fixed up to 60%, late-payment up to 75%, until 30/9/2025. Fines under LBP 200,000 or USD/EUR 5 excluded; reductions above LBP 5bn (USD 55,850) go to the Cabinet. Refers to Decision 583/1 of 23/6/2025.",
+     "sources": [
+      "ld768"
+     ],
+     "link": "https://www.lebanondebate.com/article/738646"
+    },
+    {
+     "type": "decision",
+     "ref": "Decision 872/1 extension and 2023-2024 returns",
+     "date": "2025-12-30",
+     "dateLabel": "Dec 2025",
+     "gist": "Three decisions: Decision 872/1 of 23/10/2025 (fine settlement on assessment documents issued from 16/11/2022) extended from 30/12/2025 to 15/2/2026; 2023 and 2024 annual income tax returns, M18, the annual arts. 41-42 declaration and Title III tax extended from 30/12/2025 to 15/1/2026; 2024 returns and payment of actual-profit taxpayers and paper filers extended to 15/1/2026.",
+     "sources": [
+      "t961dec25"
+     ],
+     "link": "https://961today.com/208662"
     },
     {
      "type": "law",
@@ -770,6 +924,16 @@
       "mofAR"
      ],
      "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1658"
+    },
+    {
+     "type": "decision",
+     "ref": "Decision 1024/1",
+     "date": "2026-12-01",
+     "gist": "Settlement of VAT verification and collection fines on self-assessment documents issued from 16/11/2022 (Decision 834/1) extended again, to 30/12/2026 inclusive, citing the security situation and the economy.",
+     "sources": [
+      "mtv1024"
+     ],
+     "link": "https://www.mtv.com.lb/news/1763811"
     }
    ]
   },
@@ -878,6 +1042,17 @@
    "mofPage": "https://www.finance.gov.lb/ar-lb/Taxation/LRT/Inherit/Pages/default.aspx",
    "sources": [],
    "branches": [
+    {
+     "type": "notice",
+     "ref": "Memo on settling estates",
+     "date": "2025-04-15",
+     "dateLabel": "Apr 2025",
+     "gist": "Heirs, donees or beneficiaries may file, within six months of the death or gift, a report by a BDL-approved real-estate expert (property) and a licensed accountant (company shares) and settle the estate on that basis without waiting for the tax unit's valuation, bearing full civil and criminal responsibility. Recalls art. 21: declaration within 90 days of death, documents within 6 months.",
+     "sources": [
+      "lbcEst"
+     ],
+     "link": "https://www.lbcgroup.tv/news/lebanon/849116/"
+    },
     {
      "type": "law",
      "ref": "Law 40/2026 (2026 Budget), art. 45",
@@ -990,7 +1165,7 @@
      "type": "notice",
      "ref": "Form ص14 stopped",
      "date": "2026-01-01",
-     "gist": "Collection companies stop collecting stamp duty on form ص14.",
+     "gist": "Decision cancelling Decision 768/1 of 22/12/2022 (how stamp duty under art. 46 of Law 10/2022 is paid). Collection companies stop collecting stamp duty on form ص14 from 1/1/2026; an explanatory memo confirms that paying through a licensed stamping machine is valid if the required data is on the invoice or receipt, including electronic ones.",
      "sources": [
       "nhStamp"
      ],
@@ -1079,16 +1254,6 @@
    ],
    "branches": [
     {
-     "type": "law",
-     "ref": "Law 40/2026 (2026 Budget), arts. 23, 36, 39, 44",
-     "date": "2026-02-10",
-     "gist": "USD 50 fee on foreign trucks; new General Security fees; maritime, port and yacht fees (yachts LBP 2.5m to 22m a year); quarry licence LBP 2.3bn plus LBP 75,000 per cubic metre.",
-     "sources": [
-      "cb26"
-     ],
-     "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1504"
-    },
-    {
      "type": "decision",
      "ref": "Alcohol, tobacco and energy drinks",
      "date": "2026-02-04",
@@ -1098,6 +1263,16 @@
      ],
      "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1489",
      "dateLabel": "Feb 2026"
+    },
+    {
+     "type": "law",
+     "ref": "Law 40/2026 (2026 Budget), arts. 23, 36, 39, 44",
+     "date": "2026-02-10",
+     "gist": "USD 50 fee on foreign trucks; new General Security fees; maritime, port and yacht fees (yachts LBP 2.5m to 22m a year); quarry licence LBP 2.3bn plus LBP 75,000 per cubic metre.",
+     "sources": [
+      "cb26"
+     ],
+     "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1504"
     },
     {
      "type": "decision",
@@ -1126,6 +1301,16 @@
     "pwcOT"
    ],
    "branches": [
+    {
+     "type": "decision",
+     "ref": "Press report 2024-07-30",
+     "date": "2024-07-30",
+     "gist": "MoF document, not read yet: قرار لوزير المالية بتمديد مهلة احتساب الرسوم على أساس 1507.50 ليرة للدولار بأمانات السجل العقاري",
+     "sources": [
+      "gnewsAR"
+     ],
+     "link": "https://news.google.com/rss/articles/CBMisANBVV95cUxPckp0MjhmZTVvQzZSVEVBb19hZTdGNVF4X3J2WEwyTFRDTVdpcGZBMHlHUVB4a3BtTlJjLXhIRVVFa0l6TDBMQUswWDBJQmFJODBPMi1qblk2NTBZM1VlZ0NCQUpPdEVwOG9BX3BMdzFaUjl0Yzh0YXpBSUZXMEtyMnluTy14dmwtOUo1R2dWWk9GRl9mZXhhNE9MSUlsNGtjRTFOSVQxdjIyX3R3TFlueldpV3l5bmg1TDJmSHlxU1BRYU5rNWNsNS1BNXptb1E3Rzh2N2pYY1V1REw3dUs3UW9YSlZTZVF4QmhidHVmN0FXV245U2wzWmFaZ0JabXJZUE94UWdQRzVHYlhxS0ZLYUVncG5rRWphVzYzOUpjWU1MSXp6b0xSNFRHenNJZnZxWUFQQ3JEcFFxM2F4dGowYXFBZkU4eWhoNzJLeWRCeTZrcFdKazZtT1VMZjk1YVhXWUF5SXNwSXdrS25WSXBIRFV4NnBXTW1JdjFVbklwSXdSVWszQWJZY3lHU09PbS1LaV8wVzhpSUZzaDVOdklRby1WVWhBbzl1Q1ZQN2NkXzQ?oc=5"
+    },
     {
      "type": "law",
      "ref": "Law 40/2026 (2026 Budget), arts. 47-49",
@@ -1303,6 +1488,19 @@
      "dateLabel": "Jul 2026"
     },
     {
+     "type": "draft",
+     "ref": "2027 Draft Budget",
+     "date": "2026-09-02",
+     "gist": "About LBP 615 trillion (about USD 6.87bn, up 14.2%), zero-deficit target. Sent to the Cabinet 2/9/2026 and to Parliament 7/10/2026; citizen budget 30/10/2026; Minister's report (فذلكة) 25/11/2026. Not law yet.",
+     "sources": [
+      "nh2027b",
+      "lo2027b",
+      "mofAR"
+     ],
+     "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1644",
+     "dateLabel": "Sep to Nov 2026, draft"
+    },
+    {
      "type": "decision",
      "ref": "Decision 745/1",
      "date": "2026-09-07",
@@ -1323,19 +1521,6 @@
       "mofAR"
      ],
      "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1631"
-    },
-    {
-     "type": "draft",
-     "ref": "2027 Draft Budget",
-     "date": "2026-09-02",
-     "gist": "About LBP 615 trillion (about USD 6.87bn, up 14.2%), zero-deficit target. Sent to the Cabinet 2/9/2026 and to Parliament 7/10/2026; citizen budget 30/10/2026; Minister's report (فذلكة) 25/11/2026. Not law yet.",
-     "sources": [
-      "nh2027b",
-      "lo2027b",
-      "mofAR"
-     ],
-     "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1644",
-     "dateLabel": "Sep to Nov 2026, draft"
     },
     {
      "type": "notice",

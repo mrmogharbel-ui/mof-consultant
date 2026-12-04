@@ -1,6 +1,6 @@
 {
- "lastRun": "2026-12-03T13:24:05.722Z",
- "newThisRun": 0,
+ "lastRun": "2026-12-04T04:35:58.072Z",
+ "newThisRun": 46,
  "sources": [
   {
    "id": "mof-ar",
@@ -29,81 +29,81 @@
   {
    "id": "lrt-tp",
    "name": "MoF texts: tax procedures",
-   "ok": true,
-   "items": 186,
+   "ok": false,
+   "items": 0,
    "added": 0,
-   "note": ""
+   "note": "HTTP 503"
   },
   {
    "id": "lrt-profits",
    "name": "MoF texts: income tax on profits (Title I)",
-   "ok": true,
-   "items": 310,
+   "ok": false,
+   "items": 0,
    "added": 0,
-   "note": ""
+   "note": "HTTP 503"
   },
   {
    "id": "lrt-salary",
    "name": "MoF texts: salaries and wages (Title II)",
-   "ok": true,
-   "items": 68,
+   "ok": false,
+   "items": 0,
    "added": 0,
-   "note": ""
+   "note": "HTTP 503"
   },
   {
    "id": "lrt-capital",
    "name": "MoF texts: movable capital (Title III)",
-   "ok": true,
-   "items": 51,
+   "ok": false,
+   "items": 0,
    "added": 0,
-   "note": ""
+   "note": "HTTP 503"
   },
   {
    "id": "lrt-vat",
    "name": "MoF texts: VAT",
-   "ok": true,
-   "items": 249,
+   "ok": false,
+   "items": 0,
    "added": 0,
-   "note": ""
+   "note": "HTTP 503"
   },
   {
    "id": "lrt-bpt",
    "name": "MoF texts: built property tax",
-   "ok": true,
-   "items": 252,
+   "ok": false,
+   "items": 0,
    "added": 0,
-   "note": ""
+   "note": "HTTP 503"
   },
   {
    "id": "lrt-inherit",
    "name": "MoF texts: transfer fee (inheritance)",
-   "ok": true,
-   "items": 75,
+   "ok": false,
+   "items": 0,
    "added": 0,
-   "note": ""
+   "note": "HTTP 503"
   },
   {
    "id": "lrt-indirect",
    "name": "MoF texts: indirect taxes and stamp duty",
-   "ok": true,
-   "items": 82,
+   "ok": false,
+   "items": 0,
    "added": 0,
-   "note": ""
+   "note": "HTTP 503"
   },
   {
    "id": "news-ar",
    "name": "Google News (Arabic): Lebanese MoF decisions",
    "ok": true,
-   "items": 20,
-   "added": 0,
+   "items": 54,
+   "added": 45,
    "note": ""
   },
   {
    "id": "news-en",
    "name": "Google News (English): Lebanon Ministry of Finance tax",
    "ok": true,
-   "items": 37,
-   "added": 0,
+   "items": 9,
+   "added": 1,
    "note": ""
   }
  ]

@@ -1941,73 +1941,127 @@
   "287287f561c9aa": "2026-12-03",
   "fcfc3da01ba319": "2026-12-03",
   "d379d771d0e826": "2026-12-03",
-  "77b6056b5e9a2d": "2026-12-03"
+  "77b6056b5e9a2d": "2026-12-03",
+  "828c49615bd6fb": "2026-12-04",
+  "e7ea7d034a5335": "2026-12-04",
+  "fb506cb1b33327": "2026-12-04",
+  "7eac31532a8575": "2026-12-04",
+  "fa628e66104f5b": "2026-12-04",
+  "f1ce7d10dcab6f": "2026-12-04",
+  "7c266943d59870": "2026-12-04",
+  "b4a11d28650040": "2026-12-04",
+  "dd5ff1268b109d": "2026-12-04",
+  "4567a70fa64874": "2026-12-04",
+  "7d68c8e4119a1f": "2026-12-04",
+  "7005584c8dd4c4": "2026-12-04",
+  "1841d76c145377": "2026-12-04",
+  "86965e1a1240b0": "2026-12-04",
+  "7dae8aaeab83d3": "2026-12-04",
+  "08d773e190a86b": "2026-12-04",
+  "a053fde3512fb3": "2026-12-04",
+  "2f925137cc11c1": "2026-12-04",
+  "0af8eafcfb62b9": "2026-12-04",
+  "d3c004cb2d1636": "2026-12-04",
+  "a7fabfcfcf43e3": "2026-12-04",
+  "44477df42a627c": "2026-12-04",
+  "7e74c705a8b87d": "2026-12-04",
+  "349db622f9f088": "2026-12-04",
+  "1497b28d8ea48e": "2026-12-04",
+  "c4a92185ba7e22": "2026-12-04",
+  "1d7fed4b9870ca": "2026-12-04",
+  "a86652797f43f9": "2026-12-04",
+  "ad945ed28d3a1a": "2026-12-04",
+  "7949e7cea96743": "2026-12-04",
+  "3e9684c7a98f05": "2026-12-04",
+  "a0a9919a25a835": "2026-12-04",
+  "55e05c11287855": "2026-12-04",
+  "f5d448b7427618": "2026-12-04",
+  "410a8cfc438b74": "2026-12-04",
+  "da34fe634fe448": "2026-12-04",
+  "e96b80edc70729": "2026-12-04",
+  "4a9dee5445363d": "2026-12-04",
+  "13223b237d8be0": "2026-12-04",
+  "ab2bdf312f6713": "2026-12-04",
+  "433bf911482c2b": "2026-12-04",
+  "5b284bcd4dae44": "2026-12-04",
+  "8023f25b527ea0": "2026-12-04",
+  "65e0743e53a887": "2026-12-04",
+  "b1346f1e8e693d": "2026-12-04",
+  "e58fc5519b6888": "2026-12-04"
  },
  "sources": {
   "mof-ar": {
    "baselined": true,
-   "lastOk": "2026-12-03",
+   "lastOk": "2026-12-04",
    "lastCount": 746
   },
   "mof-en": {
    "baselined": true,
-   "lastOk": "2026-12-03",
+   "lastOk": "2026-12-04",
    "lastCount": 26
   },
   "lrt": {
    "baselined": true,
-   "lastOk": "2026-12-03",
+   "lastOk": "2026-12-04",
    "lastCount": 1
   },
   "lrt-tp": {
    "baselined": true,
    "lastOk": "2026-12-03",
-   "lastCount": 186
+   "lastCount": 186,
+   "lastError": "HTTP 503"
   },
   "lrt-profits": {
    "baselined": true,
    "lastOk": "2026-12-03",
-   "lastCount": 310
+   "lastCount": 310,
+   "lastError": "HTTP 503"
   },
   "lrt-salary": {
    "baselined": true,
    "lastOk": "2026-12-03",
-   "lastCount": 68
+   "lastCount": 68,
+   "lastError": "HTTP 503"
   },
   "lrt-capital": {
    "baselined": true,
    "lastOk": "2026-12-03",
-   "lastCount": 51
+   "lastCount": 51,
+   "lastError": "HTTP 503"
   },
   "lrt-vat": {
    "baselined": true,
    "lastOk": "2026-12-03",
-   "lastCount": 249
+   "lastCount": 249,
+   "lastError": "HTTP 503"
   },
   "lrt-bpt": {
    "baselined": true,
    "lastOk": "2026-12-03",
-   "lastCount": 252
+   "lastCount": 252,
+   "lastError": "HTTP 503"
   },
   "lrt-inherit": {
    "baselined": true,
    "lastOk": "2026-12-03",
-   "lastCount": 75
+   "lastCount": 75,
+   "lastError": "HTTP 503"
   },
   "lrt-indirect": {
    "baselined": true,
    "lastOk": "2026-12-03",
-   "lastCount": 82
+   "lastCount": 82,
+   "lastError": "HTTP 503"
   },
   "news-ar": {
    "baselined": true,
-   "lastOk": "2026-12-03",
-   "lastCount": 20
+   "lastOk": "2026-12-04",
+   "lastCount": 54
   },
   "news-en": {
    "baselined": true,
-   "lastOk": "2026-12-03",
-   "lastCount": 37
+   "lastOk": "2026-12-04",
+   "lastCount": 9
   }
  }
 }
