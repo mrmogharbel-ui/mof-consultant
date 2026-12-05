@@ -1,6 +1,116 @@
 {
  "items": [
   {
+   "id": "31aae5baa13688",
+   "found": "2026-12-05",
+   "source": "news-ar",
+   "sourceName": "Google News (Arabic): Lebanese MoF decisions",
+   "kind": "press",
+   "title": "وزير المالية والمصارف يقتربان من تسوية الملف الضريبي.. والإضراب بانتظار القرار - صوت بيروت إنترناشونال",
+   "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxOSzdHMnBMVVk5VEwzeU4zMTgyRklKTTB5M3RocWlQZG1MaGQ1Xy1XYm1xSUpzeWJHWWJrcThHTlRmdklsMVJydnFyTDl1alJRSlp5blVfd2dsa3Y5R1BERV9BQk80RWNRX25laVVmeFU5YTFpbko1ejJ6UnRlcmxqT25KQ3VGYVVVRlBPa19OWGVxbTRPaTlSbEdYd3pGSlo1M3hxd3JaejdvOS05WkF0b2FYOEladnozRzZFT25fZmVYcmcxTUpJVmdOM29vWjJ0dmtlS1YwRC1xODlkLXhwaGFoUnR4MzctQ1k2aTZQTm5xbHNIdy1oZjNDdnlkVTFWeWQwa3ZEdzdvUksxckZaQnhJdm9FbG5pN1FNNlpmSHYzSl84a1BsS3hQR2d6c0hHVHdsX1BEWjdZUDdyS25NX05YNXljSFBVNm01cXZiRnBFZFR5T2hWNDFB?oc=5",
+   "shown": "2026-12-04",
+   "status": "skipped"
+  },
+  {
+   "id": "1ce1682ba6f691",
+   "found": "2026-12-05",
+   "source": "news-ar",
+   "sourceName": "Google News (Arabic): Lebanese MoF decisions",
+   "kind": "press",
+   "title": "قرارات جديدة من وزير المالية.. تمديد مهل تقديم التصاريح الضريبية - صوت بيروت إنترناشونال",
+   "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxNenFVZEpPZXZjdGF4ZXdoRG96aVpUNkVqVmR4cnpiTFJ4N3NlYTJLUFFld2JJaURCQzhORFBrMllMSm1YNW52Rm54ZmRsUHRvQXd0Vnh0NlM1aEJMa0VMV0E2SVVGRU4yMGpGcjFQbWdzdENQNkZ4S1BjeTJ6MTVQMFdNWDZEc09XMkl5cG5STXJiWWNkT2V5MU1ONmp5N3U0WXZ1X3JDZUFqZVF5UEFtTTY0Ynd3amQ0N3NTX2h4T0xNV215dU5jU0dpWTZuUml0OEJCZE9zczBpWDBpZmFLellQUGQzWjJyS3JPeW5INXZaTGdCYndxb3BpVnpTRThWRWdObU40SUx5c1dMMXQtT0JKbHBKNnpJeDdkYy1MUG5vU2xrU3hkeDJyZ2NVcEtaZWh4bVdiSVlwLXdpWXlOdTA3b3RVR19uU0pJWEdtWnpHRVQzNU9sM3F4NA?oc=5",
+   "shown": "2026-11-04",
+   "status": "in-library"
+  },
+  {
+   "id": "96684560304bf7",
+   "found": "2026-12-05",
+   "source": "news-ar",
+   "sourceName": "Google News (Arabic): Lebanese MoF decisions",
+   "kind": "press",
+   "title": "قرار فرض زيادات ضريبية يعصف بلبنان.. انفجار شعبي أم انهيار مالي جديد؟ | التلفزيون العربي - التلفزيون العربي",
+   "url": "https://news.google.com/rss/articles/CBMiigRBVV95cUxPRFM4VVJKYXFCaUN5YThwc1dtb0dHaDJubEJqczNuWUNPQzIyRENQTGd2N3RKbC1xUFZwZnAzVURDbXBkUGt4dnZ2dVd3MEhjYWFBS3pyeVpnc3RYTnlKZmRxLVhMRE5DNnZyTUVYeTh2bFJDeGF5RUZ0Ykc1OGFGWlloWjlXNEZhUWlFdWctdFZRWmZZZTdYOVNiMXNUVzJneHU3a19Ja0lIakhVdVJVM25OQ0dnQVdCQ3lmcU9xUnFBOXFzQ0l6RjNNWUlQckZlYnBUcldBNFdUMGd3SHphUGlNUWx2WGExMTV1MHFLX3NuUTVMVkhYc0RYQ0U4ZDU3bTl5LWhmQjNFM2xiTDNOZVppelVsRFNySHc5bVh5ajczTXVTNE83QzgtZHdSaWtwb1hDRlZFajF0WnNBRjl1NElMTlFWUEZsOGZYeWowT0lZQnhULVdvVF91eXM3ZXVReGlGWFVuLVNvOFhyQzZHTjgzVzM2S2FodjhycFA1XzZ4N3BTN2FUZVFIZE9TZEFmS2NndGI4REZYZy1MOUV4UTNIeThxQU5Ld3ZsNW5mQ0NkWDg2Z0hZaDdTMWJfLXg2SVRPZ0xsLVZUZ2tHSkMtV1VhZHVlMzN0MHRXbmRVSDl1TW9zaWJQa2c4YUdSN3Q4cS1xU3BwdXJtX3pWV3NmbmhMMU4zRGtiY3fSAY8EQVVfeXFMTnRHMmF0TjlpZWl3cDhDNkdQTm1GUVJjcFYtSmpSeUdzODA4WFlIY0MwTUUzcnl5NVl5Qk9XWmpFblNJWTEzTlpXN3dXbF9QbFg0Z2xPZlF3dGlQX0dpSmxPMVJFSVVSOXVxYnJheFBoV1lSeWlMdzg5MUwxekRfSmIzelNfSW83YWJiWEdHVGZNOXFxeHJYVjNyaG94dkstbmxOeGgyYU42NWNoYXg5cDRncTBydEpPZDFSX3UyNktKMVZNWlZidzVKbmc0VkRtbEpyQ3VFcVdIYnpKZkxZZGEySzRtenVrM3VfRzFoZFhhbmdxR0l1ck5hbnRxTTlFTmVxMGJ5QVF1NVVNdHkxdkJTcWRkemdPbEtCWEhERnBXcUxUUHRDRTB5c2QxS21MOFF2UklfWDY5TFdLbGN1eVppdG1xY1gxSGFZWDZqOVZGeXlSNWlvUkRqNnpBM3ZYQnAxY2xzWjBBR24ydXZacDBCVTllQ1dBUVFNQTh2UVlrdDd5N21pUFdicG1vYTMxMDNLZVJTQ2hqSWhvNW1oWmNGNXFBN19mNGl4M08zY0s4Tml2UzM3YjVDSFNiSUlDR0g1NGVtOTU5bXdCbmExdEp0RmI3dWtzTER0SzZ4M3hacktfYjZ0MEtfc2ZweTg0RnF3NWs3Ul9jM2FpaU5GVXg2dk9BaVY0SG1PYXQzZ1E?oc=5",
+   "shown": "2026-02-21",
+   "status": "in-library"
+  },
+  {
+   "id": "7e8b7cd6264ca4",
+   "found": "2026-12-05",
+   "source": "news-ar",
+   "sourceName": "Google News (Arabic): Lebanese MoF decisions",
+   "kind": "press",
+   "title": "وزير المالية يصدر ثلاث قرارات.. هذا ما جاء فيها! - جنوبية",
+   "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNQVg5RXk0Mm1CUU1wUnZ1SThQaHlEVEtyR1cybXRDNWJwdXByRDBwSkJzU2pJQkRGSDVYUHJJWm5EMThaazlOMGJBQkxHX2xoRE5obWhHT29mZWdpdWlWMHE2b040NC1aVUV3Q1N2VEtUTVFsT1NQajF6Um5MclJFUUlCLWctMUxwMmFMclVXRy13TDI4NDZMVzRXVlNnTjJ3cFpvYXB4dzZsX1B6RzdEalhrN3psVlVCWHg5elh0LWVvNU5Zc254SGRXOWEzY2JUcm1Lc3RIVFhxNmJRZXUzWkdWU0xsME05Q1ZGX0VXcWw4c2YxUGZvSVpTMU1QVXRCNjZqLUp5TEtIbHNiQmZhMDVNREVhS29sbjljM0VpcnNmVjlkbFZyMHo0eU0wVnVpc1JXb3ZQNTJQMnpVLXZheGZRRXVtTW9TYkE?oc=5",
+   "shown": "2025-03-13",
+   "status": "new"
+  },
+  {
+   "id": "ee48cec3619291",
+   "found": "2026-12-05",
+   "source": "news-ar",
+   "sourceName": "Google News (Arabic): Lebanese MoF decisions",
+   "kind": "press",
+   "title": "لبنان: قرار بتوقيف ممثل \"كارادينيز\" التركية وشخصين في صفقة البواخر - العربي الجديد",
+   "url": "https://news.google.com/rss/articles/CBMijgRBVV95cUxNb1c2MkhxN0JvN1dTQmRiSVVWQ3RGMVZsRW1MR1d4eU50aDZaa2JVTWs2WnhSNVFoZFBPNEVCbDFhZC1OYkU5Rlozc2hiOHFUc2ZidkFoem9HVVdGUW1QZHdLSHptVElEdTdsZWZLazZSX1c0NmY2MFRKUEtzcmplS3RuemZJUTBsTmNVY2VfRHd2N2VDRnVFV19ycEY4R2RONTQ0U21YUjltNEJNZTA1TXBESzdjVUx2dzExNTE0cVdPeWpadkNXM3AyQ0tkWmU2bHl2eHFtbUpjMG9ZWng0S09iRGdHNWNIZlAzdlhadE9XS2xfeUl4WEEzbDdxeV9vUlUtcjlKOWFHdXRMeXZ6TERRWElROEdWa3hHZGlhU3I1M3RfbUxrZXY0MVM1N3JFNHFNNnItaVJSZ0s2Rk5uNzhwNVUzaVY2ejZQQ0FTM2xCalZfbzlsMnJoaXhqVm0tRXBfNkZQdGczTVVXdTBqcWNBN2lVY1RFWnBLXzM4aHVaMEdCVkVMREtTTUVybFJqMUE5UDdjOW9SZlNvcm9HSkFPMmlUdVFXQ2JJYVlLVFZsdF9lcWN1U0FOY3dQazhrREZwUUJKLTQtVDRvZUg2bFlaZWQ0ang3Vm1CVkRrZnVLc1BGSG5sa2I4UHZVd1UtVTBoQm9wQjFHcWx5dWVCUmE3NzRzRnRqR25KaHN30gGTBEFVX3lxTE9yUWxMb3g1LTJLTWQxSWkwSklERW5SejdUQ1R3T3NoMmZMZ3A0Y3BaZTJCTHZlUU9tNEFkNS1YaV90WUdfMjZwRGFjWDZ5elR6T3JIWnFNckFKUGxNV0x3dlFBVWJZdGcyeUUtM3lWQmNjZ0lBX25kWU9laDdNZy1ISUw3eGF0X29ZaEFZaTJtZW85Q3ZMVzU3ZkNsWlJhcTdUaUZpblBMS2Z2SjRVdDE4aXMydUtBLUtQdEFvZmlYU2FKa1RNUzBzQ2dVSkkxZVhjcU9GVU5YbjI3bU1PQjA4bjZnS2JYd2FpTlQxVVlFd0c1T2doR3JSWmhvNFFkUU1GckowTTVoRkMxaVh2U0FvM2Y3YWtRa1V2ZUx3MEE1YktVN3NCNDBCNTExTFczUzlEM2VlejVVd3N0QnFoTEpqeTRFTHhmR0pPdVhEYjFXV2JhU1NLOWxveGtyVW9mSmVORXZZYjRmZTJ0LVppcFFQTkNwX1JjQTR4Qmx6SEpnUmxWVU5qU2h0a0dPUHFlOGJvb1lyMnp5ZTBSMWN1UDdPMVphWWRkTXpqSHZ4V1NLTndwUWl5SExGT1pWcW1jaWRWZlR1QUF3UGhERHFUcnRtOWZVVE9wd3FvU1AtaFFyUXVwblpDU0dVZDVZaE9yVzE4ZEZEajBhZ05GNVZDblBySTh6NmxQYUpjcFZIUU41TE5kRQ?oc=5",
+   "shown": "2021-03-16",
+   "status": "skipped"
+  },
+  {
+   "id": "68db699f203081",
+   "found": "2026-12-05",
+   "source": "news-ar",
+   "sourceName": "Google News (Arabic): Lebanese MoF decisions",
+   "kind": "press",
+   "title": "قرار لوزير الماليّة... ماذا جاء فيه؟ - tayyar.org",
+   "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxNd2QwMHdhTWNhWHFaaUUwY1g0U3VLTzFBWjFhMl92YVBaN2hpWUF3NFRYQVdGT1loY2d2c0lSb2FzYUhUTi1GaVlvN3JGRVZielJXOFdqdUxwOWYzOXhBdW1DQkp5eHZOTWVtUF9UcVlfZEFjYjc3enB3ZWpPMTRGbkNNOXBoZDk3b1hzWGpXbldCUXFhTVVUM1lXTFBNRkxKblpWMkN2REhUbFBRWXlDWWtfcDF4X3hWZVIzb1FiTXo0emFhTW5ZNUpzNVd2alhXeW5seVdKM0JoWDhqMTEzaEZaSm1aZDFIbDRmZjRudlByM1NMQlBiUFJDRWptM0FjNFZrWnhxS0hWS2hleEFObXM3dUllSXNianZJVHh2QVRUWEJIcHVpd2sxQnJyQWdXMWpDNlVESlZyOVc0?oc=5",
+   "shown": "2026-07-12",
+   "status": "in-library"
+  },
+  {
+   "id": "fe7a3275470e48",
+   "found": "2026-12-05",
+   "source": "news-ar",
+   "sourceName": "Google News (Arabic): Lebanese MoF decisions",
+   "kind": "press",
+   "title": "وزير المال يصدر قرارا تطبيقيا ينظم رسوم الانتقال والإعفاءات وفق موازنة 2026 - Lebanon 24",
+   "url": "https://news.google.com/rss/articles/CBMiyARBVV95cUxOX3hjTkdiSmZpdmFTN2tKekhhaS1idFNmRkY1anpFSm9VSFFLT1R5bFMyTVdma1BDOGl0QXFsUDgxekRKUkw4RENwR1Nyd1d1MWwzNkx2Z080MEQwaEZrVzNSYUEzeDc0SEpTRTd2M0o3VkpWZ1pGeXdzb0FGNVRrRi1JbkwwdjhQdXJkQXgtQjRiWU9TcE1ybmtfcEl4VzZDTzJjdGh1Nk5LS0FSYVhhZGRJal9LSHFyMnZ2c2xXY29scmduWFZmVm5YeWkwTmoxUHptWl9FNWpvSi1mQ2JfblhoUHdhc3k4bkFWT2o0SGh6SVJkc2VtQTAxVlhvV0czSkxaMWdhV1R0UGZfSlVnbDZSalQ3UnlaeGxxTmNtVUEwRGxaeW05RVdSdGMzU0c5VW9KOWdiMXpmc245d1pGUnhkTVBRa282OGxWd2o5RFp6RWZlMWJEWE50UHZuWVhydWR1cDlfUUZLT1phNlhKV0VOclV0S1ZyTFpGank1QlhRV0haVTlINzlQLUF1c2JoX3BRU3pYTW5hZE9rWmpRa2VIR0lJY0VxZG02MGhPWEdrU1ZFcTZySi1FSExIRGRJMXVQNnVrSjBEUl9ZUmZ2QUlCZkI1d09hZzFBSEczWUFxdm5vbFpLVzFrVDdCTjI4QjZldnhSQnJPaFRDaklHa0c1TjRJLXFRQnJaVkNVSHJuWnBwSlRzS2M4SFpRSWRkQ0ZZa3VOU0t1ejZfZERVMmxWMDdHZWM4XzBEeTRKZ1M1X0stcEtvXw?oc=5",
+   "shown": "2026-09-28",
+   "status": "in-library"
+  },
+  {
+   "id": "96d638555a2fc8",
+   "found": "2026-12-05",
+   "source": "news-ar",
+   "sourceName": "Google News (Arabic): Lebanese MoF decisions",
+   "kind": "press",
+   "title": "قرار جديد من \"المالية\" بشأن \"صيرفة\".. إليكم التفاصيل - Lebanon 24",
+   "url": "https://news.google.com/rss/articles/CBMinANBVV95cUxPaXl0N05Lb1J1N052YnJQLXV1bVhUdlltWjgwU3lMYkNqUlE1bnB1ZzU0WE5YbU03bm1FRzlSaHZsUlBNQlNrZmxRa2FJSkkzZDNfaExqN3RjYkxub1Jnd2xIWUhJXy1Fak5kX25HQnpzRTZZdmNVeGhhUW1nZWthYk4wbE1QdWRDUmVQSEEyNTZEU28yT0hJSWkxakxFWURFN1lTQ2NMclNxWjI4dXMtZ0l0c2RGazktcjd0WG5NRVlJZlVVRjl1VzQ0Y3ZIWk50RGRlNzBkU1JvZWFTS29xVW5tanAxQ3E0MVNHQVltLVlmdkNEcUhQR0l5VW90VUJva1hYVmZxTzBrb3ZtajIxLTRKSDFPZGQwUk5vQkp5cmF4QUlwYzdRdktDcnotNnRNaWU1V19qQmF6NzE1WkZIMHFKQ2FFdjlBUVJaVElsM0NFdFQxU0dyZnZzdEJRWWJyTnVqV2lOazE0M3E1NS1BYVdOS3BZZnQ3TDFIZ2VYMi1mY0RBN21sYjBuUUZlYjBTYlZ0Z2RFMktsTEVW?oc=5",
+   "shown": "2026-06-30",
+   "status": "in-library"
+  },
+  {
+   "id": "78a0ee31d526a6",
+   "found": "2026-12-05",
+   "source": "news-ar",
+   "sourceName": "Google News (Arabic): Lebanese MoF decisions",
+   "kind": "press",
+   "title": "قرار لوزير المالية.. ماذا تضمن؟ - Lebanon 24",
+   "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNU2FGZU05WklMMEVFYU9FLVlYSmtKaTBHOE8yNmVSX2tZekpEQ1ZIWGZYcXFZOTJBRVNZSFNpSTQ5Wkdoc3F4dVo4ZW9zbEVCR0tRMGR4bDFMSEZZdXpWeV9oQXBORS1oSFljb0pDQTEwcWoxOGVqQ3JXY1d4aGNwRmV1ejJRb1ZmUEJPR0tmaDlUb2pESE1PN3JDYldMWF92SGpfbldTQzNONW9TRnlOeGNTU3hxSjdTNFJhOTNpOVFEdzZOS1l2S3hQRUFtanNlYy15YXRNRUdVLUlKcTl4VHliMFM0T1p1cUhpZkYxTDNBc1RXOXBmNzVBeXVSa3FNeUFrdzRBaGpIdDdqaUgtX3FiOC05c1lBSElmUnpLRUh2WVlfcDZCYg?oc=5",
+   "shown": "2022-10-20",
+   "status": "new"
+  },
+  {
+   "id": "8a046267bdacb6",
+   "found": "2026-12-05",
+   "source": "news-en",
+   "sourceName": "Google News (English): Lebanon Ministry of Finance tax",
+   "kind": "press",
+   "title": "Jaber Meets Banks on Eurobond Tax Audit Guidelines - Daily Beirut",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMFpmSHpJWmlYUDB4M3Uya1VuWXJ2cjF2cUdEY1NMSk51d09QUy1sMjNFRnlpdW1jZDUxdXhhRzcxQk1RMXZ0cDEwOXJ3M29IbURnWHl4ck9sQnIxemVaWVMxQjVHRnRTSTVZZ2pCTVJYU1NUendtaGQ5Y2lNdkJ6ZTdoNzVxWFdMZ2M3UFdqQ0x3cVJQRTNpT0dpYw?oc=5",
+   "shown": "2026-12-04",
+   "status": "skipped"
+  },
+  {
    "id": "828c49615bd6fb",
    "found": "2026-12-04",
    "source": "news-ar",
@@ -595,5 +705,5 @@
    "status": "in-library"
   }
  ],
- "lastRun": "2026-12-04T04:35:58.072Z"
+ "lastRun": "2026-12-05T04:35:55.353Z"
 }

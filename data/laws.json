@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-04",
+ "asOf": "2026-12-05",
  "laws": [
   {
    "id": "itl",
@@ -506,6 +506,16 @@
     },
     {
      "type": "decision",
+     "ref": "Press report 2022-10-20",
+     "date": "2022-10-20",
+     "gist": "MoF document, not read yet: قرار لوزير المالية.. ماذا تضمن؟",
+     "sources": [
+      "gnewsAR"
+     ],
+     "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNU2FGZU05WklMMEVFYU9FLVlYSmtKaTBHOE8yNmVSX2tZekpEQ1ZIWGZYcXFZOTJBRVNZSFNpSTQ5Wkdoc3F4dVo4ZW9zbEVCR0tRMGR4bDFMSEZZdXpWeV9oQXBORS1oSFljb0pDQTEwcWoxOGVqQ3JXY1d4aGNwRmV1ejJRb1ZmUEJPR0tmaDlUb2pESE1PN3JDYldMWF92SGpfbldTQzNONW9TRnlOeGNTU3hxSjdTNFJhOTNpOVFEdzZOS1l2S3hQRUFtanNlYy15YXRNRUdVLUlKcTl4VHliMFM0T1p1cUhpZkYxTDNBc1RXOXBmNzVBeXVSa3FNeUFrdzRBaGpIdDdqaUgtX3FiOC05c1lBSElmUnpLRUh2WVlfcDZCYg?oc=5"
+    },
+    {
+     "type": "decision",
      "ref": "Press report 2022-11-24",
      "date": "2022-11-24",
      "gist": "MoF document, not read yet: وزير الماليّة يُصدر 6 قرارات مهمّة... إليكم تفاصيلها (صور)",
@@ -593,6 +603,16 @@
       "lbc336"
      ],
      "link": "https://www.lbcgroup.tv/news/lebanon-news/842913/lebanons-finance-minister-issues-decision-to-reduce-tax-fines/en"
+    },
+    {
+     "type": "decision",
+     "ref": "Press report 2025-03-13",
+     "date": "2025-03-13",
+     "gist": "MoF document, not read yet: وزير المالية يصدر ثلاث قرارات.. هذا ما جاء فيها!",
+     "sources": [
+      "gnewsAR"
+     ],
+     "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNQVg5RXk0Mm1CUU1wUnZ1SThQaHlEVEtyR1cybXRDNWJwdXByRDBwSkJzU2pJQkRGSDVYUHJJWm5EMThaazlOMGJBQkxHX2xoRE5obWhHT29mZWdpdWlWMHE2b040NC1aVUV3Q1N2VEtUTVFsT1NQajF6Um5MclJFUUlCLWctMUxwMmFMclVXRy13TDI4NDZMVzRXVlNnTjJ3cFpvYXB4dzZsX1B6RzdEalhrN3psVlVCWHg5elh0LWVvNU5Zc254SGRXOWEzY2JUcm1Lc3RIVFhxNmJRZXUzWkdWU0xsME05Q1ZGX0VXcWw4c2YxUGZvSVpTMU1QVXRCNjZqLUp5TEtIbHNiQmZhMDVNREVhS29sbjljM0VpcnNmVjlkbFZyMHo0eU0wVnVpc1JXb3ZQNTJQMnpVLXZheGZRRXVtTW9TYkE?oc=5"
     },
     {
      "type": "decision",
@@ -1466,6 +1486,16 @@
       "mofAR"
      ],
      "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1504"
+    },
+    {
+     "type": "decision",
+     "ref": "Cabinet decision of 16/2/2026 (fuel fee, VAT draft)",
+     "date": "2026-02-16",
+     "gist": "Cabinet approved a fee of LBP 300,000 per 20 litres of gasoline (diesel exempt) and a proposal to raise VAT from 11% to 12%, which still needs Parliament's approval, to fund six extra salaries for public employees (as reported).",
+     "sources": [
+      "pbsFuel26"
+     ],
+     "link": "https://www.pbs.org/newshour/world/drivers-block-beirut-roads-in-protest-of-new-taxes-that-raise-fuel-prices"
     },
     {
      "type": "notice",

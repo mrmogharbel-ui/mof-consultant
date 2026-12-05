@@ -1987,81 +1987,83 @@
   "8023f25b527ea0": "2026-12-04",
   "65e0743e53a887": "2026-12-04",
   "b1346f1e8e693d": "2026-12-04",
-  "e58fc5519b6888": "2026-12-04"
+  "e58fc5519b6888": "2026-12-04",
+  "31aae5baa13688": "2026-12-05",
+  "1ce1682ba6f691": "2026-12-05",
+  "96684560304bf7": "2026-12-05",
+  "7e8b7cd6264ca4": "2026-12-05",
+  "ee48cec3619291": "2026-12-05",
+  "68db699f203081": "2026-12-05",
+  "fe7a3275470e48": "2026-12-05",
+  "96d638555a2fc8": "2026-12-05",
+  "78a0ee31d526a6": "2026-12-05",
+  "8a046267bdacb6": "2026-12-05"
  },
  "sources": {
   "mof-ar": {
    "baselined": true,
-   "lastOk": "2026-12-04",
+   "lastOk": "2026-12-05",
    "lastCount": 746
   },
   "mof-en": {
    "baselined": true,
-   "lastOk": "2026-12-04",
+   "lastOk": "2026-12-05",
    "lastCount": 26
   },
   "lrt": {
    "baselined": true,
-   "lastOk": "2026-12-04",
+   "lastOk": "2026-12-05",
    "lastCount": 1
   },
   "lrt-tp": {
    "baselined": true,
-   "lastOk": "2026-12-03",
-   "lastCount": 186,
-   "lastError": "HTTP 503"
+   "lastOk": "2026-12-05",
+   "lastCount": 186
   },
   "lrt-profits": {
    "baselined": true,
-   "lastOk": "2026-12-03",
-   "lastCount": 310,
-   "lastError": "HTTP 503"
+   "lastOk": "2026-12-05",
+   "lastCount": 310
   },
   "lrt-salary": {
    "baselined": true,
-   "lastOk": "2026-12-03",
-   "lastCount": 68,
-   "lastError": "HTTP 503"
+   "lastOk": "2026-12-05",
+   "lastCount": 68
   },
   "lrt-capital": {
    "baselined": true,
-   "lastOk": "2026-12-03",
-   "lastCount": 51,
-   "lastError": "HTTP 503"
+   "lastOk": "2026-12-05",
+   "lastCount": 51
   },
   "lrt-vat": {
    "baselined": true,
-   "lastOk": "2026-12-03",
-   "lastCount": 249,
-   "lastError": "HTTP 503"
+   "lastOk": "2026-12-05",
+   "lastCount": 249
   },
   "lrt-bpt": {
    "baselined": true,
-   "lastOk": "2026-12-03",
-   "lastCount": 252,
-   "lastError": "HTTP 503"
+   "lastOk": "2026-12-05",
+   "lastCount": 252
   },
   "lrt-inherit": {
    "baselined": true,
-   "lastOk": "2026-12-03",
-   "lastCount": 75,
-   "lastError": "HTTP 503"
+   "lastOk": "2026-12-05",
+   "lastCount": 75
   },
   "lrt-indirect": {
    "baselined": true,
-   "lastOk": "2026-12-03",
-   "lastCount": 82,
-   "lastError": "HTTP 503"
+   "lastOk": "2026-12-05",
+   "lastCount": 82
   },
   "news-ar": {
    "baselined": true,
-   "lastOk": "2026-12-04",
-   "lastCount": 54
+   "lastOk": "2026-12-05",
+   "lastCount": 57
   },
   "news-en": {
    "baselined": true,
-   "lastOk": "2026-12-04",
-   "lastCount": 9
+   "lastOk": "2026-12-05",
+   "lastCount": 35
   }
  }
 }

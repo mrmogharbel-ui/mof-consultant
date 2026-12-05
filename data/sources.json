@@ -359,6 +359,12 @@
    "title": "Google News (Arabic) press reports on MoF decisions; not yet read",
    "url": "https://news.google.com/",
    "how": "excerpt"
+  },
+  {
+   "id": "pbsFuel26",
+   "title": "PBS NewsHour / AP: Cabinet approves new taxes that raise fuel prices (17 Feb 2026)",
+   "url": "https://www.pbs.org/newshour/world/drivers-block-beirut-roads-in-protest-of-new-taxes-that-raise-fuel-prices",
+   "how": "read"
   }
  ]
 }
