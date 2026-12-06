@@ -1,6 +1,105 @@
 {
  "items": [
   {
+   "id": "e3defcc4d70cc8",
+   "found": "2026-12-06",
+   "source": "news-ar",
+   "sourceName": "Google News (Arabic): Lebanese MoF decisions",
+   "kind": "press",
+   "title": "قرار جديد من المالية.. وهذه تفاصيله! - صوت بيروت إنترناشونال",
+   "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxQeU9kbnFRcmhxMzBZRlRqaU44dC1NTVhTandKRXctMTdzTV81eEJfOF9mV1d2VzlhVFo5c3NpenlZR0xxa192bkZsS1drdVhWRy1RckhvY1hQWE9PRkJIR0xaU1UtMjJ3V1lGejZnbTAtaFpYSkdZYWZNdEpqX29uUy1MeUp0Zmdta0hFTlRiM1RhQUtwVFBndmNndVByQ3d4ZGgzWWVhM0tkaEhFbEJxdHZLRG16LXJabGczRDF1SEN3V01IRDFTTjZRNlllZ1FwWFJ0TEFxZkRVaEc4VTFiSVVXa0FvN2NQejB1SXRLNFo1d1RaTk9rVUEzb0NNcnMza1BnQ0tFNVlmTy1HM2VTZFQ3WXM2bjJBUFprUDI0aEdjaXplRkRtbEZrVmNaSVRQdU5JM01BOTNIdw?oc=5",
+   "shown": "2026-10-02",
+   "status": "new"
+  },
+  {
+   "id": "9fab96a56f84ca",
+   "found": "2026-12-06",
+   "source": "news-ar",
+   "sourceName": "Google News (Arabic): Lebanese MoF decisions",
+   "kind": "press",
+   "title": "قرار لوزير المالية... إليكم التفاصيل - akhbaralyawm.com",
+   "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxPaV9zVVpoREpYWU9hYWowZzBrZ2Y2Y0E3Z2QtVkQtZjVGYk13alA3UTNDZXpSNlVkaWxlakFYaTdBcWEwaTVpVW9NTnYtMHBPVDQzRUVDZGJEb3VLMlV3M1djdE1JUllwTlU3dm5BdG5Yb3VxMV9DLWxEdy0zcGpCTE1PRk1TSzVtWFVxVklTdzVzOVJQaF9CSjlfcTlDdzFzY29nXy1nOWhNVjlyOE9CN0dqWXdEQm16TjMxRFRnRng1SU55cUIya09lNDBPZzV6aWdSZ2dGSk1WVGpqQTY5SE9hcl9pZE1GLUwwQ2kzeF9ncjc1SW45VDBvRXFiUEhFYVpoTEdMOG1xSUp1U0c4eW5rUzlMc3JMb0prc2tfR3BTVENqNjM4R0ZUYzI5T3RTbUhtbEhUYms4UTNOTXc5Q1lmRm8?oc=5",
+   "shown": "2026-03-31",
+   "status": "new"
+  },
+  {
+   "id": "bb92bbe540bbfa",
+   "found": "2026-12-06",
+   "source": "news-ar",
+   "sourceName": "Google News (Arabic): Lebanese MoF decisions",
+   "kind": "press",
+   "title": "تفاهم بين وزارة المال والمصارف بشأن ضرائب اليوروبوند.. ومصير الإضراب رهن قرار مجلس إدارة الجمعية - Elsiyasa",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE54MDFfOUdRQUZHU2FNMnpJMDBJU1hSTXlFUzQ4Q19yYzlrdzVHaGVKVmVIVl9BY3NQd0lTV3hfQ0M5OWtBMC05NmM0aw?oc=5",
+   "shown": "2026-12-04",
+   "status": "skipped"
+  },
+  {
+   "id": "48e7e9f715125a",
+   "found": "2026-12-06",
+   "source": "news-ar",
+   "sourceName": "Google News (Arabic): Lebanese MoF decisions",
+   "kind": "press",
+   "title": "وزير المالية أصدر 4 قرارات بتمديد مهل وتسوية غرامات التحقق والتحصيل -... - LBCI Lebanon",
+   "url": "https://news.google.com/rss/articles/CBMiqgRBVV95cUxOU20tdUZIVVBsMEwxd1o1WGFMSWhObTBUaVZuaVAzeFdLS3NKRGRBZXFTa0g0MzRhT3JJdW9QS1RCQkQtTFZHY0NONHVIY3ppM2ctdUV4ZDZ5QTdKeHVwb3VLVnFTeFFvakFDUUJUNlE4NHl1TzU5cnhjMGtVTGE1ZF9EdW9ETmtIWnowR2xGTklTb3JxbF80WG1nRHE3X0twOHFCcllUcVJobFJTb0JEdFhwSG1kd242ZGRKSGw0T2htbjJhSzNVX0xKQV8tZmlKUnBBRnNxMDRmUklCenVLeDRqdk9KXzFuTkFnUFZ1cmF0aDVHTFF2OVVHcG9OLXhwekdCLV9TYmdFdUpoYnJUUGtpaGhxUEJQZFh3YVN1WmlIOXBWWmk0SnJEY3ZBSnhZb2xna2xSQTJURDVad2d4TnVkNEVfNVhnVmc3eU9ZcnhORUlpZGdKQVpxdTk5X2s0YzR6WUFGZTZtVW92QTdSSmhfcFo2QmJ1WkNScEFYRzh6UnVMUVhMdEFCQjl4SEUtWkoybTVQNDhjaTFNVUMwODVvRUI3RUtRWkVndkstTVcydUVoZHNRVmN4TE41X2s5R0s4ZkFjUV9TV29ndGZZVG1zWHRZRC1kRDlRajhBbXFRT1BNVmRial9nRlp2NGV3MGxlLVVGd01xamlDWGRnVGZkRC16NjhLYlZma3VvWTNIMVBKaXkzb2tpd3lWcWprZktHVGdlTnBLdw?oc=5",
+   "shown": "2024-07-11",
+   "status": "new"
+  },
+  {
+   "id": "a36aeb8c349625",
+   "found": "2026-12-06",
+   "source": "news-ar",
+   "sourceName": "Google News (Arabic): Lebanese MoF decisions",
+   "kind": "press",
+   "title": "وزير المالية يصدر قرارات بتعيين أربعة وكلاء مساعدين - شبكة سرمد الإعلامية",
+   "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE1BSGRfckRZaGRnYVlFS2Z4Z0RoOFlYOVpvek0xYWd3N3RFMjhBYU9POWVFWG5mTFI5Y2NwOUgxcw?oc=5",
+   "shown": "2023-05-29",
+   "status": "skipped"
+  },
+  {
+   "id": "e0ccae2d945448",
+   "found": "2026-12-06",
+   "source": "news-ar",
+   "sourceName": "Google News (Arabic): Lebanese MoF decisions",
+   "kind": "press",
+   "title": "قرار جديد من وزير المالية.. هذا ما جاء فيه - Lebanon 24",
+   "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxQdTFGWTIwQUk3MDRoTzRJVnFMZ0wxNS1oQ1BSNlc2eVlmXzEwWjJRNGcxakRtMkRMeHROd2tBRkptSUxRR0NQNjNLQkNUbWIzSkVfU3B2YTZqVHdCb3hFOVJOZ1dld0NjTFVjOVZESWJnaEZoa1N1cFJ2Q05tQ0g5QUtXLVdrYnZvdHJPQ3g4U3lob3VXazVndWdPcnczNkdTeXZFRTljRHl6MHVXdWI2UUQ0Z3pfRTNYbExabjI0ekwyOFhEOHJ2TVJ6aktOQ3B5eVE4bUNpSFVoWnJwYWpyTmtvVHBfUnU5eGx5cm9MZS1IeWNyRW5jSVYxcDQ4Qm55eDJ2Y2N4cklQOVBYYjAyLURJRUMybHoydkpDRE9fQ1pVRzFZTVNGUkNJYWw4RUh0UFR1dGpjZTZEd1RKZEY5S0Vmd3U5bXdKTjNQc04wa050dlZvMk8zMzBsQWx0STNOTl9uTUJn?oc=5",
+   "shown": "2026-07-12",
+   "status": "new"
+  },
+  {
+   "id": "9bd5d4712430af",
+   "found": "2026-12-06",
+   "source": "news-ar",
+   "sourceName": "Google News (Arabic): Lebanese MoF decisions",
+   "kind": "press",
+   "title": "قرار لوزارة المالية.. هذا ما جاء فيه - Lebanon 24",
+   "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNSTcybFFwWGQ5c19DZnFBMHphZERRc2JSVXlPM21CTTFXM3FjV2ZOVUlxZWUxZTI0LTNFQzlLS2diaUhhbVg4ZFFlVVZld2oxYkhRODhBLUpGdVYtYm5nbWpRWXJSZW94dnNlN0hTRFpRWk9wUjl1M3ZMTkNkbVByOXVKeS1BMWxIaW9ZbHdVSFpYQjNGUUhQMGozaDJZZ0ZwOU5nUnB0OFZrc0gxWng0Qk1UMHlHS1ladDl5aGg0YmpvTUd0TDVHaVdZdWdabHNVTGE3VGVJVTRyR29hRE1ITEJjUzIxV0hHeUMtVzlXckw1cms2TlBoM2xSVzNEZnplcFZRNjdybjhhQTJHV1pBcGZycm56c2tJOUhHRmNsOTc1MXd6aFpUaFlHRENUcnZhYWRMR0RZLW1VOUFYbnNXTzVSYw?oc=5",
+   "shown": "2023-12-21",
+   "status": "new"
+  },
+  {
+   "id": "ed36a81ee3f329",
+   "found": "2026-12-06",
+   "source": "news-en",
+   "sourceName": "Google News (English): Lebanon Ministry of Finance tax",
+   "kind": "press",
+   "title": "Lebanon’s 2024 budget lacks vision, reforms: Experts - Al Arabiya English",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaVd0M0o0TkY1U2p0WW95Um41aldoZExSU3h0SDAtM1E4aHhSQzUzWFdQVFdVdHBoX1llYWxyakpRNDdDV3h5TDk4Zy1FX1NzYXBDU0VVRXBxMTVLQmYwVFNfdmpVVGotQVotQWJPV1NsallVeHRLdW9qMGJRMy1iYjV3R0hzbWlCcWV0cENGNTlIN2dGby1fNWt2aGdPQmsxYU1Hem96T1R2M1hD0gGyAUFVX3lxTFB1aUdneGpjWEpqR0lCUXFtQmhQSE9jSDdhQjZCS1I5MnVVcU5mcGt0Y0o5ejlIOWU4N25JLUZLdWt4UDZnMXFqWUJqWk9DcllxY2FaRkYtTUNYYXgyV3k1M21fOXhzTFpkTVkycnUtel9KQXBreExUNFdBWVRSWXNMY0dfdkFrZG9jU0dWRHpHZTNDUFZWZHFhdFFOTVFfVXVjX2ozQXJhaXpYRlJZdFNCTmc?oc=5",
+   "shown": "2024-01-16",
+   "status": "skipped"
+  },
+  {
+   "id": "dfbe1c17089f87",
+   "found": "2026-12-06",
+   "source": "news-en",
+   "sourceName": "Google News (English): Lebanon Ministry of Finance tax",
+   "kind": "press",
+   "title": "Ministry of Finance: Transfer Tax Dept Closure - Daily Beirut",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcVhGbm1ZZ2NCXzZsQ3pJd1BZaTNydnc4bWd5UEZEaDN2Q014bHRQX3hXSy1Jd3BJMzN1QkhOV19pY0IzelNwMEJfNjhibl9oRThMNmZFZTZ5T0Z1QzR3NVluN25FYXIyWW1qZmlUUE1zTEdhNVh4Tlo1MzVrOGs3di1Odi00QW9SMDlubkhwcEpSaUM5VC1KV3JBR0ZGdFB6LU5oa2NfN2ctcGtUZlU5OEdyd3hSQm9KVWk2MVJB?oc=5",
+   "shown": "2026-08-03",
+   "status": "new"
+  },
+  {
    "id": "31aae5baa13688",
    "found": "2026-12-05",
    "source": "news-ar",
@@ -705,5 +804,5 @@
    "status": "in-library"
   }
  ],
- "lastRun": "2026-12-05T04:35:55.353Z"
+ "lastRun": "2026-12-06T04:35:52.993Z"
 }
