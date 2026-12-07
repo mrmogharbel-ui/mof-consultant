@@ -9,6 +9,20 @@ An independent reference on Lebanese Ministry of Finance laws: each mother law, 
 
 This is not a Ministry of Finance website and not legal advice. Check the official text before acting.
 
+## Salary tax penalty calculator
+
+**Link:** https://mrmogharbel-ui.github.io/mof-consultant/salary-penalties.html (English and Arabic, works on any phone).
+
+It calculates the penalties on the salaries and wages tax from 2019 to today:
+
+- the late or missing quarterly statement R10 (Tax Procedures Law arts. 116 and 125),
+- late payment (art. 55: 1.5% a month, 3% a month from 15/02/2024),
+- the late annual return R5+R6 (art. 109), if ticked.
+
+It takes out the exempt periods (Law 160/2020; Laws 185/2020, 199/2020 and 257/2022 for payment; Law 328/2024; Law 46/2026), applies the known Minister's extensions, and shows for every quarter how the deadline and the months were worked out. Users can add their own exempt period, type another deadline for any quarter, apply a settlement reduction, paste rows from Excel, download a CSV, print, and copy a link that opens the same calculation for someone else. Entries stay in the user's browser.
+
+**To change a rate, minimum, exempt period or extension:** open `salary-penalties.html`, press the pencil (Edit) and change the `RULES`, `WINDOWS`, `EXT_R10` or `EXT_ANNUAL` lists near the top of the script (dates are `YYYY-MM-DD`). Then update the matching line in `RULE_LIST` so the "Rules and sources used" section says the same thing. Commit; the site updates in about a minute.
+
 ## Who can edit
 
 The owner adds editors under **Settings > Collaborators > Add people** (they need a free GitHub account). Editors can change the library from the browser; no software is needed.
@@ -34,6 +48,7 @@ Rates, deadlines and penalty tables are in `data/reference.json` and are edited 
 | File | What it holds |
 |---|---|
 | `index.html` | The website |
+| `salary-penalties.html` | The salary tax penalty calculator (rules and periods inside its script) |
 | `data/laws.json` | Mother laws, amendments and branch texts |
 | `data/reference.json` | Rates, moved deadlines, coming dates, penalty tables |
 | `data/sources.json` | Every source, numbered on the site |

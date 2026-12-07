@@ -1,0 +1,669 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Salary Tax Penalty Calculator</title>
+<meta name="description" content="Penalties on Lebanese salary and wages tax (R10 quarterly statement, late payment, R5+R6 annual return) from 2019 to today, with the suspension periods taken out.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1310);--ink:light-dark(#0f1a15,#e4eee8);--mut:light-dark(#4b5b53,#9cb0a5);--line:light-dark(#dce5df,#23352c);--panel:light-dark(#f2f6f3,#111d18);--cedar:light-dark(#00704a,#3cc187);--band:light-dark(#00553a,#0d281d);--red:light-dark(#c8102e,#ff6b7c);--chip:light-dark(#e3f0e9,#16302a);--warn:light-dark(#8a5a00,#f0c062);--warnbg:light-dark(#fff6dc,#2a2410)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "IBM Plex Sans","IBM Plex Sans Arabic",system-ui,sans-serif;overflow-x:clip}
+html[lang=ar] body{font-family:"IBM Plex Sans Arabic","IBM Plex Sans",system-ui,sans-serif}
+a{color:var(--cedar)}
+.pad{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+header.band{background:var(--band);color:#fff;padding-top:calc(env(safe-area-inset-top,0px) + 22px);padding-bottom:22px}
+.htop{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:14px}
+.htop a{color:#cfe6da;font-size:14px;text-decoration:none}
+.htop a:hover{color:#fff;text-decoration:underline}
+.langbtn{appearance:none;border:1px solid #9fd1b8;background:transparent;color:#fff;font:600 14px/1 inherit;font-family:inherit;padding:9px 14px;border-radius:8px;cursor:pointer;min-height:40px}
+.langbtn:hover{background:#ffffff1a}
+h1{font-size:clamp(28px,4vw,44px);line-height:1.1;letter-spacing:-.01em;margin:0;font-weight:700}
+.sub{margin:10px 0 0;max-width:70ch;color:#d7ebe0}
+.indep{margin:10px 0 0;font-size:13px;color:#cfe6da}
+main{padding-block:24px 56px}
+h2{font-size:24px;line-height:1.2;margin:0 0 6px}
+h3{font-size:17px;margin:0 0 8px}
+.lead{color:var(--mut);margin:0 0 16px;max-width:80ch}
+section{margin-bottom:34px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px 22px}
+.f label,.f .lbl{display:block;font-weight:600;font-size:14.5px;margin-bottom:6px}
+.f .hint{font-size:13px;color:var(--mut);margin-top:4px}
+input[type=text],input[type=date],input[type=number],select,textarea{font:15px/1.4 inherit;font-family:inherit;color:var(--ink);background:var(--bg);border:1px solid color-mix(in srgb,var(--ink) 28%,transparent);border-radius:8px;padding:9px 11px;width:100%;min-height:42px}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--cedar);outline-offset:1px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.checks{display:grid;gap:8px}
+.ck{display:grid;grid-template-columns:22px minmax(0,1fr);gap:4px 8px;align-items:start;font-size:14.5px;cursor:pointer}
+.ck input{width:18px;height:18px;margin:3px 0 0;accent-color:var(--cedar)}
+.ck b{font-weight:600}
+.ck small{display:block;color:var(--mut);font-size:13px;line-height:1.45}
+.win{border-top:1px solid var(--line);padding-top:10px}
+.win:first-child{border-top:0;padding-top:0}
+.subhead{font-weight:700;font-size:15px;margin:2px 0 10px}
+.block{margin-top:20px}
+.btn{appearance:none;border:1px solid var(--cedar);background:var(--cedar);color:light-dark(#fff,#062016);font:600 14.5px/1 inherit;font-family:inherit;padding:11px 15px;border-radius:8px;cursor:pointer;min-height:42px;display:inline-flex;align-items:center;gap:6px;text-decoration:none}
+.btn.ghost{background:transparent;color:var(--cedar)}
+.btn.small{padding:7px 11px;min-height:34px;font-size:13.5px}
+.btn:hover{filter:brightness(1.08)}
+.btn:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.tablebox{overflow-x:auto;border:1px solid var(--line);border-radius:10px}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:start;vertical-align:middle}
+th{background:var(--panel);font-weight:600;font-size:13.5px;color:var(--mut);white-space:nowrap}
+tbody tr:last-child td{border-bottom:0}
+td.per{font-weight:600;white-space:nowrap}
+td input{min-height:38px;padding:7px 9px;font-size:14.5px}
+td.num,th.num{text-align:end;font-variant-numeric:tabular-nums;white-space:nowrap}
+.dl{font-size:13px;color:var(--mut);white-space:nowrap}
+.flag{display:inline-block;font-size:12px;font-weight:600;padding:1px 7px;border-radius:5px;margin-inline-start:6px;vertical-align:1px;white-space:nowrap}
+.f-late{background:color-mix(in srgb,var(--red) 14%,transparent);color:var(--red)}
+.f-ok{background:var(--chip);color:var(--cedar)}
+.f-wait{background:transparent;color:var(--mut);border:1px solid var(--line)}
+.f-chk{background:var(--warnbg);color:var(--warn)}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-bottom:16px}
+.tile{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.tile .k{font-size:13.5px;color:var(--mut)}
+.tile .v{font-size:26px;font-weight:700;line-height:1.15;font-variant-numeric:tabular-nums;margin-top:2px}
+.tile .v small{font-size:14px;font-weight:500;color:var(--mut)}
+.tile.main{border-color:var(--cedar)}
+.tile.main .v{color:var(--cedar)}
+.tile .s{font-size:13px;color:var(--mut);margin-top:2px}
+details.how>summary{cursor:pointer;color:var(--cedar);font-size:13.5px;font-weight:600}
+.howtxt{font-size:13.5px;line-height:1.55;color:var(--ink);margin:6px 0 2px;padding:10px 12px;background:var(--panel);border-radius:8px;border:1px solid var(--line)}
+.howtxt p{margin:0 0 4px}
+.note{font-size:14px;color:var(--mut)}
+.warnbox{background:var(--warnbg);border-inline-start:4px solid var(--warn);padding:12px 14px;border-radius:6px;font-size:14px;margin:12px 0}
+.rules{display:grid;gap:10px}
+.rule{border-top:1px solid var(--line);padding-top:10px;display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:4px 18px}
+.rule:first-child{border-top:0;padding-top:0}
+.rule .w{font-weight:600}
+.rule .src{font-size:13px;color:var(--mut)}
+textarea{min-height:120px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13.5px}
+.toast{position:fixed;inset-inline-start:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:8px;font-size:14px;opacity:0;pointer-events:none;transition:opacity .2s;z-index:20}
+html[dir=rtl] .toast{transform:translateX(50%)}
+.toast.on{opacity:1}
+footer{border-top:1px solid var(--line);padding-block:22px 34px;color:var(--mut);font-size:14px}
+.empty{padding:16px;color:var(--mut);font-size:14.5px}
+@media (max-width:760px){
+ .rule{grid-template-columns:1fr}
+ table.cards thead{display:none}
+ table.cards,table.cards tbody,table.cards tr,table.cards td{display:block;width:100%}
+ table.cards tr{border-bottom:1px solid var(--line);padding:8px 4px}
+ table.cards td{border:0;padding:4px 8px;display:grid;grid-template-columns:42% 58%;gap:8px;align-items:center;text-align:start}
+ table.cards td::before{content:attr(data-l);font-size:13px;color:var(--mut);font-weight:600}
+ table.cards td.per{font-size:16px}
+ table.cards td.per::before{content:none}
+ table.cards td.per{display:block}
+ table.cards td.num{text-align:start}
+ table.cards td.how{display:block}
+ table.cards td.how::before{content:none}
+}
+@media print{
+ header.band{background:none;color:#000;padding:0}
+ .htop,.noprint,#settings,#quarters,#annualSec,.langbtn{display:none!important}
+ .tile{break-inside:avoid}
+ details.how{display:block}
+ details.how>summary{display:none}
+ details.how .howtxt{display:block}
+ body{font-size:12px}
+}
+</style>
+</head>
+<body>
+<header class="band pad">
+ <div class="wrap">
+  <div class="htop">
+   <a id="back" href="./">← Lebanon MoF Consultant</a>
+   <button class="langbtn" id="langBtn" type="button" lang="ar">العربية</button>
+  </div>
+  <h1 id="title"></h1>
+  <p class="sub" id="subtitle"></p>
+  <p class="indep" id="indep"></p>
+ </div>
+</header>
+
+<main class="pad">
+ <div class="wrap">
+
+  <section id="settings">
+   <h2 id="hSettings"></h2>
+   <p class="lead" id="lSettings"></p>
+   <div class="card" id="settingsCard"></div>
+  </section>
+
+  <section id="quarters">
+   <h2 id="hQuarters"></h2>
+   <p class="lead" id="lQuarters"></p>
+   <div class="row noprint" style="margin-bottom:10px">
+    <button class="btn ghost small" id="pasteBtn" type="button"></button>
+    <button class="btn ghost small" id="clearBtn" type="button"></button>
+   </div>
+   <div id="pasteBox" hidden class="card" style="margin-bottom:12px">
+    <label class="lbl" for="pasteTxt" id="pasteLbl" style="font-weight:600;display:block;margin-bottom:6px"></label>
+    <textarea id="pasteTxt" dir="ltr" spellcheck="false"></textarea>
+    <div class="row" style="margin-top:10px"><button class="btn small" id="pasteGo" type="button"></button><span class="note" id="pasteMsg"></span></div>
+   </div>
+   <div class="tablebox"><table class="cards" id="qTable"></table></div>
+  </section>
+
+  <section id="annualSec" hidden>
+   <h2 id="hAnnual"></h2>
+   <p class="lead" id="lAnnual"></p>
+   <div class="tablebox"><table class="cards" id="aTable"></table></div>
+  </section>
+
+  <section id="results">
+   <h2 id="hResults"></h2>
+   <p class="lead" id="lResults"></p>
+   <div class="tiles" id="tiles"></div>
+   <div class="row noprint" style="margin-bottom:12px">
+    <button class="btn" id="linkBtn" type="button"></button>
+    <button class="btn ghost" id="csvBtn" type="button"></button>
+    <button class="btn ghost" id="printBtn" type="button"></button>
+   </div>
+   <div class="tablebox"><table class="cards" id="rTable"></table></div>
+   <div id="warns"></div>
+  </section>
+
+  <section id="rulesSec">
+   <h2 id="hRules"></h2>
+   <p class="lead" id="lRules"></p>
+   <div class="card"><div class="rules" id="rules"></div></div>
+  </section>
+ </div>
+</main>
+<footer class="pad"><div class="wrap" id="foot"></div></footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+"use strict";
+/*ENGINE-START*/
+// ---------- Rules (edit here when the law changes) ----------
+const RULES={
+ // Late-payment (collection) penalty on tax withheld at source, per month of delay; a fraction of a month counts as a month.
+ latePay:[{from:"2000-01-01",rate:0.015},{from:"2024-02-15",rate:0.03}],
+ // Art. 116: R10 filed late (or not filed) and tax not paid in time: 5% of the tax per month of delay, capped at the tax, with minimums.
+ a116:{rate:0.05,mins:[{from:"2000-01-01",sal:750000,sarl:500000,ind:100000},{from:"2026-01-01",sal:18750000,sarl:12500000,ind:2500000}]},
+ // Art. 125: R10 filed late (or not filed) but tax paid in time: flat 5% of the tax, between a minimum and a maximum per period.
+ a125:{rate:0.05,vers:[{from:"2000-01-01",min:100000,max:1000000},{from:"2026-01-01",min:2500000,max:25000000}]},
+ // Art. 109: annual R5+R6 filed late: per month of delay, capped at the tax, with minimums.
+ a109:{rates:[{from:"2000-01-01",rate:0.05},{from:"2024-02-15",rate:0.10}],mins:[{from:"2000-01-01",sal:750000,sarl:500000,ind:100000},{from:"2024-02-15",sal:6750000,sarl:4500000,ind:400000},{from:"2026-01-01",sal:18750000,sarl:12500000,ind:2500000}]}
+};
+// Periods taken out of the delay. kind "susp" = deadlines suspended (filing and payment, deadlines move); "pay" = no collection fines (payment only).
+const WINDOWS=[
+ {id:"l160",from:"2019-10-18",to:"2020-07-30",kind:"susp"},
+ {id:"l199",from:"2019-10-18",to:"2022-03-31",kind:"pay"},
+ {id:"l328",from:"2023-10-08",to:"2025-03-31",kind:"susp"},
+ {id:"l46",from:"2026-03-01",to:"2026-07-31",kind:"susp"}
+];
+// Known Minister's extensions of the R10 deadline (filing and payment).
+const EXT_R10={
+ "2022-4":{d:"2023-04-20",ref:"Decision 243/1"},
+ "2023-2":{d:"2023-09-29",ref:"Decisions 495/1, 600/1, 633/1, 681/1"},
+ "2024-2":{d:"2024-09-30",ref:"Decision 892/1"},
+ "2024-4":{d:"2025-01-31",ref:"Decision 65/1"},
+ "2025-1":{d:"2025-06-16",ref:"Decision 483/1"},
+ "2025-4":{d:"2026-01-26",ref:"MoF extension, Jan 2026"}
+};
+const EXT_ANNUAL={
+ "2022":{d:"2024-08-16",ref:"Decision 813/1"},
+ "2023":{d:"2024-08-30",ref:"Decision 814/1"}
+};
+
+const DAY=86400000;
+function dn(s){if(!s)return null;const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(s);if(!m)return null;return Math.round(Date.UTC(+m[1],+m[2]-1,+m[3])/DAY)}
+function ds(n){return new Date(n*DAY).toISOString().slice(0,10)}
+function fmtD(n){if(n==null)return "—";const s=ds(n);return s.slice(8,10)+"/"+s.slice(5,7)+"/"+s.slice(0,4)}
+function ymd(n){const d=new Date(n*DAY);return[d.getUTCFullYear(),d.getUTCMonth(),d.getUTCDate()]}
+function lastDay(y,m){return new Date(Date.UTC(y,m+1,0)).getUTCDate()}
+function addMonths(n,k){const[y,m,d]=ymd(n);const t=m+k;const yy=y+Math.floor(t/12),mm=((t%12)+12)%12;return Math.round(Date.UTC(yy,mm,Math.min(d,lastDay(yy,mm)))/DAY)}
+function inW(n,ws){for(const w of ws)if(n>=w.f&&n<=w.t)return w;return null}
+function pick(list,n){let r=list[0];for(const x of list)if(dn(x.from)<=n)r=x;return r}
+// Move a deadline through suspension windows: the days of the filing period that fall inside a window do not run.
+function shiftDeadline(S,D0,ws){
+ if(!ws.some(w=>w.t>=S&&w.f<=D0))return{d:D0,by:[]};
+ const L=D0-S+1;let c=0,d=S-1;const by=new Set();
+ while(c<L){d++;const w=inW(d,ws);if(w)by.add(w.id);else c++}
+ return{d,by:[...by]};
+}
+// Count the delay after deadline D up to date A, skipping excluded days. Months are calendar months from D on the
+// shortened timeline; a started month counts in full. starts[k-1] = real date on which month k began (for the rate).
+function delay(D,A,ws){
+ const r={days:0,months:0,starts:[],skipped:0,by:[]};
+ if(A==null||A<=D)return r;
+ let k=1,b=addMonths(D,1);const by=new Set();
+ for(let d=D+1;d<=A;d++){
+  const w=inW(d,ws);if(w){r.skipped++;by.add(w.id);continue}
+  r.days++;const v=D+r.days;
+  while(v>b){k++;b=addMonths(D,k)}
+  if(k>r.months){r.months=k;r.starts.push(d)}
+ }
+ r.by=[...by];return r;
+}
+function rateRuns(starts,list){ // [{rate,n}] consecutive months at the same rate
+ const out=[];for(const s of starts){const rt=pick(list,s).rate;const last=out[out.length-1];if(last&&last.rate===rt)last.n++;else out.push({rate:rt,n:1})}return out;
+}
+function num(v){if(v===""||v==null)return null;const s=String(v).replace(/[^\d.\-]/g,"");if(s===""||s==="-"||s===".")return null;const x=Number(s);return isFinite(x)?x:null}
+function windowsFor(ctx){
+ const on=WINDOWS.filter(w=>ctx.win[w.id]).map(w=>({id:w.id,f:dn(w.from),t:dn(w.to),kind:w.kind}));
+ for(const c of ctx.custom||[]){const f=dn(c.from),t=dn(c.to);if(f!=null&&t!=null&&t>=f)on.push({id:c.id,f,t,kind:c.kind})}
+ return{susp:on.filter(w=>w.kind==="susp"),file:on.filter(w=>w.kind==="susp"||w.kind==="file"),pay:on.filter(w=>w.kind==="susp"||w.kind==="pay")};
+}
+function quarterDeadline(y,q,ctx,W,ovr){
+ const E=Math.round(Date.UTC(y,q*3,0)/DAY),S=E+1,orig=Math.round(Date.UTC(y,q*3,15)/DAY);
+ const path=[];
+ if(ovr!=null)return{D:ovr,orig,path:[{t:"ovr",d:ovr}],known:true};
+ path.push({t:"orig",d:orig});
+ const sh=shiftDeadline(S,orig,W.susp);let D=sh.d;
+ if(sh.by.length)path.push({t:"shift",d:D,by:sh.by});
+ const ext=ctx.useExt?EXT_R10[y+"-"+q]:null;
+ if(ext){const x=dn(ext.d);if(x>D){D=x;path.push({t:"ext",d:x,ref:ext.ref})}else path.push({t:"extIn",d:x,ref:ext.ref})}
+ return{D,orig,path,known:!!ext||sh.by.length>0};
+}
+function annualDeadline(y,ctx,W,ovr){
+ const S=Math.round(Date.UTC(y+1,0,1)/DAY),orig=Math.round(Date.UTC(y+1,2,0)/DAY);
+ if(ovr!=null)return{D:ovr,orig,path:[{t:"ovr",d:ovr}],known:true};
+ const path=[{t:"orig",d:orig}];
+ const sh=shiftDeadline(S,orig,W.susp);let D=sh.d;
+ if(sh.by.length)path.push({t:"shift",d:D,by:sh.by});
+ const ext=ctx.useExt?EXT_ANNUAL[String(y)]:null;
+ if(ext){const x=dn(ext.d);if(x>D){D=x;path.push({t:"ext",d:x,ref:ext.ref})}else path.push({t:"extIn",d:x,ref:ext.ref})}
+ return{D,orig,path,known:!!ext||sh.by.length>0};
+}
+function calcQuarter(y,q,row,ctx,W){
+ const tax=num(row.tax);if(tax==null)return null;
+ const pot=Math.min(num(row.pot)||0,tax),unpaid=Math.max(0,tax-pot);
+ const asOf=dn(ctx.asOf);
+ const dl=quarterDeadline(y,q,ctx,W,dn(row.ovr));const D=dl.D;
+ const filed=dn(row.filed);let paid=dn(row.paid);
+ if(paid==null&&filed!=null&&ctx.sameDay)paid=filed;
+ const fileEnd=filed!=null?filed:asOf,payEnd=paid!=null?paid:asOf;
+ const fd=delay(D,fileEnd,W.file);
+ const pd=unpaid>0?delay(D,payEnd,W.pay):delay(0,0,[]);
+ const paidInTime=unpaid===0||pd.months===0;
+ const res={y,q,tax,pot,unpaid,D,dl,filed,paid,fd,pd,paidInTime,fileArt:null,fileAmt:0,fileKind:null,payAmt:0,payRuns:[],notDue:asOf<=D&&filed==null};
+ if(ctx.inc.file&&fd.months>0){
+  if(tax===0){const v=pick(RULES.a125.vers,D);res.fileArt="125";res.fileKind="fixed";res.fileAmt=v.min;res.fileMin=true}
+  else if(paidInTime){const v=pick(RULES.a125.vers,D);res.fileArt="125";res.fileKind="fixed";const x=tax*RULES.a125.rate;res.fileAmt=Math.min(v.max,Math.max(v.min,x));res.fileMin=x<v.min;res.fileMax=x>v.max}
+  else{const m=pick(RULES.a116.mins,D)[ctx.type];res.fileArt="116";res.fileKind="prop";const x=Math.min(tax,tax*RULES.a116.rate*fd.months);res.fileAmt=Math.max(m,x);res.fileMin=x<m;res.fileCap=tax*RULES.a116.rate*fd.months>tax}
+ }
+ if(ctx.inc.pay&&unpaid>0&&pd.months>0){res.payRuns=rateRuns(pd.starts,RULES.latePay);res.payAmt=unpaid*res.payRuns.reduce((s,r)=>s+r.rate*r.n,0)}
+ res.fileAmt=Math.round(res.fileAmt);res.payAmt=Math.round(res.payAmt);
+ return res;
+}
+function calcAnnual(y,row,ctx,W,sumQ){
+ if(!row||(!row.filed&&!row.notFiled))return null;
+ let tax=num(row.tax);const fromSum=tax==null;if(tax==null)tax=sumQ;if(tax==null)return null;
+ const asOf=dn(ctx.asOf);const dl=annualDeadline(y,ctx,W,dn(row.ovr));const D=dl.D;
+ const filed=row.notFiled?null:dn(row.filed);
+ const fd=delay(D,filed!=null?filed:asOf,W.file);
+ const res={y,tax,fromSum,D,dl,filed,fd,amt:0,runs:[],notDue:asOf<=D&&filed==null};
+ if(fd.months>0){res.runs=rateRuns(fd.starts,RULES.a109.rates);const x0=tax*res.runs.reduce((s,r)=>s+r.rate*r.n,0);const x=Math.min(tax,x0);const m=pick(RULES.a109.mins,D)[ctx.type];res.amt=Math.round(Math.max(m,x));res.min=x<m;res.cap=x0>tax}
+ return res;
+}
+/*ENGINE-END*/
+
+// ---------- Text ----------
+const TX={
+en:{
+ title:"Salary Tax Penalty Calculator",
+ subtitle:"Penalties on the salaries and wages tax: late quarterly statement (R10), late payment and late annual return (R5+R6), from 2019 to today, with the suspension periods taken out.",
+ indep:"Independent tool from public sources. Not a Ministry of Finance website and not legal advice. Check the official text and your tax file before paying.",
+ back:"← Lebanon MoF Consultant",lang:"العربية",
+ hSettings:"1. Choose what to calculate",lSettings:"Every choice below changes the results at once. Your entries stay in this browser; nothing is sent anywhere.",
+ type:"Taxpayer category",typeHint:"Sets the minimum penalties.",sal:"Joint-stock company (SAL)",sarl:"Partnership, SARL or exempt body",ind:"Individual or other taxpayer",
+ asOf:"Calculate up to",asOfHint:"Used for anything not filed or not paid yet.",
+ from:"From quarter",to:"To quarter",
+ incH:"Penalties to include",incFile:"Late or missing R10 statement (arts. 116 and 125)",incFileS:"5% of the tax per month if the tax was also paid late; a flat 5% if the tax was paid on time.",
+ incPay:"Late payment (art. 55)",incPayS:"1.5% a month on withheld tax, 3% a month from 15/02/2024 (Law 324/2024).",
+ incAnn:"Late annual return R5+R6 (art. 109)",incAnnS:"5% a month, 10% from 15/02/2024; adds a table for the years.",
+ winH:"Exempt periods taken out of the delay",
+ w_l160:"Law 160/2020 (suspension)",w_l160S:"18/10/2019 to 30/07/2020. Filing and payment deadlines suspended; the period does not count as delay (Decisions 166/1 and 255/1).",
+ w_l199:"Laws 185/2020, 199/2020 and 257/2022 (no collection fines)",w_l199S:"18/10/2019 to 31/03/2022. Payment only: no late-payment fines for this period. Statement deadlines are not covered.",
+ w_l328:"Law 328/2024 (suspension)",w_l328S:"08/10/2023 to 31/03/2025. Applied to tax deadlines and to verification and collection penalties by the Minister's decision of March 2025.",
+ w_l46:"Law 46/2026 (suspension)",w_l46S:"01/03/2026 to 31/07/2026. Decision 941/1: not counted in deadlines or in the delay for verification and collection penalties.",
+ customH:"Another exempt period",customS:"For example Law 22/2025 for people hit by the attacks, or a decision that applies to you.",
+ cFrom:"From",cTo:"To",cKind:"Applies to",kSusp:"Statement and payment",kPay:"Payment only",kFile:"Statement only",addC:"Add period",rmC:"Remove",
+ extH:"Minister's extensions",useExt:"Use the known R10 and R5+R6 extensions",useExtS:"Listed in the rules at the bottom. When a deadline was both extended and suspended, the later of the two dates is used.",
+ sameDay:"Paid on the day the statement was filed, unless I enter another date",
+ redH:"Settlement reduction (optional)",redS:"Only if a Minister's settlement decision applies to you (for example Decision 835/1 for salary tax, extended to 30/12/2026). Enter the percentages from the decision.",
+ redV:"Proportional penalties %",redF:"Fixed penalties %",redC:"Late-payment penalties %",
+ hQuarters:"2. Your quarters (R10)",lQuarters:"Enter the tax for each quarter in LBP. Leave the tax empty to skip a quarter; enter 0 for a quarter with no tax. Leave a date empty if it has not happened yet.",
+ paste:"Paste from Excel",clear:"Clear all entries",pasteLbl:"One line per quarter: period, tax, filed date, paid date (tab or ; between them). Example: 2021 Q3	12,500,000	20/10/2021	20/10/2021",pasteGo:"Add these rows",
+ pasted:n=>`${n} rows added.`,pasteNone:"No rows recognised. Check the period (for example 2021 Q3) and the dates (dd/mm/yyyy).",
+ cPer:"Quarter",cTax:"Tax due (LBP)",cPot:"Paid on time (LBP)",cFiled:"R10 filed on",cPaid:"Paid on",cDl:"Deadline",cOvr:"Other deadline",
+ dlAuto:"Deadline",ovrHint:"Type a date to replace it",
+ hAnnual:"3. Annual returns (R5+R6)",lAnnual:"Tick a year only if you want it calculated. If the tax is empty, the year's quarters are added up.",
+ cYear:"Year",cATax:"Tax for the year (LBP)",cAFiled:"R5+R6 filed on",cNotFiled:"Not filed yet",
+ hResults:"Results",lResults:"Open “How it was worked out” under any row to see the deadline, the days counted and the months charged.",
+ tTotal:"Total penalties",tFile:"Late statement",tPay:"Late payment",tAnn:"Late annual return",tAfter:"After settlement reduction",rowsLate:n=>`${n} late`,
+ link:"Copy a link to this calculation",csv:"Download CSV",print:"Print",copied:"Link copied. Anyone who opens it sees this calculation.",
+ rPer:"Period",rDl:"Deadline",rFile:"Statement penalty",rPay:"Late-payment penalty",rTot:"Total",
+ how:"How it was worked out",onTime:"on time",notDue:"not due yet",late:m=>`${m} month${m===1?"":"s"} late`,
+ noRows:"Enter the tax for at least one quarter to see results.",
+ p_orig:d=>`Legal deadline ${d} (15th of the month after the quarter).`,
+ p_annOrig:d=>`Legal deadline ${d} (before 1 March of the next year).`,
+ p_shift:(d,by)=>`Moved to ${d} because ${by} suspended the filing period.`,
+ p_ext:(d,r)=>`Extended to ${d} by ${r}.`,
+ p_extIn:(d,r)=>`${r} extended it to ${d}; the suspension date is later, so it is kept.`,
+ p_ovr:d=>`Deadline entered by you: ${d}.`,
+ art:"art.",cur:"LBP",dy:n=>`${n} day${n===1?"":"s"}`,mo:n=>`${n} month${n===1?"":"s"}`,
+ h_filed:(d,days,m,sk,by)=>`Statement filed ${d}: ${days} counted after the deadline${sk?`, ${sk} skipped (${by})`:""} = ${m}.`,
+ h_notFiled:(d,days,m,sk,by)=>`Statement not filed; counted to ${d}: ${days}${sk?`, ${sk} skipped (${by})`:""} = ${m}.`,
+ h_fileOk:"Statement filed on time: no statement penalty.",
+ h_a116:(t,m,x,min,cap)=>`Art. 116 (tax also paid late): 5% × ${m} × ${t}${cap?", capped at the tax":""}${min?`, raised to the minimum ${min}`:""} = ${x}.`,
+ h_a125:(t,x,min,max)=>`Art. 125 (tax paid on time): 5% of ${t}${min?`, raised to the minimum ${min}`:""}${max?`, cut to the maximum ${max}`:""} = ${x}.`,
+ h_a125zero:x=>`Art. 125 (no tax due): fixed minimum ${x}.`,
+ h_paid:(d,days,m,sk,by)=>`Tax paid ${d}: ${days} counted${sk?`, ${sk} skipped (${by})`:""} = ${m}.`,
+ h_notPaid:(d,days,m,sk,by)=>`Tax not paid; counted to ${d}: ${days}${sk?`, ${sk} skipped (${by})`:""} = ${m}.`,
+ h_payOk:"Tax paid within the deadline or inside an exempt period: no late-payment penalty.",h_noUnpaid:"All the tax was paid on time.",
+ h_pay:(u,runs,x)=>`Late payment: ${u} × (${runs}) = ${x}.`,
+ h_a109:(t,runs,x,min,cap)=>`Art. 109: ${t} × (${runs})${cap?", capped at the tax":""}${min?`, raised to the minimum ${min}`:""} = ${x}.`,
+ h_sum:"Tax taken as the total of the year's quarters.",
+ chk:"check deadline",chkTip:"The Minister may have extended this deadline. Type the extended date in “Other deadline” if one applied.",
+ warnChk:"Rows marked “check deadline” use the legal deadline only. Many quarters between 2019 and 2025 were extended by Minister's decisions not all listed here; type the extended date in “Other deadline” if one applied to you.",
+ hRules:"Rules and sources used",lRules:"The rates, minimums and periods behind every result. A started month counts as a full month. Amounts are in Lebanese pounds.",
+ foot:"Part of the Lebanon MoF Consultant. Built by Mohammad Mogharbel with Claude. A reference tool from public sources: check the official text before acting.",
+ csvHead:["Period","Deadline","Tax due","Paid on time","Filed on","Paid on","Statement months late","Statement article","Statement penalty","Payment months late","Late-payment penalty","Total"],
+ wName:{l160:"Law 160/2020",l199:"Laws 185, 199 and 257",l328:"Law 328/2024",l46:"Law 46/2026"},cName:"your extra period"
+},
+ar:{
+ title:"حاسبة غرامات الضريبة على الرواتب والأجور",
+ subtitle:"غرامات التأخير في تقديم البيان الفصلي (ر10)، والتأخير في التسديد، والتأخير في تقديم التصريح السنوي (ر5+ر6)، من 2019 حتى اليوم، بعد حسم فترات تعليق المهل.",
+ indep:"أداة مستقلة من مصادر عامة. ليست موقع وزارة المالية ولا تشكّل استشارة قانونية. تحقّق من النص الرسمي ومن ملفك الضريبي قبل الدفع.",
+ back:"→ المستشار في قوانين وزارة المالية",lang:"English",
+ hSettings:"1. اختر ما تريد احتسابه",lSettings:"كل خيار أدناه يغيّر النتائج فوراً. تبقى بياناتك في هذا المتصفح ولا تُرسل إلى أي مكان.",
+ type:"فئة المكلف",typeHint:"تحدّد الحد الأدنى للغرامات.",sal:"شركة مساهمة (ش.م.ل.)",sarl:"شركة أشخاص أو محدودة المسؤولية أو جهة معفاة",ind:"فرد أو مكلف آخر",
+ asOf:"الاحتساب حتى تاريخ",asOfHint:"يُستعمل لكل ما لم يُقدَّم أو لم يُسدَّد بعد.",
+ from:"من الفصل",to:"إلى الفصل",
+ incH:"الغرامات المطلوب احتسابها",incFile:"التأخير في تقديم البيان ر10 أو عدم تقديمه (المادتان 116 و125)",incFileS:"5% من الضريبة عن كل شهر إذا تأخر التسديد أيضاً؛ و5% مقطوعة إذا سُدّدت الضريبة ضمن المهلة.",
+ incPay:"التأخير في التسديد (المادة 55)",incPayS:"1.5% شهرياً على الضريبة المقتطعة، و3% شهرياً ابتداءً من 15/02/2024 (القانون 324/2024).",
+ incAnn:"التأخير في تقديم التصريح السنوي ر5+ر6 (المادة 109)",incAnnS:"5% شهرياً، و10% ابتداءً من 15/02/2024؛ يضيف جدولاً للسنوات.",
+ winH:"الفترات المعفاة التي تُحسم من مدة التأخير",
+ w_l160:"القانون 160/2020 (تعليق المهل)",w_l160S:"من 18/10/2019 حتى 30/07/2020. عُلّقت مهل التصريح والتسديد ولا تُحتسب الفترة في مدة التأخير (القراران 166/1 و255/1).",
+ w_l199:"القوانين 185/2020 و199/2020 و257/2022 (لا غرامات تحصيل)",w_l199S:"من 18/10/2019 حتى 31/03/2022. للتسديد فقط: لا غرامات تأخير في التسديد عن هذه الفترة. لا يشمل مهل التصاريح.",
+ w_l328:"القانون 328/2024 (تعليق المهل)",w_l328S:"من 08/10/2023 حتى 31/03/2025. طبّقه وزير المالية على المهل الضريبية وعلى غرامات التحقق والتحصيل بقرار آذار 2025.",
+ w_l46:"القانون 46/2026 (تعليق المهل)",w_l46S:"من 01/03/2026 حتى 31/07/2026. القرار 941/1: لا تُحتسب الفترة في المهل ولا في مدة التأخير لغرامات التحقق والتحصيل.",
+ customH:"فترة معفاة أخرى",customS:"مثلاً القانون 22/2025 للمتضررين من الاعتداءات، أو قرار ينطبق عليك.",
+ cFrom:"من",cTo:"حتى",cKind:"تشمل",kSusp:"البيان والتسديد",kPay:"التسديد فقط",kFile:"البيان فقط",addC:"إضافة فترة",rmC:"حذف",
+ extH:"تمديدات وزير المالية",useExt:"تطبيق التمديدات المعروفة لمهل ر10 و ر5+ر6",useExtS:"مذكورة في القواعد أسفل الصفحة. إذا مُدّدت المهلة وعُلّقت معاً، يُعتمد التاريخ الأبعد.",
+ sameDay:"سُدّدت الضريبة يوم تقديم البيان، ما لم أُدخل تاريخاً آخر",
+ redH:"تخفيض التسوية (اختياري)",redS:"فقط إذا كان قرار تسوية من وزير المالية ينطبق عليك (مثلاً القرار 835/1 لضريبة الرواتب، الممدد حتى 30/12/2026). أدخل النسب الواردة في القرار.",
+ redV:"الغرامات النسبية %",redF:"الغرامات المقطوعة %",redC:"غرامات التأخير في التسديد %",
+ hQuarters:"2. فصولك (ر10)",lQuarters:"أدخل الضريبة لكل فصل بالليرة اللبنانية. اترك الضريبة فارغة لتجاهل الفصل، وأدخل 0 لفصل بلا ضريبة. اترك التاريخ فارغاً إذا لم يحصل بعد.",
+ paste:"لصق من Excel",clear:"مسح كل البيانات",pasteLbl:"سطر لكل فصل: الفصل، الضريبة، تاريخ التقديم، تاريخ التسديد (بينها Tab أو ;). مثال: 2021 Q3	12,500,000	20/10/2021	20/10/2021",pasteGo:"إضافة هذه الأسطر",
+ pasted:n=>`أُضيف ${n} سطراً.`,pasteNone:"لم يُعرف أي سطر. تحقّق من الفصل (مثلاً 2021 Q3) ومن التواريخ (يوم/شهر/سنة).",
+ cPer:"الفصل",cTax:"الضريبة المتوجبة (ل.ل.)",cPot:"المسدَّد ضمن المهلة (ل.ل.)",cFiled:"تاريخ تقديم ر10",cPaid:"تاريخ التسديد",cDl:"المهلة",cOvr:"مهلة أخرى",
+ dlAuto:"المهلة",ovrHint:"أدخل تاريخاً لاستبدالها",
+ hAnnual:"3. التصاريح السنوية (ر5+ر6)",lAnnual:"حدّد السنة فقط إذا أردت احتسابها. إذا تُركت الضريبة فارغة، تُجمع ضريبة فصول السنة.",
+ cYear:"السنة",cATax:"ضريبة السنة (ل.ل.)",cAFiled:"تاريخ تقديم ر5+ر6",cNotFiled:"لم يُقدَّم بعد",
+ hResults:"النتيجة",lResults:"افتح «طريقة الاحتساب» تحت أي سطر لترى المهلة والأيام المحتسبة والأشهر المفروضة.",
+ tTotal:"مجموع الغرامات",tFile:"التأخير في تقديم البيان",tPay:"التأخير في التسديد",tAnn:"التأخير في التصريح السنوي",tAfter:"بعد تخفيض التسوية",rowsLate:n=>`عدد الفترات المتأخرة: ${n}`,
+ link:"نسخ رابط لهذا الحساب",csv:"تنزيل CSV",print:"طباعة",copied:"نُسخ الرابط. كل من يفتحه يرى هذا الحساب.",
+ rPer:"الفترة",rDl:"المهلة",rFile:"غرامة البيان",rPay:"غرامة التأخير في التسديد",rTot:"المجموع",
+ how:"طريقة الاحتساب",onTime:"ضمن المهلة",notDue:"لم تستحق بعد",late:m=>m===1?"تأخير شهر":m===2?"تأخير شهرين":m<=10?`تأخير ${m} أشهر`:`تأخير ${m} شهراً`,
+ noRows:"أدخل الضريبة لفصل واحد على الأقل لترى النتيجة.",
+ p_orig:d=>`المهلة القانونية ${d} (الخامس عشر من الشهر الذي يلي الفصل).`,
+ p_annOrig:d=>`المهلة القانونية ${d} (قبل أول آذار من السنة التالية).`,
+ p_shift:(d,by)=>`انتقلت إلى ${d} لأن ${by} علّق مهلة التقديم.`,
+ p_ext:(d,r)=>`مُدّدت إلى ${d} بموجب ${r}.`,
+ p_extIn:(d,r)=>`مدّدها ${r} إلى ${d}؛ تاريخ التعليق أبعد فاعتُمد.`,
+ p_ovr:d=>`مهلة أدخلتها أنت: ${d}.`,
+ art:"المادة",cur:"ل.ل.",dy:n=>n===1?"يوم واحد":n===2?"يومان":n<=10?`${n} أيام`:`${n} يوماً`,mo:n=>n===1?"شهر واحد":n===2?"شهران":n<=10?`${n} أشهر`:`${n} شهراً`,
+ h_filed:(d,days,m,sk,by)=>`قُدّم البيان في ${d}: احتُسب ${days} بعد المهلة${sk?`، وحُسم ${sk} (${by})`:""} = ${m}.`,
+ h_notFiled:(d,days,m,sk,by)=>`لم يُقدَّم البيان؛ احتُسب حتى ${d}: ${days}${sk?`، وحُسم ${sk} (${by})`:""} = ${m}.`,
+ h_fileOk:"قُدّم البيان ضمن المهلة: لا غرامة على البيان.",
+ h_a116:(t,m,x,min,cap)=>`المادة 116 (الضريبة سُدّدت متأخرة أيضاً): 5% × ${m} × ${t}${cap?"، بسقف قيمة الضريبة":""}${min?`، ورُفعت إلى الحد الأدنى ${min}`:""} = ${x}.`,
+ h_a125:(t,x,min,max)=>`المادة 125 (الضريبة سُدّدت ضمن المهلة): 5% من ${t}${min?`، ورُفعت إلى الحد الأدنى ${min}`:""}${max?`، وخُفّضت إلى الحد الأقصى ${max}`:""} = ${x}.`,
+ h_a125zero:x=>`المادة 125 (لا ضريبة متوجبة): الحد الأدنى المقطوع ${x}.`,
+ h_paid:(d,days,m,sk,by)=>`سُدّدت الضريبة في ${d}: احتُسب ${days}${sk?`، وحُسم ${sk} (${by})`:""} = ${m}.`,
+ h_notPaid:(d,days,m,sk,by)=>`لم تُسدَّد الضريبة؛ احتُسب حتى ${d}: ${days}${sk?`، وحُسم ${sk} (${by})`:""} = ${m}.`,
+ h_payOk:"سُدّدت الضريبة ضمن المهلة أو خلال فترة معفاة: لا غرامة تأخير في التسديد.",h_noUnpaid:"سُدّدت الضريبة كلها ضمن المهلة.",
+ h_pay:(u,runs,x)=>`التأخير في التسديد: ${u} × (${runs}) = ${x}.`,
+ h_a109:(t,runs,x,min,cap)=>`المادة 109: ${t} × (${runs})${cap?"، بسقف قيمة الضريبة":""}${min?`، ورُفعت إلى الحد الأدنى ${min}`:""} = ${x}.`,
+ h_sum:"اعتُمدت الضريبة مجموع ضريبة فصول السنة.",
+ chk:"تحقّق من المهلة",chkTip:"قد يكون وزير المالية مدّد هذه المهلة. أدخل التاريخ الممدد في «مهلة أخرى» إذا انطبق.",
+ warnChk:"الأسطر المعلَّمة «تحقّق من المهلة» تعتمد المهلة القانونية فقط. مُدّدت مهل فصول كثيرة بين 2019 و2025 بقرارات من وزير المالية غير مذكورة كلها هنا؛ أدخل التاريخ الممدد في «مهلة أخرى» إذا انطبق عليك.",
+ hRules:"القواعد والمصادر المعتمدة",lRules:"النسب والحدود الدنيا والفترات التي تقوم عليها كل نتيجة. كسر الشهر يُعتبر شهراً كاملاً. المبالغ بالليرة اللبنانية.",
+ foot:"جزء من «المستشار في قوانين وزارة المالية». أعدّه محمد مغربل مع Claude. أداة مرجعية من مصادر عامة: تحقّق من النص الرسمي قبل أي إجراء.",
+ csvHead:["الفترة","المهلة","الضريبة المتوجبة","المسدد ضمن المهلة","تاريخ التقديم","تاريخ التسديد","أشهر التأخير في البيان","المادة","غرامة البيان","أشهر التأخير في التسديد","غرامة التأخير في التسديد","المجموع"],
+ wName:{l160:"القانون 160/2020",l199:"القوانين 185 و199 و257",l328:"القانون 328/2024",l46:"القانون 46/2026"},cName:"فترتك الإضافية"
+}};
+
+const RULE_LIST=[
+ {w:{en:"Late payment, tax withheld at source",ar:"التأخير في تسديد الضريبة المقتطعة"},v:{en:"1.5% of the unpaid tax per month until 14/02/2024; 3% per month from 15/02/2024. A started month counts in full. Each month is charged at the rate in force when it began.",ar:"1.5% من الضريبة غير المسددة عن كل شهر حتى 14/02/2024؛ و3% شهرياً ابتداءً من 15/02/2024. كسر الشهر شهر كامل. يُحتسب كل شهر بالنسبة النافذة عند بدايته."},s:[["Tax Procedures Law art. 55; MoF salary tax page","https://www.finance.gov.lb/ar-lb/Taxation/Individuals/D-S/Pages/Tax-on-DASS.aspx"],["Law 324/2024 art. 77 (Citizen Budget 2024)","https://www.institutdesfinances.gov.lb/sites/default/files/2024-10/Citizen%20Budget%202024-ENG_3.pdf"]]},
+ {w:{en:"R10 late or missing, tax also late (art. 116)",ar:"تأخّر ر10 أو عدم تقديمه مع تأخّر التسديد (المادة 116)"},v:{en:"5% of the tax per month of delay in filing, not more than the tax. Minimum 750,000 (SAL), 500,000 (partnerships, SARL, exempt), 100,000 (individuals); 25 times these (18,750,000 / 12,500,000 / 2,500,000) for deadlines from 01/01/2026.",ar:"5% من الضريبة عن كل شهر تأخير في التقديم، بما لا يتجاوز الضريبة. الحد الأدنى 750,000 (ش.م.ل.) و500,000 (شركات الأشخاص والمحدودة المسؤولية والمعفاة) و100,000 (الأفراد)؛ وخمسة وعشرون ضعفاً (18,750,000 / 12,500,000 / 2,500,000) للمهل ابتداءً من 01/01/2026."},s:[["MoF fines table","https://www.finance.gov.lb/ar-lb/Taxation/Individuals/FinesOff/Pages/Income-Tax.aspx"],["Law 40/2026 art. 17 (Aldic summary)","https://www.aldic.net/wp-content/uploads/2026/03/Summary-of-the-Law-40-Budget-2026-Tax-amendments.pdf"]]},
+ {w:{en:"R10 late or missing, tax paid on time (art. 125)",ar:"تأخّر ر10 أو عدم تقديمه مع التسديد ضمن المهلة (المادة 125)"},v:{en:"Flat 5% of the tax, between 100,000 and 1,000,000 per period; the same minimum when no tax is due. For deadlines from 01/01/2026 the minimum is 2,500,000 and the maximum is assumed 25,000,000 (25 times).",ar:"5% مقطوعة من الضريبة، بين 100,000 و1,000,000 عن كل فترة؛ والحد الأدنى نفسه إذا لم تكن هناك ضريبة. للمهل ابتداءً من 01/01/2026 الحد الأدنى 2,500,000 والحد الأقصى مقدَّر بـ25,000,000 (خمسة وعشرون ضعفاً)."},s:[["MoF salary tax page","https://www.finance.gov.lb/ar-lb/Taxation/Individuals/D-S/Pages/Tax-on-DASS.aspx"],["Law 40/2026 art. 17","https://www.aldic.net/wp-content/uploads/2026/03/Summary-of-the-Law-40-Budget-2026-Tax-amendments.pdf"]]},
+ {w:{en:"R5+R6 annual return late (art. 109)",ar:"التأخر في تقديم ر5+ر6 (المادة 109)"},v:{en:"5% of the tax per month; 10% per month from 15/02/2024 (Law 324/2024 art. 74); not more than the tax. Minimum 750,000 / 500,000 / 100,000; from 15/02/2024: 6,750,000 / 4,500,000 / 400,000; from 01/01/2026: 18,750,000 / 12,500,000 / 2,500,000. The minimum in force on the deadline is used.",ar:"5% من الضريبة شهرياً؛ و10% شهرياً ابتداءً من 15/02/2024 (القانون 324/2024 المادة 74)؛ بما لا يتجاوز الضريبة. الحد الأدنى 750,000 / 500,000 / 100,000؛ ابتداءً من 15/02/2024: 6,750,000 / 4,500,000 / 400,000؛ ابتداءً من 01/01/2026: 18,750,000 / 12,500,000 / 2,500,000. يُعتمد الحد الأدنى النافذ في تاريخ المهلة."},s:[["MoF salary tax page","https://www.finance.gov.lb/ar-lb/Taxation/Individuals/D-S/Pages/Tax-on-DASS.aspx"],["Law 324/2024 art. 74 (Aldic summary)","https://www.aldic.net/wp-content/uploads/2024/06/Summary-of-the-Law-324-Budget-2024-Tax-amendments.pdf"],["Law 40/2026 art. 17","https://www.aldic.net/wp-content/uploads/2026/03/Summary-of-the-Law-40-Budget-2026-Tax-amendments.pdf"]]},
+ {w:{en:"Deadlines",ar:"المهل"},v:{en:"R10: the 15th of the month after the quarter, filed even when no tax is due. R5+R6: before 1 March of the next year. A suspension stops the filing period; the remaining days run after it ends (as in Decision 255/1 and memo 2714/ص1).",ar:"ر10: الخامس عشر من الشهر الذي يلي الفصل، ويُقدَّم ولو لم تكن هناك ضريبة. ر5+ر6: قبل أول آذار من السنة التالية. التعليق يوقف مهلة التقديم وتسري الأيام الباقية بعد انتهائه (كما في القرار 255/1 والمذكرة 2714/ص1)."},s:[["MoF salary tax page","https://www.finance.gov.lb/ar-lb/Taxation/Individuals/D-S/Pages/Tax-on-DASS.aspx"],["Decision 255/1 (Aldic)","https://www.aldic.net/mof-decision-dated-08072020-defining-the-new-deadlines-for-the-tax-obligations-after-the-30th-of-july-2020-in-application-of-the-articles-1-and-2-of-the-law-no-160-dated-8th-may-2020/"]]},
+ {w:{en:"Law 160/2020 suspension",ar:"تعليق المهل بالقانون 160/2020"},v:{en:"18/10/2019 to 30/07/2020; the period is not counted (Decision 166/1). Deadlines restart on 31/07/2020 (Decision 255/1).",ar:"من 18/10/2019 حتى 30/07/2020؛ لا تُحتسب الفترة (القرار 166/1). تبدأ المهل من جديد في 31/07/2020 (القرار 255/1)."},s:[["MoF page on suspended deadlines","https://finance.gov.lb/ar-lb/Taxation/LRT/Pages/Suspending-legal-Deadlines.aspx"]]},
+ {w:{en:"No collection fines 2019 to 2022",ar:"لا غرامات تحصيل 2019 حتى 2022"},v:{en:"Laws 185/2020, 199/2020 and 257/2022: taxes for 18/10/2019 to 31/03/2022 could be paid by 31/03/2022 without collection fines; fines run again from 01/04/2022 (1.5% a month on withheld tax). Statement deadlines were not covered.",ar:"القوانين 185/2020 و199/2020 و257/2022: أمكن تسديد ضرائب الفترة من 18/10/2019 حتى 31/03/2022 حتى 31/03/2022 من دون غرامات تحصيل؛ وتعود الغرامات من 01/04/2022 (1.5% شهرياً على الضريبة المقتطعة). لم تشمل مهل التصاريح."},s:[["MoF notice, Jan 2022 (An-Nahar)","https://www.annahar.com/arabic/section/111-%D8%A3%D8%AD%D8%AF%D8%AB-%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/19012022111604167"],["Law 199/2020 (Aldic)","https://www.aldic.net/law-no-199-of-29122020-relating-to-the-prorogation-of-the-suspension-of-legal-judicial-and-contractual-deadlines/"]]},
+ {w:{en:"Law 328/2024 suspension",ar:"تعليق المهل بالقانون 328/2024"},v:{en:"08/10/2023 to 31/03/2025 inclusive (art. 1, kept by the Constitutional Council on 16/01/2025); deadlines resume on 01/04/2025. The Minister applied it to tax rights and duties and to verification and collection penalties in March 2025. The decision text was not available here: check it before relying on this period.",ar:"من 08/10/2023 حتى 31/03/2025 ضمناً (المادة 1، أبقاها المجلس الدستوري في 16/01/2025)؛ وتعود المهل إلى السريان في 01/04/2025. طبّقه وزير المالية على الحقوق والموجبات الضريبية وغرامات التحقق والتحصيل في آذار 2025. لم يتوفر نص القرار هنا: تحقّق منه قبل الاعتماد على هذه الفترة."},s:[["Law 328/2024 (LAPO)","https://www.lapoleb.com/law_project/1403"],["Constitutional Council decision (Mahkama)","https://mahkama.net/%D8%A7%D9%84%D9%86%D8%B5%D9%91-%D8%A7%D9%84%D9%83%D8%A7%D9%85%D9%84-%D9%84%D9%82%D8%B1%D8%A7%D8%B1-%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%AF%D8%B3%D8%AA%D9%88%D8%B1%D9%8A-%D8%A8%D8%A5/"],["Minister's decision (IMLebanon)","https://www.imlebanon.org/2025/03/07/yassine-jaber6543222/"]]},
+ {w:{en:"Law 46/2026 suspension",ar:"تعليق المهل بالقانون 46/2026"},v:{en:"01/03/2026 to 31/07/2026; deadlines resume 01/08/2026. Decision 941/1: the period is not counted in deadlines or in the delay for verification and collection penalties. Memo 2714/ص1 moved R10 for Q1 and Q2 2026 to 15/08/2026, which this calculator reproduces.",ar:"من 01/03/2026 حتى 31/07/2026؛ وتعود المهل في 01/08/2026. القرار 941/1: لا تُحتسب الفترة في المهل ولا في مدة التأخير لغرامات التحقق والتحصيل. نقلت المذكرة 2714/ص1 مهلة ر10 للفصلين الأول والثاني 2026 إلى 15/08/2026، وهو ما تعطيه هذه الحاسبة."},s:[["Decision 941/1 (Anbaa)","https://anbaaonline.com/news/347504"],["Forvis Mazars alert 34-2026","https://www.forvismazars.com/lb/fr/content/download/1308523/file/Tax%20Alert%2034-2026%20-%20suspension%20of%20leagal%20deadline%20and%20NSSF%20late%20payment%20waiver%20and%20instalment%20of%20debts.pdf"]]},
+ {w:{en:"Known extensions",ar:"التمديدات المعروفة"},v:{en:"R10: Q4 2022 to 20/04/2023 (243/1); Q2 2023 to 29/09/2023 (495/1, 600/1, 633/1, 681/1); Q2 2024 to 30/09/2024 (892/1); Q4 2024 to 31/01/2025 (65/1); Q1 2025 to 16/06/2025 (483/1); Q4 2025 to 26/01/2026. R5+R6: 2022 to 16/08/2024 (813/1); 2023 to 30/08/2024 (814/1). Other extensions exist (for example 285/1 and 314/1 for Q1 2023, 768/1 for Q3 2023, 351/1 and 891/1 for Q1 2024) whose dates were not confirmed; enter them as “Other deadline”. Decision 404/1 (all deadlines 02/01 to 31/03/2026 moved to 29/05/2026) is not applied, following memo 2714/ص1.",ar:"ر10: الفصل الرابع 2022 حتى 20/04/2023 (243/1)؛ الفصل الثاني 2023 حتى 29/09/2023 (495/1 و600/1 و633/1 و681/1)؛ الفصل الثاني 2024 حتى 30/09/2024 (892/1)؛ الفصل الرابع 2024 حتى 31/01/2025 (65/1)؛ الفصل الأول 2025 حتى 16/06/2025 (483/1)؛ الفصل الرابع 2025 حتى 26/01/2026. ر5+ر6: 2022 حتى 16/08/2024 (813/1)؛ 2023 حتى 30/08/2024 (814/1). توجد تمديدات أخرى (مثل 285/1 و314/1 للفصل الأول 2023، و768/1 للفصل الثالث 2023، و351/1 و891/1 للفصل الأول 2024) لم تُؤكَّد تواريخها؛ أدخلها في «مهلة أخرى». لا يُطبَّق القرار 404/1 (نقل كل المهل من 02/01 إلى 31/03/2026 إلى 29/05/2026)، اتباعاً للمذكرة 2714/ص1."},s:[["Aldic notifications","https://www.aldic.net/notifications-regulations/"]]},
+ {w:{en:"Not covered",ar:"خارج نطاق الحاسبة"},v:{en:"Penalties assessed by the administration after an audit, failure to withhold, the employee register and R3 fines, the NSSF mismatch fine, and floors on reduced penalties. Amounts are not rounded.",ar:"الغرامات التي تفرضها الإدارة بعد التدقيق، وعدم الاقتطاع، وغرامات سجل الأجراء ونموذج ر3، وغرامة عدم التطابق مع الضمان، والحدود الدنيا للغرامات بعد التخفيض. المبالغ غير مدوّرة."},s:[]}
+];
+
+// ---------- State ----------
+const today=new Date();const TODAY=new Date(Date.UTC(today.getFullYear(),today.getMonth(),today.getDate())).toISOString().slice(0,10);
+function lastEndedQuarter(iso){const[y,m]=iso.split("-").map(Number);const q=Math.ceil(m/3)-1;return q===0?(y-1)+"-4":y+"-"+q}
+function defaults(){return{v:1,lang:"en",type:"sarl",asOf:TODAY,from:"2019-1",to:lastEndedQuarter(TODAY),inc:{file:true,pay:true,annual:false},win:{l160:true,l199:true,l328:true,l46:true},custom:[],useExt:true,sameDay:true,red:{v:"",f:"",c:""},rows:{},annual:{}}}
+let st=defaults();
+function store(){try{localStorage.setItem("salPen.v1",JSON.stringify(st))}catch(e){}}
+function b64e(s){return btoa(unescape(encodeURIComponent(s))).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"")}
+function b64d(s){s=s.replace(/-/g,"+").replace(/_/g,"/");while(s.length%4)s+="=";return decodeURIComponent(escape(atob(s)))}
+function load(){
+ let got=null;
+ const h=location.hash.match(/[#&]s=([^&]+)/);
+ if(h){try{got=JSON.parse(b64d(h[1]))}catch(e){}}
+ if(!got){try{const x=localStorage.getItem("salPen.v1");if(x)got=JSON.parse(x)}catch(e){}}
+ if(got&&typeof got==="object"){const d=defaults();st=Object.assign(d,got);st.inc=Object.assign(d.inc,got.inc||{});st.win=Object.assign(d.win,got.win||{});st.red=Object.assign(d.red,got.red||{});st.rows=got.rows||{};st.annual=got.annual||{};st.custom=Array.isArray(got.custom)?got.custom:[]}
+ if(!h){const q=new URLSearchParams(location.search);if(q.get("lang")==="ar")st.lang="ar"}
+}
+const $=s=>document.querySelector(s);
+const T=()=>TX[st.lang];
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const money=x=>Math.round(x).toLocaleString("en-US");
+const pct=r=>(Math.round(r*1000)/10)+"%";
+function quarters(){const[fy,fq]=st.from.split("-").map(Number),[ty,tq]=st.to.split("-").map(Number);const out=[];let y=fy,q=fq;let guard=0;while((y<ty||(y===ty&&q<=tq))&&guard++<200){out.push([y,q]);q++;if(q>4){q=1;y++}}return out}
+function qLabel(y,q){return st.lang==="ar"?`الفصل ${["","الأول","الثاني","الثالث","الرابع"][q]} ${y}`:`Q${q} ${y}`}
+function qOptions(sel){let h="";const[ty]=TODAY.split("-").map(Number);const fy=Math.min(2017,+String(sel).split("-")[0]||2017);for(let y=fy;y<=ty+1;y++)for(let q=1;q<=4;q++){const v=y+"-"+q;h+=`<option value="${v}"${v===sel?" selected":""}>${esc(qLabel(y,q))}</option>`}return h}
+
+// ---------- Render ----------
+function renderStatic(){
+ const t=T();document.documentElement.lang=st.lang;document.documentElement.dir=st.lang==="ar"?"rtl":"ltr";
+ document.title=t.title;
+ for(const id of["title","subtitle","indep","hSettings","lSettings","hQuarters","lQuarters","hAnnual","lAnnual","hResults","lResults","hRules","lRules","foot"])$("#"+id).textContent=t[id];
+ $("#back").textContent=t.back;$("#langBtn").textContent=t.lang;$("#langBtn").lang=st.lang==="ar"?"en":"ar";
+ $("#pasteBtn").textContent=t.paste;$("#clearBtn").textContent=t.clear;$("#pasteLbl").textContent=t.pasteLbl;$("#pasteGo").textContent=t.pasteGo;
+ $("#linkBtn").textContent=t.link;$("#csvBtn").textContent=t.csv;$("#printBtn").textContent=t.print;
+ renderSettings();renderRules();
+}
+function ck(id,checked,label,sub){return `<label class="ck"><input type="checkbox" data-k="${id}"${checked?" checked":""}><span><b>${esc(label)}</b>${sub?`<small>${esc(sub)}</small>`:""}</span></label>`}
+function renderSettings(){
+ const t=T();
+ let h=`<div class="grid">
+ <div class="f"><label for="sType">${esc(t.type)}</label><select id="sType" data-k="type">${["sal","sarl","ind"].map(k=>`<option value="${k}"${st.type===k?" selected":""}>${esc(t[k])}</option>`).join("")}</select><div class="hint">${esc(t.typeHint)}</div></div>
+ <div class="f"><label for="sAsOf">${esc(t.asOf)}</label><input type="date" id="sAsOf" data-k="asOf" value="${esc(st.asOf)}"><div class="hint">${esc(t.asOfHint)}</div></div>
+ <div class="f"><span class="lbl">${esc(t.from)} / ${esc(t.to)}</span><div class="two"><select aria-label="${esc(t.from)}" data-k="from">${qOptions(st.from)}</select><select aria-label="${esc(t.to)}" data-k="to">${qOptions(st.to)}</select></div></div>
+ </div>
+ <div class="grid block">
+ <div><div class="subhead">${esc(t.incH)}</div><div class="checks">${ck("inc.file",st.inc.file,t.incFile,t.incFileS)}${ck("inc.pay",st.inc.pay,t.incPay,t.incPayS)}${ck("inc.annual",st.inc.annual,t.incAnn,t.incAnnS)}</div>
+ <div class="subhead block">${esc(t.extH)}</div><div class="checks">${ck("useExt",st.useExt,t.useExt,t.useExtS)}${ck("sameDay",st.sameDay,t.sameDay,"")}</div></div>
+ <div><div class="subhead">${esc(t.winH)}</div><div class="checks">${WINDOWS.map(w=>`<div class="win">${ck("win."+w.id,st.win[w.id],t["w_"+w.id],t["w_"+w.id+"S"])}</div>`).join("")}</div>
+ <div class="subhead block">${esc(t.customH)}</div><p class="note" style="margin:-4px 0 8px">${esc(t.customS)}</p><div id="customList">`;
+ st.custom.forEach((c,i)=>{h+=`<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px;margin-bottom:8px;align-items:end">
+  <div class="f"><label>${esc(t.cFrom)}</label><input type="date" data-c="${i}" data-ck="from" value="${esc(c.from||"")}"></div>
+  <div class="f"><label>${esc(t.cTo)}</label><input type="date" data-c="${i}" data-ck="to" value="${esc(c.to||"")}"></div>
+  <div class="f"><label>${esc(t.cKind)}</label><select data-c="${i}" data-ck="kind">${[["susp",t.kSusp],["pay",t.kPay],["file",t.kFile]].map(([k,l])=>`<option value="${k}"${c.kind===k?" selected":""}>${esc(l)}</option>`).join("")}</select></div>
+  <div><button class="btn ghost small" type="button" data-rmc="${i}">${esc(t.rmC)}</button></div></div>`});
+ h+=`</div><button class="btn ghost small" type="button" id="addC">${esc(t.addC)}</button></div>
+ </div>
+ <div class="block"><div class="subhead">${esc(t.redH)}</div><p class="note" style="margin:-4px 0 10px">${esc(t.redS)}</p>
+ <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(170px,1fr))">${[["v",t.redV],["f",t.redF],["c",t.redC]].map(([k,l])=>`<div class="f"><label for="red${k}">${esc(l)}</label><input type="text" inputmode="decimal" id="red${k}" data-k="red.${k}" value="${esc(st.red[k])}" placeholder="0"></div>`).join("")}</div></div>`;
+ $("#settingsCard").innerHTML=h;
+}
+function renderQuarters(){
+ const t=T();const qs=quarters();const ctx=st;const W=windowsFor(ctx);
+ let h=`<thead><tr><th>${esc(t.cPer)}</th><th class="num">${esc(t.cTax)}</th><th class="num">${esc(t.cPot)}</th><th>${esc(t.cFiled)}</th><th>${esc(t.cPaid)}</th><th>${esc(t.cDl)}</th><th>${esc(t.cOvr)}</th></tr></thead><tbody>`;
+ for(const[y,q]of qs){const k=y+"-"+q,r=st.rows[k]||{};const dl=quarterDeadline(y,q,st,W,null);
+  h+=`<tr><td class="per">${esc(qLabel(y,q))}</td>
+  <td data-l="${esc(t.cTax)}"><input type="text" inputmode="numeric" dir="ltr" data-r="${k}" data-f="tax" value="${esc(r.tax??"")}" aria-label="${esc(qLabel(y,q)+" "+t.cTax)}"></td>
+  <td data-l="${esc(t.cPot)}"><input type="text" inputmode="numeric" dir="ltr" data-r="${k}" data-f="pot" value="${esc(r.pot??"")}" placeholder="0" aria-label="${esc(qLabel(y,q)+" "+t.cPot)}"></td>
+  <td data-l="${esc(t.cFiled)}"><input type="date" data-r="${k}" data-f="filed" value="${esc(r.filed||"")}" aria-label="${esc(qLabel(y,q)+" "+t.cFiled)}"></td>
+  <td data-l="${esc(t.cPaid)}"><input type="date" data-r="${k}" data-f="paid" value="${esc(r.paid||"")}" aria-label="${esc(qLabel(y,q)+" "+t.cPaid)}"></td>
+  <td data-l="${esc(t.cDl)}" class="dl" data-dl="${k}">${fmtD(dl.D)}</td>
+  <td data-l="${esc(t.cOvr)}"><input type="date" data-r="${k}" data-f="ovr" value="${esc(r.ovr||"")}" title="${esc(t.ovrHint)}" aria-label="${esc(qLabel(y,q)+" "+t.cOvr)}"></td></tr>`}
+ $("#qTable").innerHTML=h+"</tbody>";
+}
+function refreshDeadlines(){const W=windowsFor(st);document.querySelectorAll("[data-dl]").forEach(td=>{const[y,q]=td.dataset.dl.split("-").map(Number);const dl=quarterDeadline(y,q,st,W,null);td.textContent=fmtD(dl.D)});
+ document.querySelectorAll("[data-adl]").forEach(td=>{const y=+td.dataset.adl;const dl=annualDeadline(y,st,W,null);td.textContent=fmtD(dl.D)})}
+function years(){const s=new Set(quarters().map(([y])=>y));const ay=dn(st.asOf);return[...s].filter(y=>Math.round(Date.UTC(y+1,0,1)/DAY)<=ay)}
+function sumQ(y){let s=null;for(let q=1;q<=4;q++){const v=num((st.rows[y+"-"+q]||{}).tax);if(v!=null)s=(s||0)+v}return s}
+function renderAnnual(){
+ $("#annualSec").hidden=!st.inc.annual;if(!st.inc.annual)return;
+ const t=T();const W=windowsFor(st);
+ let h=`<thead><tr><th>${esc(t.cYear)}</th><th class="num">${esc(t.cATax)}</th><th>${esc(t.cAFiled)}</th><th>${esc(t.cNotFiled)}</th><th>${esc(t.cDl)}</th><th>${esc(t.cOvr)}</th></tr></thead><tbody>`;
+ const ys=years();
+ if(!ys.length)h+=`<tr><td colspan="6" class="empty">—</td></tr>`;
+ for(const y of ys){const a=st.annual[y]||{};const dl=annualDeadline(y,st,W,null);const s=sumQ(y);
+  h+=`<tr><td class="per">${y}</td>
+  <td data-l="${esc(t.cATax)}"><input type="text" inputmode="numeric" dir="ltr" data-a="${y}" data-f="tax" value="${esc(a.tax??"")}" placeholder="${s!=null?money(s):""}" aria-label="${esc(y+" "+t.cATax)}"></td>
+  <td data-l="${esc(t.cAFiled)}"><input type="date" data-a="${y}" data-f="filed" value="${esc(a.filed||"")}" aria-label="${esc(y+" "+t.cAFiled)}"></td>
+  <td data-l="${esc(t.cNotFiled)}"><input type="checkbox" data-a="${y}" data-f="notFiled"${a.notFiled?" checked":""} style="width:20px;height:20px;accent-color:var(--cedar)" aria-label="${esc(y+" "+t.cNotFiled)}"></td>
+  <td data-l="${esc(t.cDl)}" class="dl" data-adl="${y}">${fmtD(dl.D)}</td>
+  <td data-l="${esc(t.cOvr)}"><input type="date" data-a="${y}" data-f="ovr" value="${esc(a.ovr||"")}" aria-label="${esc(y+" "+t.cOvr)}"></td></tr>`}
+ $("#aTable").innerHTML=h+"</tbody>";
+}
+function wNames(ids){const t=T();return ids.map(id=>t.wName[id]||t.cName).join(", ")}
+function pathText(dl,annual){const t=T();return dl.path.map(p=>p.t==="orig"?(annual?t.p_annOrig(fmtD(p.d)):t.p_orig(fmtD(p.d))):p.t==="shift"?t.p_shift(fmtD(p.d),wNames(p.by)):p.t==="ext"?t.p_ext(fmtD(p.d),p.ref):p.t==="extIn"?t.p_extIn(fmtD(p.d),p.ref):t.p_ovr(fmtD(p.d))).map(s=>`<p>${esc(s)}</p>`).join("")}
+function runsText(runs){return runs.map(r=>`${r.n} × ${pct(r.rate)}`).join(" + ")}
+let LAST=null;
+function compute(){
+ const W=windowsFor(st);const out={q:[],a:[]};
+ for(const[y,q]of quarters()){const r=calcQuarter(y,q,st.rows[y+"-"+q]||{},st,W);if(r)out.q.push(r)}
+ if(st.inc.annual)for(const y of years()){const r=calcAnnual(y,st.annual[y],st,W,sumQ(y));if(r)out.a.push(r)}
+ return out;
+}
+function renderResults(){
+ const t=T();const R=compute();LAST=R;
+ const red={v:Math.min(100,Math.max(0,num(st.red.v)||0))/100,f:Math.min(100,Math.max(0,num(st.red.f)||0))/100,c:Math.min(100,Math.max(0,num(st.red.c)||0))/100};
+ let fileProp=0,fileFix=0,pay=0,ann=0,late=0;
+ for(const r of R.q){if(r.fileKind==="prop")fileProp+=r.fileAmt;if(r.fileKind==="fixed")fileFix+=r.fileAmt;pay+=r.payAmt;if(r.fileAmt||r.payAmt)late++}
+ for(const r of R.a){ann+=r.amt;if(r.amt)late++}
+ const total=fileProp+fileFix+pay+ann;const anyRed=red.v||red.f||red.c;
+ const after=Math.round((fileProp+ann)*(1-red.v)+fileFix*(1-red.f)+pay*(1-red.c));
+ let tl=`<div class="tile main"><div class="k">${esc(t.tTotal)}</div><div class="v">${money(total)} <small>${esc(t.cur)}</small></div><div class="s">${esc(t.rowsLate(late))}</div></div>`;
+ if(st.inc.file)tl+=`<div class="tile"><div class="k">${esc(t.tFile)}</div><div class="v">${money(fileProp+fileFix)}</div><div class="s">${esc(t.art)} 116: ${money(fileProp)} · ${esc(t.art)} 125: ${money(fileFix)}</div></div>`;
+ if(st.inc.pay)tl+=`<div class="tile"><div class="k">${esc(t.tPay)}</div><div class="v">${money(pay)}</div></div>`;
+ if(st.inc.annual)tl+=`<div class="tile"><div class="k">${esc(t.tAnn)}</div><div class="v">${money(ann)}</div></div>`;
+ if(anyRed)tl+=`<div class="tile"><div class="k">${esc(t.tAfter)}</div><div class="v">${money(after)}</div><div class="s">−${pct(red.v)} / −${pct(red.f)} / −${pct(red.c)}</div></div>`;
+ $("#tiles").innerHTML=tl;
+ if(!R.q.length&&!R.a.length){$("#rTable").innerHTML=`<tbody><tr><td class="empty">${esc(t.noRows)}</td></tr></tbody>`;$("#warns").innerHTML="";return}
+ let h=`<thead><tr><th>${esc(t.rPer)}</th><th>${esc(t.rDl)}</th><th class="num">${esc(t.rFile)}</th><th class="num">${esc(t.rPay)}</th><th class="num">${esc(t.rTot)}</th></tr></thead><tbody>`;
+ let anyChk=false;
+ for(const r of R.q){
+  const lbl=qLabel(r.y,r.q);const chk=!r.dl.known&&(r.fileAmt||r.payAmt)&&r.dl.path[0].t!=="ovr";if(chk)anyChk=true;
+  const fFlag=r.notDue?`<span class="flag f-wait">${esc(t.notDue)}</span>`:r.fd.months?`<span class="flag f-late">${esc(t.late(r.fd.months))}</span>`:`<span class="flag f-ok">${esc(t.onTime)}</span>`;
+  const pFlag=r.unpaid===0?`<span class="flag f-ok">${esc(t.onTime)}</span>`:r.pd.months?`<span class="flag f-late">${esc(t.late(r.pd.months))}</span>`:r.notDue?`<span class="flag f-wait">${esc(t.notDue)}</span>`:`<span class="flag f-ok">${esc(t.onTime)}</span>`;
+  // explanation
+  let x=pathText(r.dl,false);
+  const fd=r.fd,pd=r.pd;const fEnd=r.filed!=null?r.filed:dn(st.asOf),pEnd=r.paid!=null?r.paid:dn(st.asOf);
+  if(st.inc.file){
+   if(fd.months===0)x+=`<p>${esc(t.h_fileOk)}</p>`;
+   else{x+=`<p>${esc((r.filed!=null?t.h_filed:t.h_notFiled)(fmtD(fEnd),t.dy(fd.days),t.mo(fd.months),fd.skipped?t.dy(fd.skipped):"",wNames(fd.by)))}</p>`;
+    if(r.fileArt==="116")x+=`<p>${esc(t.h_a116(money(r.tax),t.mo(fd.months),money(r.fileAmt),r.fileMin?money(pick(RULES.a116.mins,r.D)[st.type]):"",r.fileCap))}</p>`;
+    else if(r.tax===0)x+=`<p>${esc(t.h_a125zero(money(r.fileAmt)))}</p>`;
+    else x+=`<p>${esc(t.h_a125(money(r.tax),money(r.fileAmt),r.fileMin?money(pick(RULES.a125.vers,r.D).min):"",r.fileMax?money(pick(RULES.a125.vers,r.D).max):""))}</p>`}
+  }
+  if(st.inc.pay){
+   if(r.unpaid===0)x+=`<p>${esc(t.h_noUnpaid)}</p>`;
+   else if(pd.months===0)x+=`<p>${esc(t.h_payOk)}</p>`;
+   else{x+=`<p>${esc((r.paid!=null?t.h_paid:t.h_notPaid)(fmtD(pEnd),t.dy(pd.days),t.mo(pd.months),pd.skipped?t.dy(pd.skipped):"",wNames(pd.by)))}</p><p>${esc(t.h_pay(money(r.unpaid),runsText(r.payRuns),money(r.payAmt)))}</p>`}
+  }
+  h+=`<tr><td class="per">${esc(lbl)}</td><td data-l="${esc(t.rDl)}">${fmtD(r.D)}${chk?`<span class="flag f-chk" title="${esc(t.chkTip)}">${esc(t.chk)}</span>`:""}</td>
+  <td class="num" data-l="${esc(t.rFile)}">${st.inc.file?money(r.fileAmt)+(r.fileArt?` <span class="dl">(${esc(t.art)} ${r.fileArt})</span>`:""):"—"}<br>${st.inc.file?fFlag:""}</td>
+  <td class="num" data-l="${esc(t.rPay)}">${st.inc.pay?money(r.payAmt):"—"}<br>${st.inc.pay?pFlag:""}</td>
+  <td class="num" data-l="${esc(t.rTot)}"><b>${money(r.fileAmt+r.payAmt)}</b></td></tr>
+  <tr><td colspan="5" class="how"><details class="how"><summary>${esc(t.how)}</summary><div class="howtxt">${x}</div></details></td></tr>`;
+ }
+ for(const r of R.a){
+  const fd=r.fd;let x=pathText(r.dl,true);if(r.fromSum)x+=`<p>${esc(t.h_sum)}</p>`;
+  if(fd.months===0)x+=`<p>${esc(t.h_fileOk)}</p>`;
+  else x+=`<p>${esc((r.filed!=null?t.h_filed:t.h_notFiled)(fmtD(r.filed!=null?r.filed:dn(st.asOf)),t.dy(fd.days),t.mo(fd.months),fd.skipped?t.dy(fd.skipped):"",wNames(fd.by)))}</p><p>${esc(t.h_a109(money(r.tax),runsText(r.runs),money(r.amt),r.min?money(pick(RULES.a109.mins,r.D)[st.type]):"",r.cap))}</p>`;
+  const flag=r.notDue?`<span class="flag f-wait">${esc(t.notDue)}</span>`:fd.months?`<span class="flag f-late">${esc(t.late(fd.months))}</span>`:`<span class="flag f-ok">${esc(t.onTime)}</span>`;
+  h+=`<tr><td class="per">R5+R6 ${r.y}</td><td data-l="${esc(t.rDl)}">${fmtD(r.D)}</td><td class="num" data-l="${esc(t.rFile)}">${money(r.amt)} <span class="dl">(${esc(t.art)} 109)</span><br>${flag}</td><td class="num" data-l="${esc(t.rPay)}">—</td><td class="num" data-l="${esc(t.rTot)}"><b>${money(r.amt)}</b></td></tr>
+  <tr><td colspan="5" class="how"><details class="how"><summary>${esc(t.how)}</summary><div class="howtxt">${x}</div></details></td></tr>`;
+ }
+ $("#rTable").innerHTML=h+"</tbody>";
+ $("#warns").innerHTML=anyChk?`<div class="warnbox">${esc(t.warnChk)}</div>`:"";
+}
+function renderRules(){
+ const L=st.lang;
+ $("#rules").innerHTML=RULE_LIST.map(r=>`<div class="rule"><div class="w">${esc(r.w[L])}</div><div>${esc(r.v[L])}${r.s.length?`<div class="src">${r.s.map(([n,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a>`).join(" · ")}</div>`:""}</div></div>`).join("");
+}
+function all(){renderStatic();renderQuarters();renderAnnual();renderResults()}
+let saveT=null;function changed(){clearTimeout(saveT);saveT=setTimeout(store,250);renderResults()}
+
+// ---------- Events ----------
+function setPath(obj,path,val){const p=path.split(".");let o=obj;for(let i=0;i<p.length-1;i++)o=o[p[i]];o[p[p.length-1]]=val}
+document.addEventListener("input",e=>{
+ const el=e.target;
+ if(el.dataset.k){
+  const v=el.type==="checkbox"?el.checked:el.value;setPath(st,el.dataset.k,v);
+  if(el.dataset.k==="from"||el.dataset.k==="to"){if(quarters().length===0){if(el.dataset.k==="from")st.to=st.from;else st.from=st.to;renderSettings()}renderQuarters();renderAnnual()}
+  else if(el.dataset.k==="inc.annual"||el.dataset.k==="asOf")renderAnnual();
+  if(/^(win\.|useExt)/.test(el.dataset.k))refreshDeadlines();
+  changed();return;
+ }
+ if(el.dataset.c!=null){st.custom[+el.dataset.c][el.dataset.ck]=el.value;refreshDeadlines();changed();return}
+ if(el.dataset.r){const k=el.dataset.r;st.rows[k]=st.rows[k]||{};st.rows[k][el.dataset.f]=el.value;if(el.dataset.f==="tax"&&st.inc.annual){const y=k.split("-")[0];const inp=document.querySelector(`[data-a="${y}"][data-f="tax"]`);if(inp){const s=sumQ(+y);inp.placeholder=s!=null?money(s):""}}changed();return}
+ if(el.dataset.a){const y=el.dataset.a;st.annual[y]=st.annual[y]||{};st.annual[y][el.dataset.f]=el.type==="checkbox"?el.checked:el.value;changed();return}
+});
+document.addEventListener("change",e=>{const el=e.target;if((el.dataset.f==="tax"||el.dataset.f==="pot")&&el.value){const n=num(el.value);if(n!=null){el.value=money(n);if(el.dataset.r)st.rows[el.dataset.r][el.dataset.f]=el.value;else if(el.dataset.a)st.annual[el.dataset.a].tax=el.value;store()}}});
+document.addEventListener("click",e=>{
+ const b=e.target.closest("button");if(!b)return;
+ if(b.id==="addC"){st.custom.push({id:"c"+Date.now(),from:"",to:"",kind:"susp"});renderSettings();changed()}
+ else if(b.dataset.rmc!=null){st.custom.splice(+b.dataset.rmc,1);renderSettings();refreshDeadlines();changed()}
+});
+$("#langBtn").addEventListener("click",()=>{st.lang=st.lang==="ar"?"en":"ar";store();all()});
+$("#pasteBtn").addEventListener("click",()=>{$("#pasteBox").hidden=!$("#pasteBox").hidden;if(!$("#pasteBox").hidden)$("#pasteTxt").focus()});
+$("#clearBtn").addEventListener("click",()=>{st.rows={};st.annual={};store();renderQuarters();renderAnnual();renderResults()});
+function parseDate(s){s=(s||"").trim();if(!s)return"";let m=/^(\d{4})-(\d{1,2})-(\d{1,2})$/.exec(s);if(m)return`${m[1]}-${m[2].padStart(2,"0")}-${m[3].padStart(2,"0")}`;m=/^(\d{1,2})[\/.\-](\d{1,2})[\/.\-](\d{2,4})$/.exec(s);if(m){let y=m[3];if(y.length===2)y="20"+y;const d=m[1].padStart(2,"0"),mo=m[2].padStart(2,"0");if(+mo>=1&&+mo<=12&&+d>=1&&+d<=31)return`${y}-${mo}-${d}`}return null}
+function parsePeriod(s){s=(s||"").trim().toUpperCase().replace(/\s+/g," ");let m=/^(\d{4})\s*[-\/ ]?\s*Q?([1-4])$/.exec(s)||/^Q([1-4])\s*[-\/ ]?\s*(\d{4})$/.exec(s);if(!m)return null;return /^Q/.test(s)?{y:+m[2],q:+m[1]}:{y:+m[1],q:+m[2]}}
+$("#pasteGo").addEventListener("click",()=>{
+ const lines=$("#pasteTxt").value.split(/\r?\n/);let n=0,minK=null,maxK=null;
+ for(const ln of lines){if(!ln.trim())continue;const c=ln.split(/\t|;/);const p=parsePeriod(c[0]);if(!p)continue;const tax=num(c[1]);const f=parseDate(c[2]),pd=parseDate(c[3]);if(f===null||pd===null)continue;
+  const k=p.y+"-"+p.q;st.rows[k]=Object.assign(st.rows[k]||{},{tax:tax!=null?money(tax):"",filed:f,paid:pd});n++;
+  const ord=p.y*4+p.q;if(minK==null||ord<minK)minK=ord;if(maxK==null||ord>maxK)maxK=ord}
+ if(n){const fo=(()=>{const[y,q]=st.from.split("-").map(Number);return y*4+q})(),to=(()=>{const[y,q]=st.to.split("-").map(Number);return y*4+q})();
+  const k2=o=>{const y=Math.floor((o-1)/4),q=o-y*4;return y+"-"+q};if(minK<fo)st.from=k2(minK);if(maxK>to)st.to=k2(maxK);renderSettings();renderQuarters();renderAnnual();changed();$("#pasteTxt").value=""}
+ $("#pasteMsg").textContent=n?T().pasted(n):T().pasteNone;
+});
+function toast(msg){const el=$("#toast");el.textContent=msg;el.classList.add("on");setTimeout(()=>el.classList.remove("on"),2600)}
+$("#linkBtn").addEventListener("click",async()=>{
+ const url=location.origin+location.pathname+"#s="+b64e(JSON.stringify(st));
+ try{history.replaceState(null,"",url)}catch(e){}
+ try{await navigator.clipboard.writeText(url);toast(T().copied)}catch(e){const ta=document.createElement("textarea");ta.value=url;document.body.appendChild(ta);ta.select();try{document.execCommand("copy");toast(T().copied)}catch(_){prompt("",url)}ta.remove()}
+});
+$("#csvBtn").addEventListener("click",()=>{
+ const t=T();const R=LAST||compute();const rows=[t.csvHead];
+ for(const r of R.q)rows.push([qLabel(r.y,r.q),fmtD(r.D),r.tax,r.pot,r.filed!=null?fmtD(r.filed):"",r.paid!=null?fmtD(r.paid):"",r.fd.months,r.fileArt||"",r.fileAmt,r.pd.months,r.payAmt,r.fileAmt+r.payAmt]);
+ for(const r of R.a)rows.push(["R5+R6 "+r.y,fmtD(r.D),r.tax,"",r.filed!=null?fmtD(r.filed):"","",r.fd.months,"109",r.amt,"","",r.amt]);
+ const csv="﻿"+rows.map(r=>r.map(c=>{const s=String(c);return/[",\n]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s}).join(",")).join("\r\n");
+ const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([csv],{type:"text/csv;charset=utf-8"}));a.download="salary-tax-penalties.csv";document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},500);
+});
+$("#printBtn").addEventListener("click",()=>{document.querySelectorAll("details.how").forEach(d=>d.open=true);window.print()});
+load();all();
+</script>
+</body>
+</html>
