@@ -1,6 +1,94 @@
 {
  "items": [
   {
+   "id": "54b87f9b011ba1",
+   "found": "2026-12-07",
+   "source": "news-ar",
+   "sourceName": "Google News (Arabic): Lebanese MoF decisions",
+   "kind": "press",
+   "title": "قرار من وزير الماليّة... ماذا جاء فيه؟ - MTV Lebanon",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBLU0RDRFFyTldWUjJjRll3b1ZybE5HVlFZU1ZzYkFGSkNvUWVpTkdwN3pHSFVIQ1JKa245U3Fqa0VPbFhqNGRrS25BZw?oc=5",
+   "shown": "2026-09-28",
+   "status": "in-library"
+  },
+  {
+   "id": "51c9644e87c0a2",
+   "found": "2026-12-07",
+   "source": "news-ar",
+   "sourceName": "Google News (Arabic): Lebanese MoF decisions",
+   "kind": "press",
+   "title": "لتسهيل التزام المكلفين.. قرار لوزارة المالية يحدد نسب تخفيض الغرامات وآلية التسوية - جنوبية",
+   "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxPU3BfU3JCZWFtYTVUeXVOSm5VOFhRNGt2YWZId2pFQXdxRDI4Mk9CZUVzRVI4QmUzRXlTX2tKb043ZjAyMlptUm1OQkRuZGQ4NWRLa0ZnbnI3LTBOODZQS1ZhcVBEREZDSjktbzFxb2xrdFI4R3U5anBZNW9JcXNHbDJIWTJjbVlfUzltelp0YjRhb095Z2ZQOWNvTzBfNHB5MEVjSkJGY256M0JCeGx3VGQ5Y1lRNGNuS3FWbVVmSkhxRnB3V3VsQTBkRExlZ012RVlpczF3ZTctRG90MFoxX3Jadzc0ald4d3FPUHp2T1BlQ2x1a2lEZ0pHWVhtYmxCbGRQalBFUTFrQXQxU0RXZ21XbnZDbDQzblQ2ZFIyNE9mLVlxcUd0UzZDeHlzMHo3ZHlGdk4zT3BlSnpfWU1abkRMcVdDNVpWLWpRVmQ3SQ?oc=5",
+   "shown": "2026-07-12",
+   "status": "in-library"
+  },
+  {
+   "id": "b51c4752d857a8",
+   "found": "2026-12-07",
+   "source": "news-ar",
+   "sourceName": "Google News (Arabic): Lebanese MoF decisions",
+   "kind": "press",
+   "title": "وزير المالية يصدر قرارين بتمديد مهل - LBCI Lebanon",
+   "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxPZVRtSEJ1bHNVdmNNeWg0TXhFaTRNamVsZXo5QlNYODJQeXJ0R1dIUzVpbl93ejZQZkpEY3pSOUJCbkhvc1h5OUx2TmZELWpYRXQ3RGdQckNuTHh4MVlfTUphdDlrVmtsLUdRZ25zTnptVlNqNkJRbVRsTTJsRWVORDJoNEJTTGgzcWxsMUpkelVoaXJCd3ZuZThHY1pKd21yODFCeWZzZE5FR1E3Wko0NkFSV0F2NktvR2NVRkoyeVFZRnRJR2lSc1VPUGNnLXhfOTlIRWJFa1hzZmp1aHZnV3ZLZ1ljTGstTFhvN3lFbW83SzUzeG1vbXVkYkFJOU9wSklXNFllMlpVSW5ha1J3VnFuX0cwSGJYU1NZbVRWZDBsVmFTMTRwaEZEdTd5cjFTZTBFNGgzR0VaVXBwcmlheXVjVEdCOE5YbDhLdnRpUmt0UQ?oc=5",
+   "shown": "2026-02-27",
+   "status": "in-library"
+  },
+  {
+   "id": "b20232b87e8940",
+   "found": "2026-12-07",
+   "source": "news-ar",
+   "sourceName": "Google News (Arabic): Lebanese MoF decisions",
+   "kind": "press",
+   "title": "حنكش يكشف عن قرار قضائي يحمي مشاعات جبل لبنان وحقوق أبنائها - صوت بيروت إنترناشونال",
+   "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxPT1o4dUtITmMtSkpuRldKOWJtRExvUWZTM0Fkbi0yVDRGeVRZNm1jRHdraFJqMkVVR184VGtzUTFYSnhqTWE5SlBrQUVDTFZtUmJXMGIyYmZSc1laU0N3T1h0TEZ3WlprT3NDV1U5NFhoaFVSN3JFeE9Rc2U2T3hJRWpGMGdNSVNZeXcxbVp1Z0QwQmpLT2VBRmFmRnhLb21QY2ZCZ2xnS0Jzb2xGSUFSY2ZmdlRCT19PMFFYYlh4R1JyYUxyUHZLd3p0QTlmNzNSSWd2RFlQaF9DT3lRc3NtWDBoaU1wY0JKRDF3VmYzTW9KcWsxdThjT2t2cGtfdENZU1gxWXk4Y0laeElTTEVXWHJOaVNQaWJucXVja01wQ1VHNkE0SjQ3WkhCT0lmV1U2Vmlqc1lKbGpXRnVLaFhpRzY5YVR0TElZTlNvX1NJOGdGWlVkZ25jaWVXRXA?oc=5",
+   "shown": "2026-07-29",
+   "status": "skipped"
+  },
+  {
+   "id": "1ce2114291ef38",
+   "found": "2026-12-07",
+   "source": "news-ar",
+   "sourceName": "Google News (Arabic): Lebanese MoF decisions",
+   "kind": "press",
+   "title": "وزير المالية أصدر 3 قرارات تتعلق بتمديد مهل - Elnashra",
+   "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxPWEJ4bi05ZnFTaUFTQUtXel9ESU9leWtLbUt1djFlSG9KdlpiVUl1RXZrU25fa2ltODVHaXEwMHkxWFRCaFdhUWdqSFhSOFN0Mk1idnhWclh0Y2t1VHlPdlpoWXV4bGZZQ2tYZmJHQkFucmJMb3IxdnZ0bl9LVkxOdGo5Y2tCYTZEUWdmdUh2djlaWC1FX1VYd01WMXp4ZWZUNTA3UW43LTVONGo2UHpSblJNZHN3UXVUdXdhQTVYY2ZuOVZsSHBJUnkyM2FCN0ZvczBndkJ0bDRpRkZGc196RlJIN1BkVjkweURLSXFpeERIeUUyajhpN0FCS29vQ1Q0ZUxKZVAyTUhRTWNlVmxELUluTV9GdmYwY2FDV0ZiVnhMaUdGdGNORGt6NlNJakVYaFRKYlM2b1lwYUNaVGFXNlAzU0o3cDdMNklCZTZqV0JZYVlFd05yM1A4RFM3ZGxwbnFGR19lV3hjbmVnWkFuSHY0bzAydw?oc=5",
+   "shown": "2024-08-01",
+   "status": "new"
+  },
+  {
+   "id": "507971de5f7de5",
+   "found": "2026-12-07",
+   "source": "news-ar",
+   "sourceName": "Google News (Arabic): Lebanese MoF decisions",
+   "kind": "press",
+   "title": "قرارات جديدة من وزير المالية... إعفاءات أوسع وتعويضات انتقال أعلى - Lebanon Debate",
+   "url": "https://news.google.com/rss/articles/CBMijARBVV95cUxOVk1SWmVaTlZRYTgwbVd3bkJiczBOZFZDSmJtSjFLMTBFY1lfVURQOFRYQnd0VzVqaEI1ak1hR2tqOWlDTkpWaUdjMjkyYlNlUmhYeUdDdklHTnpDZzlmZXVqZkVkTC1mR2dNc2hYZW5FOXpwbHJtOUJiYXVScGdDc3N6TFM3QU9PdC13RDFKbkpmUGtxU1ZqVlNoQkFET0xIU1J4WTJLZkU2cWFJdFBlZ3hlOWFSWEdra1ZmcDAtblA3VWlRcXA0RWFVNXBMbms1ZUdkeml4ZmJoZkNMRWFFa1FWMUxmRVhtN21UQzBTY2lNNnlQb3BHV1FnN1hhU1ZvMUJnUFlVMDRrYTNZZVBJbTdGdFY1QTRta0hGd3p4WEZzU056OXpfdUdyQkhURXNkeXZYTUpDajZieS02NjBVRVUzQlJPOU5UdUJJVUM3bmhaOG81NzJkMGY4dFVRN2w5UXE0ZWFGQ19FNUg4VmNLR2x3RE5mbDlBZWR6NmE2NEdzX3dReFhGQWpYYXFNaEVLTjgxUFM0c3BrZnhEUHo3QkZENTlpVTh6TFZ5cHJzeVJPdDlLa1l4ZjNTZmlIYm5BWXM3ZGlqV1N6Vmk0cHRaZ19jdk12ZjlfUm5DN0ptN1lmRG9vN2Nlb3A3TlVTUnlkS1k1VVJ6N3FWRVNNbXhwdGpZYlVGYmZ2TERvQw?oc=5",
+   "shown": "2026-07-08",
+   "status": "in-library"
+  },
+  {
+   "id": "ddac7b25a406da",
+   "found": "2026-12-07",
+   "source": "news-ar",
+   "sourceName": "Google News (Arabic): Lebanese MoF decisions",
+   "kind": "press",
+   "title": "قرار جديد لوزير المالية في ما خص متضرري الاعتداءات الاسرائيلية.. هذا ما جاء فيه - Lebanon24",
+   "url": "https://news.google.com/rss/articles/CBMiugRBVV95cUxQUjZEbXhBbUQ0eEVFRkhEeF9PenprUkZPeEpscnc1NUhrcTNfX25uMGkyVGNxN2NvRHJJb1FoN1FtVW5qRDdxbVFFdkN5OS1ZcmpGdlFPWG0wR1Z4RjZHTl9nWFpUMHMzaDh0VFBja01iT2ZJLUdUSGl5SU5ORVg0VWg5aHFIYkVER0daazVvcC1rdWd2WHl4bWh2ZGFPODRYWnNRVERUemZpUFJpRnBJNzBYOWNkd1VvRDdqdUlCc3A0Z1J0a1VnQzAzQ2U3ZHVVRFVROE92YVN0WG1LZFNuMzFoZ3hSUFJfU2o4ZnZGMHZDMlFfZXoyakpnZmJFYVRoUlU4Y0hhaThoY0VGS2VFeTZ2VDdzNHN3VEJaMm5xMUZxTHFKSWFnc2dIVE4zMTBKNDZiX1lyTDJFNFhtM0YwWElfRDJNemR6b2xiVTNmT0RHSjdNVk1YS0JKcElHRmkyTXFDUl96US0waTNIVW1hOHRmazhJaTd1U0NmX2pzbko3ZDBtRDJtYksxUWhQQTV5VnEwUHU2ZWoyM3R6TjI3QTBDWThsc0JQb2JfQTVPSVg3LTlvOWc5WHFXdU5OYjhseXhLNjRTUG5NeGEwX1ZpeXlXYlpsZUZVdzB0c0poaHI1cktLMUhTbURRV0g4cFlMVlJkMEdLV25uOG0tZ003N2dMUy1BTmE2WWJyVVpmcHhaMTBXOXFSejNYTDVQd1JZcnNBMnU5MnhMVlA0a01sdFBBUVJaclhMZ2c?oc=5",
+   "shown": "2026-02-10",
+   "status": "in-library"
+  },
+  {
+   "id": "3f3a0eec6a607d",
+   "found": "2026-12-07",
+   "source": "news-ar",
+   "sourceName": "Google News (Arabic): Lebanese MoF decisions",
+   "kind": "press",
+   "title": "نظراً للظروف الراهنة... قرار جديد من وزير المالية - صيدا اون لاين",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE44NDlKOUJxMlNqRHdqY3BYcWU5RUJVM3hKbzFiazdTTmUzZUNWdGphYXFfdFRtYVh5YS1zdFI4RUNYQ21sbERVUFVn?oc=5",
+   "shown": "2024-10-08",
+   "status": "new"
+  },
+  {
    "id": "e3defcc4d70cc8",
    "found": "2026-12-06",
    "source": "news-ar",
@@ -804,5 +892,5 @@
    "status": "in-library"
   }
  ],
- "lastRun": "2026-12-06T04:35:52.993Z"
+ "lastRun": "2026-12-07T04:35:56.946Z"
 }

@@ -2006,73 +2006,82 @@
   "e0ccae2d945448": "2026-12-06",
   "9bd5d4712430af": "2026-12-06",
   "ed36a81ee3f329": "2026-12-06",
-  "dfbe1c17089f87": "2026-12-06"
+  "dfbe1c17089f87": "2026-12-06",
+  "54b87f9b011ba1": "2026-12-07",
+  "51c9644e87c0a2": "2026-12-07",
+  "b51c4752d857a8": "2026-12-07",
+  "b20232b87e8940": "2026-12-07",
+  "1ce2114291ef38": "2026-12-07",
+  "507971de5f7de5": "2026-12-07",
+  "ddac7b25a406da": "2026-12-07",
+  "3f3a0eec6a607d": "2026-12-07"
  },
  "sources": {
   "mof-ar": {
    "baselined": true,
-   "lastOk": "2026-12-06",
+   "lastOk": "2026-12-07",
    "lastCount": 746
   },
   "mof-en": {
    "baselined": true,
-   "lastOk": "2026-12-06",
+   "lastOk": "2026-12-07",
    "lastCount": 26
   },
   "lrt": {
    "baselined": true,
-   "lastOk": "2026-12-06",
+   "lastOk": "2026-12-07",
    "lastCount": 1
   },
   "lrt-tp": {
    "baselined": true,
-   "lastOk": "2026-12-06",
+   "lastOk": "2026-12-07",
    "lastCount": 186
   },
   "lrt-profits": {
    "baselined": true,
-   "lastOk": "2026-12-06",
+   "lastOk": "2026-12-07",
    "lastCount": 310
   },
   "lrt-salary": {
    "baselined": true,
-   "lastOk": "2026-12-06",
+   "lastOk": "2026-12-07",
    "lastCount": 68
   },
   "lrt-capital": {
    "baselined": true,
-   "lastOk": "2026-12-06",
+   "lastOk": "2026-12-07",
    "lastCount": 51
   },
   "lrt-vat": {
    "baselined": true,
-   "lastOk": "2026-12-06",
+   "lastOk": "2026-12-07",
    "lastCount": 249
   },
   "lrt-bpt": {
    "baselined": true,
-   "lastOk": "2026-12-06",
+   "lastOk": "2026-12-07",
    "lastCount": 252
   },
   "lrt-inherit": {
    "baselined": true,
-   "lastOk": "2026-12-06",
+   "lastOk": "2026-12-07",
    "lastCount": 75
   },
   "lrt-indirect": {
    "baselined": true,
-   "lastOk": "2026-12-06",
+   "lastOk": "2026-12-07",
    "lastCount": 82
   },
   "news-ar": {
    "baselined": true,
-   "lastOk": "2026-12-06",
+   "lastOk": "2026-12-07",
    "lastCount": 60
   },
   "news-en": {
    "baselined": true,
    "lastOk": "2026-12-06",
-   "lastCount": 35
+   "lastCount": 35,
+   "lastError": "HTTP 429"
   }
  }
 }

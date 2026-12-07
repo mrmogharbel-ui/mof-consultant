@@ -371,6 +371,12 @@
    "title": "Google News (English) press reports on Lebanon MoF; not yet read",
    "url": "https://news.google.com/",
    "how": "excerpt"
+  },
+  {
+   "id": "kataeb",
+   "title": "Kataeb.org news report on MoF decisions",
+   "url": "https://www.kataeb.org/",
+   "how": "excerpt"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-06",
+ "asOf": "2026-12-07",
  "laws": [
   {
    "id": "itl",
@@ -171,6 +171,16 @@
       "law40"
      ],
      "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1504"
+    },
+    {
+     "type": "decision",
+     "ref": "Two extension decisions of 27/2/2026",
+     "date": "2026-02-27",
+     "gist": "2025 annual returns of lump-sum income taxpayers (forms F1, F3, M7, M18, paper forms J2 and J5) and the 2025 tax payment extended to 16/3/2026 inclusive. Salary-tax returns R5, R6 and R7 for 2025, and any tax due, extended to 31/3/2026 inclusive.",
+     "sources": [
+      "kataeb"
+     ],
+     "link": "https://www.kataeb.org/articles/%D8%AD%D9%88%D9%84-%D8%AA%D9%85%D8%AF%D9%8A%D8%AF-%D9%85%D9%87%D9%84-%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9-%D9%8A%D8%B5%D8%AF%D8%B1-%D9%82%D8%B1%D8%A7%D8%B1%D9%8A%D9%86"
     },
     {
      "type": "notice",
@@ -592,6 +602,26 @@
       "gnewsAR"
      ],
      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE85WWJ4UVVmNjM0cHI5N0hsY2RCZUNIdW5ublJZY0pxNFdjQXNJaVpYdFFLR0p0T2x1Q2J6Mk43aDVKSGFGa0RCNE5aS0w2cVpjWEtYT0JQQUFoR1RQa2N1WVRsbVIyQdIBa0FVX3lxTE9XV3NSNTlaQUxpMzFMcERLUWFCUUN2akREdHozOVo3ek5KYTdGalc3ZjVvQUU0WUw3VTBDTDRJalZ6SVpNQm1XWWFVbGw2TGtfbV9vTkRMVll6akJDMVE1R1drdmRERkRxMjlr?oc=5"
+    },
+    {
+     "type": "decision",
+     "ref": "Press report 2024-08-01",
+     "date": "2024-08-01",
+     "gist": "MoF document, not read yet: وزير المالية أصدر 3 قرارات تتعلق بتمديد مهل",
+     "sources": [
+      "gnewsAR"
+     ],
+     "link": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxPWEJ4bi05ZnFTaUFTQUtXel9ESU9leWtLbUt1djFlSG9KdlpiVUl1RXZrU25fa2ltODVHaXEwMHkxWFRCaFdhUWdqSFhSOFN0Mk1idnhWclh0Y2t1VHlPdlpoWXV4bGZZQ2tYZmJHQkFucmJMb3IxdnZ0bl9LVkxOdGo5Y2tCYTZEUWdmdUh2djlaWC1FX1VYd01WMXp4ZWZUNTA3UW43LTVONGo2UHpSblJNZHN3UXVUdXdhQTVYY2ZuOVZsSHBJUnkyM2FCN0ZvczBndkJ0bDRpRkZGc196RlJIN1BkVjkweURLSXFpeERIeUUyajhpN0FCS29vQ1Q0ZUxKZVAyTUhRTWNlVmxELUluTV9GdmYwY2FDV0ZiVnhMaUdGdGNORGt6NlNJakVYaFRKYlM2b1lwYUNaVGFXNlAzU0o3cDdMNklCZTZqV0JZYVlFd05yM1A4RFM3ZGxwbnFGR19lV3hjbmVnWkFuSHY0bzAydw?oc=5"
+    },
+    {
+     "type": "decision",
+     "ref": "Press report 2024-10-08",
+     "date": "2024-10-08",
+     "gist": "MoF document, not read yet: نظراً للظروف الراهنة... قرار جديد من وزير المالية",
+     "sources": [
+      "gnewsAR"
+     ],
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE44NDlKOUJxMlNqRHdqY3BYcWU5RUJVM3hKbzFiazdTTmUzZUNWdGphYXFfdFRtYVh5YS1zdFI4RUNYQ21sbERVUFVn?oc=5"
     },
     {
      "type": "decision",
