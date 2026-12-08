@@ -377,6 +377,18 @@
    "title": "Kataeb.org news report on MoF decisions",
    "url": "https://www.kataeb.org/",
    "how": "excerpt"
+  },
+  {
+   "id": "lb24card",
+   "title": "Lebanon24: MoF collection boxes accept card payments from 12 Feb 2026",
+   "url": "https://www.lebanon24.com/news/lebanon/1481120/",
+   "how": "read"
+  },
+  {
+   "id": "lb24re",
+   "title": "Lebanon24: Finance Minister decision on registering sales of unbuilt-property shares (20 Feb 2026)",
+   "url": "https://www.lebanon24.com/news/lebanon/1484248/",
+   "how": "read"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
- "lastRun": "2026-12-07T04:35:56.946Z",
- "newThisRun": 8,
+ "lastRun": "2026-12-08T04:35:50.029Z",
+ "newThisRun": 9,
  "sources": [
   {
    "id": "mof-ar",
@@ -94,17 +94,17 @@
    "id": "news-ar",
    "name": "Google News (Arabic): Lebanese MoF decisions",
    "ok": true,
-   "items": 60,
-   "added": 8,
+   "items": 59,
+   "added": 7,
    "note": ""
   },
   {
    "id": "news-en",
    "name": "Google News (English): Lebanon Ministry of Finance tax",
-   "ok": false,
-   "items": 0,
-   "added": 0,
-   "note": "HTTP 429"
+   "ok": true,
+   "items": 37,
+   "added": 2,
+   "note": ""
   }
  ]
 }

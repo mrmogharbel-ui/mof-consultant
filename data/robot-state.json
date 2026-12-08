@@ -2014,74 +2014,82 @@
   "1ce2114291ef38": "2026-12-07",
   "507971de5f7de5": "2026-12-07",
   "ddac7b25a406da": "2026-12-07",
-  "3f3a0eec6a607d": "2026-12-07"
+  "3f3a0eec6a607d": "2026-12-07",
+  "071869645ee6a0": "2026-12-08",
+  "eb15e1f1f34420": "2026-12-08",
+  "365af586c953dc": "2026-12-08",
+  "a4992534f7c1b4": "2026-12-08",
+  "ed5fe3c0f5be3d": "2026-12-08",
+  "028de1306925d5": "2026-12-08",
+  "ca4be107bb57e0": "2026-12-08",
+  "92ea20b3d63de7": "2026-12-08",
+  "5f1dd383c3076a": "2026-12-08"
  },
  "sources": {
   "mof-ar": {
    "baselined": true,
-   "lastOk": "2026-12-07",
+   "lastOk": "2026-12-08",
    "lastCount": 746
   },
   "mof-en": {
    "baselined": true,
-   "lastOk": "2026-12-07",
+   "lastOk": "2026-12-08",
    "lastCount": 26
   },
   "lrt": {
    "baselined": true,
-   "lastOk": "2026-12-07",
+   "lastOk": "2026-12-08",
    "lastCount": 1
   },
   "lrt-tp": {
    "baselined": true,
-   "lastOk": "2026-12-07",
+   "lastOk": "2026-12-08",
    "lastCount": 186
   },
   "lrt-profits": {
    "baselined": true,
-   "lastOk": "2026-12-07",
+   "lastOk": "2026-12-08",
    "lastCount": 310
   },
   "lrt-salary": {
    "baselined": true,
-   "lastOk": "2026-12-07",
+   "lastOk": "2026-12-08",
    "lastCount": 68
   },
   "lrt-capital": {
    "baselined": true,
-   "lastOk": "2026-12-07",
+   "lastOk": "2026-12-08",
    "lastCount": 51
   },
   "lrt-vat": {
    "baselined": true,
-   "lastOk": "2026-12-07",
+   "lastOk": "2026-12-08",
    "lastCount": 249
   },
   "lrt-bpt": {
    "baselined": true,
-   "lastOk": "2026-12-07",
+   "lastOk": "2026-12-08",
    "lastCount": 252
   },
   "lrt-inherit": {
    "baselined": true,
-   "lastOk": "2026-12-07",
+   "lastOk": "2026-12-08",
    "lastCount": 75
   },
   "lrt-indirect": {
    "baselined": true,
-   "lastOk": "2026-12-07",
+   "lastOk": "2026-12-08",
    "lastCount": 82
   },
   "news-ar": {
    "baselined": true,
-   "lastOk": "2026-12-07",
-   "lastCount": 60
+   "lastOk": "2026-12-08",
+   "lastCount": 59
   },
   "news-en": {
    "baselined": true,
-   "lastOk": "2026-12-06",
-   "lastCount": 35,
-   "lastError": "HTTP 429"
+   "lastOk": "2026-12-08",
+   "lastCount": 37
   }
  }
 }

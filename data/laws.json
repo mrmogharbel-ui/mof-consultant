@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-07",
+ "asOf": "2026-12-08",
  "laws": [
   {
    "id": "itl",
@@ -87,6 +87,16 @@
      "gist": "Individuals selling shares: 10% on SARL shares, 17% when it is a commercial activity, exempt for foreign SAL shares.",
      "sources": [
       "pwcPIT"
+     ]
+    },
+    {
+     "type": "notice",
+     "ref": "Press report 2023-12-29",
+     "date": "2023-12-29",
+     "gist": "MoF document, not read yet: وزير المالية أصدر قرارات تتعلق بتصاريح عن إيرادات وسندات وضريبة الدخل",
+     "link": "https://news.google.com/rss/articles/CBMitwNBVV95cUxOb0IzYmx5RDJtbGdiVVNrdnpzM3gyNmNFa0NYV1EtUjZOdnBNbklMT1B4T1BGMWpDMkJLVHlqZUQ2MnE2ZTVRVUNzVjM4QmVGTzd4RS1OS2oySVhrOUNZdzkxZDhQX1gtX1Fhd3QxZmF4V0lrMG9zM2QzSl9CX09aSzNOcllnM2JsS0ZoUGg0UkxndGY5TXl0VkRwMExiRzRSdFJReTkzZkh0eVRGd1pRUXd4U1YxRXdjSGZvSGdfOTVBLTUzM09GR1BPWVU3SU82eEVsRVRad0N2VHI1b1l6bU4zSmk5a0l4d1RxNVdkanpyNWhBQVo2V0dUZWFFbVFEY1R1QUF4T0F3dHlFcktydnV1VGZmdC00ZG5vVGpEQnJDeG9uWEx5UldORzJ2REY4XzA3ZzlkdURsV2J3OTJJRTFRMGt2QW5OMXVzRzZCWDRMeF94cFVvMjFoLS1iT0huOFNBRFhvV2hpY1ZybmkxQy1HQi1HXzN3Qi1OWlJ5cHpOeEduUWNrcWFqNTl6TVFnSlZaSTJveUctT1A5TE9jSU93NzI5NzVZdVIzVWE4Mm5SUldncVln?oc=5",
+     "sources": [
+      "gnewsAR"
      ]
     },
     {
@@ -1435,9 +1445,10 @@
      "type": "notice",
      "ref": "Sale of unbuilt land",
      "date": "2026-02-23",
-     "gist": "Conditions for registering the sale of unbuilt land.",
+     "gist": "Land registries must not register a transfer of shares in unbuilt property held by the seller for less than 12 full years, unless the parties show a receipt for the capital gains tax under ITL art. 45 (III)(ج) or a certificate that none is due. Effective on issue.",
      "sources": [
-      "mofAR"
+      "mofAR",
+      "lb24re"
      ],
      "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1507"
     },
@@ -1576,6 +1587,16 @@
       "mofAR"
      ],
      "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1504"
+    },
+    {
+     "type": "notice",
+     "ref": "Card payments at MoF collection boxes",
+     "date": "2026-02-12",
+     "gist": "From 12/2/2026, MoF collection boxes in the revenue offices and some ministries accept taxes and fees by bank card. Online payment is also available, and cheques to the central treasury accountant are still accepted.",
+     "link": "https://www.lebanon24.com/news/lebanon/1481120/",
+     "sources": [
+      "lb24card"
+     ]
     },
     {
      "type": "decision",
