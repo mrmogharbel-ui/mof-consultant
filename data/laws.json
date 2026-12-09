@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-08",
+ "asOf": "2026-12-09",
  "laws": [
   {
    "id": "itl",
@@ -148,6 +148,17 @@
       "nhSay0105"
      ],
      "link": "https://www.annahar.com/economy/267058/"
+    },
+    {
+     "type": "decision",
+     "ref": "Q4 2025 arts. 41-42 (J10) extension",
+     "date": "2026-01-15",
+     "dateLabel": "Jan 2026",
+     "gist": "Q4 2025 return on amounts under ITL arts. 41 and 42 (forms J10/T and J10/M) for taxpayers, public institutions, municipalities, unions and public funds, with the payment, extended to 26/1/2026.",
+     "link": "https://www.tayyar.org/News/Lebanon/701203",
+     "sources": [
+      "tayyar"
+     ]
     },
     {
      "type": "decision",
@@ -341,6 +352,16 @@
      "gist": "Salary brackets LBP 18m to 675m from 1/1/2022.",
      "sources": [
       "pwcPIT"
+     ]
+    },
+    {
+     "type": "decision",
+     "ref": "Decision of 10/1/2023 (2022 Budget art. 35)",
+     "date": "2023-01-10",
+     "gist": "Salaries paid in USD cash are valued at LBP 8,000 per USD before 15/11/2022 and LBP 15,000 from 15/11/2022; paid by cheque or transfer in Lebanon, the first USD 3,000 at 8,000 and the excess at 1,507.5. Employers who overpaid may claim a refund; a joint decision with BDL sets the same rates and repeals Decision 687/1 of 23/11/2022.",
+     "link": "https://www.lebanon24.com/uploadImages/ExtImages/Images1/333/قرارات10-1-2023.pdf",
+     "sources": [
+      "lb24dec23"
      ]
     },
     {
@@ -624,6 +645,16 @@
      "link": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxPWEJ4bi05ZnFTaUFTQUtXel9ESU9leWtLbUt1djFlSG9KdlpiVUl1RXZrU25fa2ltODVHaXEwMHkxWFRCaFdhUWdqSFhSOFN0Mk1idnhWclh0Y2t1VHlPdlpoWXV4bGZZQ2tYZmJHQkFucmJMb3IxdnZ0bl9LVkxOdGo5Y2tCYTZEUWdmdUh2djlaWC1FX1VYd01WMXp4ZWZUNTA3UW43LTVONGo2UHpSblJNZHN3UXVUdXdhQTVYY2ZuOVZsSHBJUnkyM2FCN0ZvczBndkJ0bDRpRkZGc196RlJIN1BkVjkweURLSXFpeERIeUUyajhpN0FCS29vQ1Q0ZUxKZVAyTUhRTWNlVmxELUluTV9GdmYwY2FDV0ZiVnhMaUdGdGNORGt6NlNJakVYaFRKYlM2b1lwYUNaVGFXNlAzU0o3cDdMNklCZTZqV0JZYVlFd05yM1A4RFM3ZGxwbnFGR19lV3hjbmVnWkFuSHY0bzAydw?oc=5"
     },
     {
+     "type": "notice",
+     "ref": "Press report 2024-08-13",
+     "date": "2024-08-13",
+     "gist": "MoF document, not read yet: قرار لوزير المالية... هذا ما جاء فيه",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1FbXA4aWhGTjloVVdVdEFHZlh5T3VVYW1NVGxBeEE0anB5emFaUThSX096S043UENPQUNoZmROODU2T0ZkaE51RFBjRQ?oc=5",
+     "sources": [
+      "gnewsAR"
+     ]
+    },
+    {
      "type": "decision",
      "ref": "Press report 2024-10-08",
      "date": "2024-10-08",
@@ -632,6 +663,16 @@
       "gnewsAR"
      ],
      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE44NDlKOUJxMlNqRHdqY3BYcWU5RUJVM3hKbzFiazdTTmUzZUNWdGphYXFfdFRtYVh5YS1zdFI4RUNYQ21sbERVUFVn?oc=5"
+    },
+    {
+     "type": "notice",
+     "ref": "Press report 2025-01-03",
+     "date": "2025-01-03",
+     "gist": "MoF document, not read yet: قرار لوزير المالية للمكلفين الملزمين بتقديم التصريح الشخصي لضريبة...",
+     "link": "https://news.google.com/rss/articles/CBMi5gRBVV95cUxPOWd3UTRPTzRfUEF5TEtwd1lrbFc4dTg5YUtoRXNqRWNPenRMeHotVF9wNkJ2N0lHVnBvQ0FQek1QbUl4MWFCUmtqYjV2dnpLdGI2eUhkVjNrTHEyTmlzZ09vWTZuVTdwZVhMLVRsQ2g0VVlRWk9tY2hnU3p5Q3pQbGRhcHgxUVMwMVB4cUZCemxHcTU1WGdNdzZiTUNzUm1kV2h5UlJ5a1Q5WkpudzJvNWthcTBxNzl0cVFqdmtUMnBtb0pHdlhCMWo0T3ZYSXhaWnFoX05yYlpDSm5wNHpmWFpxZUxjbVp6eHV0X2VDNTJRdGgwTjkwcWRNT1cwd2pPSDY2aFVnV2paWldOMEZKNGxzWmQ2SHNtSlZpeG9rdGlfUWNCakFoYWMtaDhZSDlxLWp2Q0ZERk44M0E0SnEyMkVVZF9XdlJYaFZhWnBJZnhMeDVwSWEwSWg4T2RhUkxra0VJV2VVRThUekg2NW96MnNRcFdqNEhCeUhJNFBSeU1QSkhhOENDREZnbHVkZmNhU3pOc1JiTkFMRk56MjFrbVVxcTFLZmJwWEVzUWdHaGtPajN4b05NY2JTakY5UUNJZ05kV1dqM0JQT2dxSkhCRXg0SGh4TUZJM01qODhneHBPZ1RRSWxJV1NBSnJveUt0R0Ftd1JINk5WMXZZV1UtSS1ubm5ySmJTVjBfOUt3MG5Tc1JHckVkTjBJQWxxRmVnZmZycG1JMEYwNjYzYl9RT29nTHJoU2pGTE50U0VzdU81MGhMd1lqTjRIOEcwNmNjbDRxcHdQQmpjS0RrUkFIVERlMFFuQQ?oc=5",
+     "sources": [
+      "gnewsAR"
+     ]
     },
     {
      "type": "decision",
@@ -1565,6 +1606,16 @@
      "gist": "Budget of LBP 445,214bn put in force by decree under Constitution art. 86; published 13/3/2025.",
      "sources": [
       "cb25"
+     ]
+    },
+    {
+     "type": "notice",
+     "ref": "Press report 2025-08-21",
+     "date": "2025-08-21",
+     "gist": "MoF document, not read yet: جابر وقّع قرار توزيع مستحقات البلديات والاتحادات من رسوم الهاتف الخلوي بقيمة 2247 مليار ليرة",
+     "link": "https://news.google.com/rss/articles/CBMitwNBVV95cUxOb2plTTRjY0x1RnU4MElLVFQ4S3FvTDJ6bmtrNTA2MDJFOHhOUkRGSm54YUJNS25GLTZVTUdUU3cyeFlFUUhRbHZQN283N2o4eVdFeFY2MHFpTGtPQlIyb1dXR1E3eHBEaFROM2pIU0tCcjV5UUUtVlB5REtIUlhqckJMSHpTeGw1VHVvY3gzcFNCbEUzVzc5LVNmcFN5VDZXVkpsLWpVNy1ZY210YzdFNW9JWHQ2NWtXb2RLZDRWNERNRkl6ZlpFVmpLb2hnN0c5WEFOQ3g4OGFjZThmSmRVUU5PbXJIek5XcGh5NDJiVGtGSGMzUkpNMmVhWThWdzlzU2tQd3lYTE94cEtBZU11U3VDQ0gzdHFpQWtnNDk4NUhLSnQ1VDk1RnFEaVU3c0dZdUdzd1k1ZURVNnNxdk12M1VIOEs4dUhZeGIwckhHX0VUTlZRdHIzSG9yNG4yMXZhLWtFYjBNYk5GQTJSQTltR3QxbEhsT0tDNkJWSHE1c1VOU0J1aDJUNGFMQ3lXYWYxazlFdFQ3LVY3Y1dHRUFmMVM4aUxnRnZzVWh0ZU9FWkNIdllyaHFr?oc=5",
+     "sources": [
+      "gnewsAR"
      ]
     },
     {

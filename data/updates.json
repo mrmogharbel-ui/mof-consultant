@@ -1,6 +1,105 @@
 {
  "items": [
   {
+   "id": "98fd07ceb9859f",
+   "found": "2026-12-09",
+   "source": "news-ar",
+   "sourceName": "Google News (Arabic): Lebanese MoF decisions",
+   "kind": "press",
+   "title": "قرار لوزير المالية بشأن قانون الإيجارات غير السكنية... ما تفاصيله؟ - MTV Lebanon",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB4aDcwSFRkZjZ1RDNHbDdqOGtXeTN1QWhYYnFVdHhwUEk5Ulc3SnhvVEdyaWIweE5ZYTcwX015ZFRJakZNQ21pYl9Ycw?oc=5",
+   "shown": "2026-01-27",
+   "status": "in-library"
+  },
+  {
+   "id": "459478b538ccf0",
+   "found": "2026-12-09",
+   "source": "news-ar",
+   "sourceName": "Google News (Arabic): Lebanese MoF decisions",
+   "kind": "press",
+   "title": "جابر: اتخذنا القرار بتطبيق الزيادة على البنزين فوراً لمنع السوق السوداء أما تنفيذ الزيادة على الـTVA فيحتاج إلى قانون - Elnashra",
+   "url": "https://news.google.com/rss/articles/CBMitwNBVV95cUxNRHJDemZ4cTZ2bmVWcl9jMTZvUGh5SFdVOTR6OUtSUTRVc1NKa3AzbjRvVXFZZnNIRGdBUXFvaUM0NmJTeEFoY3BnMUszSnMxcFR3Qmw5ZFBSRTN3QktzdWh6R3lsOXQ3YVp2emlEVWRvVGhjMGVMbDRDeW5qUlFuam13R3U4M3o5SFE5SGh4SXhtS19vYjhvWXFWTHpYVWJiWGs2NFRzN0xWVkRjUEVCeUdUTFkyalBHa3R4NVBMcHVyVlVLTlZ0dFB0UUJOQnFicjhKT0pwQVVTYTJlS01pb1JZN3F5SXd2NlZobThfX3ozTng2TWNnTC1GeERiUmZJTWp5SmFuTzJ6WmxuSzVhWGxDY3dqdnlPZGZkQmdzS0lHSndrWmc0MDlKbDhYckQtUlk2RnZQS29jSmJWZDFVU1VySVVNbjE2dWRENUdrWjdzMk1zQVM3ZDVjN3g1aEdSdS1KYjZYSGtFZjhka0Y2QngxR2luaDQxUjVHRDN3cjRfNHVfckVibUpTbElWTzc3cXRBaHF5YnEtTzZUMlhKTVZpbUpsbWxpeF9PclRsYTdXdkkyUGNJ?oc=5",
+   "shown": "2026-02-17",
+   "status": "skipped"
+  },
+  {
+   "id": "2a5351600fa4b9",
+   "found": "2026-12-09",
+   "source": "news-ar",
+   "sourceName": "Google News (Arabic): Lebanese MoF decisions",
+   "kind": "press",
+   "title": "قرار لوزير المالية حدد بموجبه تحديد دقائق تطبيق أحكام المادة 35 من قانون الموازنة العامة للعام 2022 - Elnashra",
+   "url": "https://news.google.com/rss/articles/CBMisANBVV95cUxNeVEyeDdUcFlqd2ZCTm15N3hMVk5RUUNBaTlFRlgyYUI5MmUzTGdvZTJ2UGI5NWhnQ29KTFFTaURDRDZXTjVHVjhocmZGZG9SLVBHbVJSbnF6YmJaREs3SFZPYjd6UG5wUlpzMmRsSnp2WVhLNURrRjExUEdFTW90TkRvRDhnd0V1WUJ5X0RjRFFXbmRNUjlFdFk3SFFiQ2g4UF90cjAxWU9ZV1NsU2xudG5LMGhaWHJxdlFibFpxNkU5QXVHSU5YRm5DZF9CMWZBemdfZFVTSTl2ZEViamQ4LUZfbTZibFZySE9reU9GWGxMMGRhTzY4eVM4eFN3bXo3Y0dDYnpOVFhsdkNZQ1BmMTFsOG4yTGNMbElhOExudkV3QS0ybE9ET0IzNUd0aGNaejZTX3hZTGZvS0hmUzNqdzJ3YmtXb3pMOHhzdjVrWkhjczVLSVFPbnhGM2ZscDRXc0pGbHVXX3hsanpuVC1kaFc2a3BFb2VSQUhudWJfMTBNc0ZBUWE3N2MwalZnb2xpdktvTlhVamQ5UjRHS3JfTjV3OXdOR096NGVmbjJOeGY?oc=5",
+   "shown": "2023-01-10",
+   "status": "in-library"
+  },
+  {
+   "id": "802b45175dd5ac",
+   "found": "2026-12-09",
+   "source": "news-ar",
+   "sourceName": "Google News (Arabic): Lebanese MoF decisions",
+   "kind": "press",
+   "title": "ثلاثة قرارات جديدة لوزير المالية.. هذا ما جاء فيها! - صوت بيروت إنترناشونال",
+   "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPOUl6bXFOYl9OWlpxblAxd0hPWjVGV1J0UUF1RkQybFNXRWRlTzVVNEJESlV1bEk1X2dMNlNPaWZCd21jc2pXRkNJVzd1Z2NWeFhFOEN6OTBKTlZhNVNvUndGUElZWnpONnd0TFZuUFZ0bHFzQXlpY3c1TlVUdUJNWnpHNjlNc21VOTZQX2NiMnJVVXphQVlnWE1QNmhfZHF2OUFjNTJPMElXVmQ4WWNPVWpoeVpaWU02MjdmNUhmTEhiZ1p4WFBHZlctcW9PYjczY3p5c3ZNQkoxM2tVcURBekJ4N1ltTFMwVXVFTjM0enpEUlNydjBBTThzc1pvcUIxSDZ3WHlZMEd5QU1GQmd0eUFFSjVmMmVFVU5haFpXUy1CNWU2cGgzWGdUNjE0MUxabHh3R2JobDJ4RTY5MmZjNVR3M2V3dTU4X3l6M0FOeEE1d0E4TVJocDBBVQ?oc=5",
+   "shown": "2025-03-13",
+   "status": "new"
+  },
+  {
+   "id": "05d8d79a0c57f9",
+   "found": "2026-12-09",
+   "source": "news-ar",
+   "sourceName": "Google News (Arabic): Lebanese MoF decisions",
+   "kind": "press",
+   "title": "قرار لوزير المالية... هذا ما جاء فيه - MTV Lebanon",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1FbXA4aWhGTjloVVdVdEFHZlh5T3VVYW1NVGxBeEE0anB5emFaUThSX096S043UENPQUNoZmROODU2T0ZkaE51RFBjRQ?oc=5",
+   "shown": "2024-08-13",
+   "status": "new"
+  },
+  {
+   "id": "259fe500b55abe",
+   "found": "2026-12-09",
+   "source": "news-ar",
+   "sourceName": "Google News (Arabic): Lebanese MoF decisions",
+   "kind": "press",
+   "title": "قرار لوزير المالية للمكلفين الملزمين بتقديم التصريح الشخصي لضريبة... - LBCI Lebanon",
+   "url": "https://news.google.com/rss/articles/CBMi5gRBVV95cUxPOWd3UTRPTzRfUEF5TEtwd1lrbFc4dTg5YUtoRXNqRWNPenRMeHotVF9wNkJ2N0lHVnBvQ0FQek1QbUl4MWFCUmtqYjV2dnpLdGI2eUhkVjNrTHEyTmlzZ09vWTZuVTdwZVhMLVRsQ2g0VVlRWk9tY2hnU3p5Q3pQbGRhcHgxUVMwMVB4cUZCemxHcTU1WGdNdzZiTUNzUm1kV2h5UlJ5a1Q5WkpudzJvNWthcTBxNzl0cVFqdmtUMnBtb0pHdlhCMWo0T3ZYSXhaWnFoX05yYlpDSm5wNHpmWFpxZUxjbVp6eHV0X2VDNTJRdGgwTjkwcWRNT1cwd2pPSDY2aFVnV2paWldOMEZKNGxzWmQ2SHNtSlZpeG9rdGlfUWNCakFoYWMtaDhZSDlxLWp2Q0ZERk44M0E0SnEyMkVVZF9XdlJYaFZhWnBJZnhMeDVwSWEwSWg4T2RhUkxra0VJV2VVRThUekg2NW96MnNRcFdqNEhCeUhJNFBSeU1QSkhhOENDREZnbHVkZmNhU3pOc1JiTkFMRk56MjFrbVVxcTFLZmJwWEVzUWdHaGtPajN4b05NY2JTakY5UUNJZ05kV1dqM0JQT2dxSkhCRXg0SGh4TUZJM01qODhneHBPZ1RRSWxJV1NBSnJveUt0R0Ftd1JINk5WMXZZV1UtSS1ubm5ySmJTVjBfOUt3MG5Tc1JHckVkTjBJQWxxRmVnZmZycG1JMEYwNjYzYl9RT29nTHJoU2pGTE50U0VzdU81MGhMd1lqTjRIOEcwNmNjbDRxcHdQQmpjS0RrUkFIVERlMFFuQQ?oc=5",
+   "shown": "2025-01-03",
+   "status": "new"
+  },
+  {
+   "id": "013923e41bdb10",
+   "found": "2026-12-09",
+   "source": "news-ar",
+   "sourceName": "Google News (Arabic): Lebanese MoF decisions",
+   "kind": "press",
+   "title": "جابر وقّع قرار توزيع مستحقات البلديات والاتحادات من رسوم الهاتف الخلوي بقيمة 2247 مليار ليرة - Elnashra",
+   "url": "https://news.google.com/rss/articles/CBMitwNBVV95cUxOb2plTTRjY0x1RnU4MElLVFQ4S3FvTDJ6bmtrNTA2MDJFOHhOUkRGSm54YUJNS25GLTZVTUdUU3cyeFlFUUhRbHZQN283N2o4eVdFeFY2MHFpTGtPQlIyb1dXR1E3eHBEaFROM2pIU0tCcjV5UUUtVlB5REtIUlhqckJMSHpTeGw1VHVvY3gzcFNCbEUzVzc5LVNmcFN5VDZXVkpsLWpVNy1ZY210YzdFNW9JWHQ2NWtXb2RLZDRWNERNRkl6ZlpFVmpLb2hnN0c5WEFOQ3g4OGFjZThmSmRVUU5PbXJIek5XcGh5NDJiVGtGSGMzUkpNMmVhWThWdzlzU2tQd3lYTE94cEtBZU11U3VDQ0gzdHFpQWtnNDk4NUhLSnQ1VDk1RnFEaVU3c0dZdUdzd1k1ZURVNnNxdk12M1VIOEs4dUhZeGIwckhHX0VUTlZRdHIzSG9yNG4yMXZhLWtFYjBNYk5GQTJSQTltR3QxbEhsT0tDNkJWSHE1c1VOU0J1aDJUNGFMQ3lXYWYxazlFdFQ3LVY3Y1dHRUFmMVM4aUxnRnZzVWh0ZU9FWkNIdllyaHFr?oc=5",
+   "shown": "2025-08-21",
+   "status": "new"
+  },
+  {
+   "id": "b3db5e9c82dffd",
+   "found": "2026-12-09",
+   "source": "news-ar",
+   "sourceName": "Google News (Arabic): Lebanese MoF decisions",
+   "kind": "press",
+   "title": "قراران لوزير المالية يتعلقان بتمديد مهل تصاريح وتأدية ضريبة - LBCI Lebanon",
+   "url": "https://news.google.com/rss/articles/CBMilARBVV95cUxPT0h0emk3Y2lHelR0R3pSSmFlY2JKZ1d1eWR2ZXB2VVlHdTI3UnZWNG0tcm1CM2lJaVNBTG9uMjZKS08wZDBWb2htOFBvRngwNnUzWklzei1xUEhXNGlSZnV3ZU9xX3lrR2V6SlRvRDZGT0pSOUx3ZllhQlktVmUteGZYSHRDLUd3R3BJSXJvamFkdFdPVzZiVDlEMFdTajhQbE5fNXZnaDBuY2dmR1FIbmpRYkd0d3d4dzN6Smc0R2kyV1c5czdfUlVMaUdHUzVGdXhFZ3gzSkhxaWNxVTlpRmszWUtkLTBIb0RNRVA5RFVlTnBDY0xPcDEycG9nLUc2ellRTTNGV1pwYjlTNkhSZGkyRV93MGFNN3k5dlZpTzFRa21DWGEyaTFpN1B0cXdVdHRzUGFSVHYwWEpFMHl5aDlNYzBNLTRDX2tLejhycGRBVFFNUXNyNHlXdmlzNmhiYmdoZ0d6UzZObXk1ZFRVS2MyV2Q5QTNLZEpLc1VHVDdjRlJyTEFPcjZJZUw3bVZZd1g3NE9DQXo4aGN3bWtBcHlQdV9WMkJzdm5IYktKQjJlX0tpUWdmeGRhcFdheC13OVlJRG90b1poSkdtMVVENVFtQXdURm1fWW02LWxrR25Ka3NIaU5Fdlp6dHFPV0E2VUFyZmQyN2xXY0JXU0V3NlhnMFgwZWg3RmhUVjNPaHZOVUdf?oc=5",
+   "shown": "2025-01-15",
+   "status": "new"
+  },
+  {
+   "id": "3ea650579d7222",
+   "found": "2026-12-09",
+   "source": "news-ar",
+   "sourceName": "Google News (Arabic): Lebanese MoF decisions",
+   "kind": "press",
+   "title": "تمديد شامل للمهل الضريبية… قرارات جديدة من وزارة المالية - Lebanon Debate",
+   "url": "https://news.google.com/rss/articles/CBMi2wNBVV95cUxNb2xnRDZ6SVpKX1NOZkxZNnFRV1JiMXRVUkZxcUV1cmx1U25FTzRwSzFENXJTVE95RWhuamtvTTFlbThicjRSYXpnanpzNzN5dk80NUJUNHNVRXBEUkhCMTNWVWU2ODN4Zi16bFpVZkhRbGd1QlUzaFN4RUZ2YndGYnhHdl95YUNlTHdqd0NaeUN0X0JXZTZrYmR2cFlNajNYR1lrWG0xa3dRR3N0c09TOHVTMUVwbjU2Nl9TS0JFQjY4U2ZHQWNod1B3ZEYzalc0elY3cjhwN2J4b0FpTTJzV3UyQTJybWFUUlJtTUZpZmstN1ZNeExBYVJwU01ZRDlCVGFld1d6UTRub2tPZUMwV2JQcEpFTVFIYkswM1ZYRDNtT2lVQzFVQUhXNFU3ZjJkUjNOYlhMLTAxaDQ0Z0E3bGhkSFJnWlM0SnBXSzlDc3Z1YnFrNTNoSkFtM2o3MUNzQkRUSUtPU2ZiU1hxNm4wQTE2d1FnaS0xWDBlaXRwZUxDc0Z5OVNPS1hLbGtkeGJYd0hWX0FmbDNFSmowUEJqTndrcmF6MjdWVkdOcHVFeG1QNFNwcHBPUmFaY0VObDRkc2hOZVdQOHNsSWl0VHdqSlhTN2xuaWxNSG9F?oc=5",
+   "shown": "2026-01-15",
+   "status": "in-library"
+  },
+  {
    "id": "071869645ee6a0",
    "found": "2026-12-08",
    "source": "news-ar",
@@ -991,5 +1090,5 @@
    "status": "in-library"
   }
  ],
- "lastRun": "2026-12-08T04:35:50.029Z"
+ "lastRun": "2026-12-09T04:36:27.612Z"
 }
