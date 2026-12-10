@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-09",
+ "asOf": "2026-12-10",
  "laws": [
   {
    "id": "itl",
@@ -1471,6 +1471,16 @@
       "gnewsAR"
      ],
      "link": "https://news.google.com/rss/articles/CBMisANBVV95cUxPckp0MjhmZTVvQzZSVEVBb19hZTdGNVF4X3J2WEwyTFRDTVdpcGZBMHlHUVB4a3BtTlJjLXhIRVVFa0l6TDBMQUswWDBJQmFJODBPMi1qblk2NTBZM1VlZ0NCQUpPdEVwOG9BX3BMdzFaUjl0Yzh0YXpBSUZXMEtyMnluTy14dmwtOUo1R2dWWk9GRl9mZXhhNE9MSUlsNGtjRTFOSVQxdjIyX3R3TFlueldpV3l5bmg1TDJmSHlxU1BRYU5rNWNsNS1BNXptb1E3Rzh2N2pYY1V1REw3dUs3UW9YSlZTZVF4QmhidHVmN0FXV245U2wzWmFaZ0JabXJZUE94UWdQRzVHYlhxS0ZLYUVncG5rRWphVzYzOUpjWU1MSXp6b0xSNFRHenNJZnZxWUFQQ3JEcFFxM2F4dGowYXFBZkU4eWhoNzJLeWRCeTZrcFdKazZtT1VMZjk1YVhXWUF5SXNwSXdrS25WSXBIRFV4NnBXTW1JdjFVbklwSXdSVWszQWJZY3lHU09PbS1LaV8wVzhpSUZzaDVOdklRby1WVWhBbzl1Q1ZQN2NkXzQ?oc=5"
+    },
+    {
+     "type": "notice",
+     "ref": "Press report 2025-01-14",
+     "date": "2025-01-14",
+     "gist": "MoF document, not read yet: قرار لوزير المالية بتمديد مهل بالنسبة لأمانات السجل العقاري",
+     "link": "https://news.google.com/rss/articles/CBMitwNBVV95cUxObm51emNKOHhDZFY2SDZkVzdseFVCdnNZcW5qbGtManhLTmZ6LUNFQ1ZYVXZQa0QyNzZfY2h4M1U3VXczcWlLY2tub3dCcTY1UDN3RlRFa2o3cU9JVEswekhuZjRhWEtObTQ5RjBDVmQ2LThqNzVlelo3YWh3NUdLT0tiT3F2eEhFempKSkwwWWJXcUdZTmJIaldwcWplMGMxSDJHel9rZDFqYXdHOEhtTTl1eGtzczltNFZwcnJjYS1ySGU5VlRVdFQ3WElEU0lua2Zvd2FGTjFpNVlpSjBJUENFT2g4RUJacHpNMEV4QVNManNqbUhQWkg5MGFpVG56Y1hqVkprU25Ea2lnLUVOVkZfbW5jaFh4U1lxckxhZG5mYl9FQTV5SlZ0dnV1MjNHWDRtc2lXTnNBX2RMVWoxczdzTDhPN294dGYza3ZZdTRQUGNFaXloSktHYU4zWTNNS2l5Uk1MX0o3X1JSbElYNzVyX3NITlloSkFWdnBMSmYwUFhSQ2RuN3lhN3gtb1F5SWkwalhzVmhTUWZxUjhDQmhCcXMyRlVSUG1zVnNUcHh1eFZveWMw?oc=5",
+     "sources": [
+      "gnewsAR"
+     ]
     },
     {
      "type": "law",
