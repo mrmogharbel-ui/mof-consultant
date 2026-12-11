@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-10",
+ "asOf": "2026-12-11",
  "laws": [
   {
    "id": "itl",
@@ -765,6 +765,16 @@
       "t961dec25"
      ],
      "link": "https://961today.com/208662"
+    },
+    {
+     "type": "notice",
+     "ref": "Press report 2026-01-29",
+     "date": "2026-01-29",
+     "gist": "MoF document, not read yet: قرار جديد لوزير المالية.. هذا مضمونه",
+     "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxQQldEQk9YOG9uaE94RGVZcm5xWExuelI5UnMwUFR2RXB2Y0hwekVUbWpMZmZMaXF0YnBvOTVUNndmUUYybDc1M290Smk2VjJjQk1VaFljcWNPa3p1aUlHQVNNeG9CakdKTndtNmF2OVJRb3ZvXzAzUWpJc3RFZHpWX3ZDOHcxUmQ3cTRvSGJNd3JYZUFpZHB2dDVXUWl6VHFVLUFTaTB4OVlMMWg3dFJyendjVV9Namg5dmpicGhnOXpHZ3VGandfYmxaZmx4czZHRUd5alhTMzFMQmF0TV94QVNXM0g0aFZWNFdSSmdpSlFtRGVKV3F3VFUxT0JDNG9lNHpwbmVVc1VqdS05UEVWa1lDdmQwZ0FZNk9jWUgyeGREM0FaN3AwdElob3FZT3ItOFZCZE5SXzR3SDVpanlSUk9OVTFWaml0LWc?oc=5",
+     "sources": [
+      "gnewsAR"
+     ]
     },
     {
      "type": "law",

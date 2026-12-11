@@ -1,6 +1,39 @@
 {
  "items": [
   {
+   "id": "dc2839594e8a3b",
+   "found": "2026-12-11",
+   "source": "news-ar",
+   "sourceName": "Google News (Arabic): Lebanese MoF decisions",
+   "kind": "press",
+   "title": "قرارٌ لوزير الماليّة بشأن تمديد مهلة احتساب الرسوم - MTV Lebanon",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE16ejJnSzlSSEMyWkZES1NwcTRMdlRheUlTaHRSempqTUQzQzBQYklVSFJTOXhpX25qSlBGNy1mOW0tVmVNNDZTZ0w4aw?oc=5",
+   "shown": "2024-07-30",
+   "status": "new"
+  },
+  {
+   "id": "29058e8255ee71",
+   "found": "2026-12-11",
+   "source": "news-ar",
+   "sourceName": "Google News (Arabic): Lebanese MoF decisions",
+   "kind": "press",
+   "title": "وزير المالية يوضح أن تحريك أسعار الوقود قرار اقتصادي مستقل ومرتبط بمصلحة الدولة - الاستاد الرياضي",
+   "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxNMHgwWDZhRVZnbVdJYmtFeU9taDlnV3NqQVFFVUVzR1FaVzhMR1RvNlNoZHNhUmtoUFZ5TnMxNE5sMDl5ZWFJaTZMTmxwdzVqN2tDVExGYllibm9maTVmWHZTeGYxRGFUYS1oRXdYZXR1c1BFYmdMZmI2MzN0YVFNRDRaY1YydzQ2ODA4YnVScS1iUDU3bXRsU19VcFVBVEtiVDdYeUNYbndlLXpCR3JBZDgzSXF0SGx3aDdGVmZGM195ZVdWUUQteDlyZjBHald3cWdMaFN0dUU0ejA1UDN5OGdFLWR3cHhwcFFNdDRtS1p3bFpRejBWc1Z5RmI0Q3c4S3JQUWRBaEwyWFprdzFzaXV2WUdnNl9ZNlh0enZrbXpRd3BkSzdEOXpwT0I5NjlHVGVNbmp2X2I2WUdlbmd6RXRxQ014cUp1NS1sRmNwZw?oc=5",
+   "shown": "2026-12-10",
+   "status": "skipped"
+  },
+  {
+   "id": "10b8c30b5ce975",
+   "found": "2026-12-11",
+   "source": "news-ar",
+   "sourceName": "Google News (Arabic): Lebanese MoF decisions",
+   "kind": "press",
+   "title": "قرار جديد لوزير المالية.. هذا مضمونه - Lebanon 24",
+   "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxQQldEQk9YOG9uaE94RGVZcm5xWExuelI5UnMwUFR2RXB2Y0hwekVUbWpMZmZMaXF0YnBvOTVUNndmUUYybDc1M290Smk2VjJjQk1VaFljcWNPa3p1aUlHQVNNeG9CakdKTndtNmF2OVJRb3ZvXzAzUWpJc3RFZHpWX3ZDOHcxUmQ3cTRvSGJNd3JYZUFpZHB2dDVXUWl6VHFVLUFTaTB4OVlMMWg3dFJyendjVV9Namg5dmpicGhnOXpHZ3VGandfYmxaZmx4czZHRUd5alhTMzFMQmF0TV94QVNXM0g0aFZWNFdSSmdpSlFtRGVKV3F3VFUxT0JDNG9lNHpwbmVVc1VqdS05UEVWa1lDdmQwZ0FZNk9jWUgyeGREM0FaN3AwdElob3FZT3ItOFZCZE5SXzR3SDVpanlSUk9OVTFWaml0LWc?oc=5",
+   "shown": "2026-01-29",
+   "status": "new"
+  },
+  {
    "id": "6203430212e115",
    "found": "2026-12-10",
    "source": "news-ar",
@@ -1145,5 +1178,5 @@
    "status": "in-library"
   }
  ],
- "lastRun": "2026-12-10T04:35:42.766Z"
+ "lastRun": "2026-12-11T04:35:48.645Z"
 }
