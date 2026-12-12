@@ -1,6 +1,39 @@
 {
  "items": [
   {
+   "id": "1b466ab9a183f4",
+   "found": "2026-12-12",
+   "source": "news-ar",
+   "sourceName": "Google News (Arabic): Lebanese MoF decisions",
+   "kind": "press",
+   "title": "\"المال\" أصدرت آلية تطبيق الضريبة الاستثنائية على أرباح عمليات \"صيرفة\" - MTV Lebanon",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBJMFBIZThxNUFDN0ZDdEt6QnUzSVJSWjY3SlRxWGI1U28tZXFMVlkzUHBNMm43dVVrVHZNT1E3My0yLU1MSElOWWFiUQ?oc=5",
+   "shown": "2026-06-30",
+   "status": "in-library"
+  },
+  {
+   "id": "15bd523dd9f071",
+   "found": "2026-12-12",
+   "source": "news-ar",
+   "sourceName": "Google News (Arabic): Lebanese MoF decisions",
+   "kind": "press",
+   "title": "نقابة الأطباء تطعن بالمواد المتعلقة باحتساب ضريبة الدخل - MTV Lebanon",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB6dDNrMGRGcjNUTElCTWpNS1pUa0ZTcEYzSlZ2M2UwMzEwMzFmdDM0UGhRVWNBTFpFMm1mZU4xOEhmaWJYcS1Eekk5MA?oc=5",
+   "shown": "2023-01-18",
+   "status": "skipped"
+  },
+  {
+   "id": "679b95d1f52cdd",
+   "found": "2026-12-12",
+   "source": "news-en",
+   "sourceName": "Google News (English): Lebanon Ministry of Finance tax",
+   "kind": "press",
+   "title": "Lebanon targets 200 more companies in tax evasion probe - L'Orient Today",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOT285b1FURVhVaUh6MUt6eEFaS0U4aV9HMW9kOGY0VnFLR0d3d1hsS3FNY1FaSWxQemdKSDVlb0d0aks4VGhqWUZJT0dmNmhXNjd6NnBiTkV6cVNGRVdnQ2tFZmhuZjNxdGRINUI5ZmVfOHQzOEpWV2gxc2FQR0p6RENEZXNnTlZZZzBJVEpnUTI0Yi1KQ29QNEZSZUJ6RUx0bzdPVlhlVjdUZFZq?oc=5",
+   "shown": "2026-11-26",
+   "status": "skipped"
+  },
+  {
    "id": "dc2839594e8a3b",
    "found": "2026-12-11",
    "source": "news-ar",
@@ -1178,5 +1211,5 @@
    "status": "in-library"
   }
  ],
- "lastRun": "2026-12-11T04:35:48.645Z"
+ "lastRun": "2026-12-12T04:35:53.153Z"
 }
