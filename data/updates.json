@@ -1,6 +1,39 @@
 {
  "items": [
   {
+   "id": "b10b59aa8b0d38",
+   "found": "2026-12-13",
+   "source": "news-ar",
+   "sourceName": "Google News (Arabic): Lebanese MoF decisions",
+   "kind": "press",
+   "title": "قرار لوزير المالية بطرق تأدية رسم الطابع المالي - akhbaralyawm.com",
+   "url": "https://news.google.com/rss/articles/CBMinANBVV95cUxNcTZLMDNDU2FQRHljaVY4cTN1dHNfMFhlMTRiOVhwYzRteG1GcGJ4YjRiZDd0Ri1HTlVtV2NJVmR3U3FCejZaUTRwZEYydHUtY3NnZFFYTnBLdjF3NGZKbkFzOTVaTWN5SC14SWdaUFU3VUtjTUZZNXUxSmpXN0Q1bjU1OEs0NU9aTlhOM29zdXF3M0VjT2xuUW84M0t4a2xrTjRkODRzOGtONmpMT3c0WVlEdjMzQU11YzZzeS1SMUJQX0FwRlNQVG9RcXJpdndYTjhydzEwdjZ6ZGUyZWdFcnVZSVB0cFJ0Z3RsLUd2clJnYXNTNHBRTFhybXJCRXRtOHlGcTBianVGeHNzUjJiQVBoMml2R0dFLVdGdUxYRVZkQXpyZTZuVTFlblp1YWtPQjNCSkotS2JNZkxIRmlma3ZzeGo0ZWJuWER3ZWpTbm5ZOTg0eHo3X05OSGxNVlozZzQ2SXF5eVRmODFIUk5sRHhmYUY0dkJtSkdUbk1pcGFNTVh2VzJ5MEtSRGE0Zkk0T0FPZW9Ed0h3bmJ5?oc=5",
+   "shown": "2025-12-31",
+   "status": "in-library"
+  },
+  {
+   "id": "7c9b6ade972bc8",
+   "found": "2026-12-13",
+   "source": "news-ar",
+   "sourceName": "Google News (Arabic): Lebanese MoF decisions",
+   "kind": "press",
+   "title": "وزير المالية أصدر 4 قرارات بتمديد مهل وتسوية غرامات التحقق والتحصيل · دايلي بيروت - Daily Beirut",
+   "url": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxPQkFTYVFiOFdsbGFLVVRsRUhtQ2ZuTVFRc2lWaHJfSkR6NlJLaWF2MDFLUFJoQlN3UEZPYXY5bGVyQ0UyNzBHSW9Xa09CZFN0X1ZDenJwalBPZHlOaWc2OFV6cUM3RWdmQnhiX2YwWU5jcmlWLVNCdnpTTGp6S0RNV2I4cDdrTHBmeEVESTc2SjZhaU5uV1FSZzg1M1BMMFpCTUIxV3IzMmpvcnpfZElZTGZYQnRuQWpGUU9vLWw4dUNyM0s0SnBRb2UzMXB2RUR0VjZRVHg0ZnRvTW1UWWpuT3ZxM3h4bndQcnUzWmZpeUF0TTg3M1dXMm96N2I3bkR3WXd2OWROVU1hOWxSVUNxYW9kZkpjUGpGb3VUTjVQSE44aENFZlQwaFBWWFJydUtDXzRXb1VDMjkzbXFCN1pNYktRX1JNeGRZbFNxSGNVaXpJblZnMlRjTUZyeE96VlVoM3ZMMWdMT2JDX0FVSkdBVTJB?oc=5",
+   "shown": "2024-07-11",
+   "status": "in-library"
+  },
+  {
+   "id": "ff0f32bde5dcc8",
+   "found": "2026-12-13",
+   "source": "news-en",
+   "sourceName": "Google News (English): Lebanon Ministry of Finance tax",
+   "kind": "press",
+   "title": "Experts doubt ability of Lebanese to pay looming tax increase - thenationalnews.com",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTUVLc1FmQk9HUzh0YWpGc0ttNEVNNEtSaDRVODdnZU8xdG5RUE1KOFVUeUNoakxKam5tblRFT3FGTHhjdkY3RzV1SzR3d2hfSXJLVFZEN19YSjBjZ2pOREFKS3dsNk1ySUVGR2ZyU0RCS1hFcDhnaDlLcFZ6d09SZXF5Q2NuMU9BT1JmYXV0RW53LUZ2bldxbFBVVWtldkNYTWdoZ3lKWkF4QVNIMEZnZTN2N1YyeVhvX1E?oc=5",
+   "shown": "2022-11-18",
+   "status": "skipped"
+  },
+  {
    "id": "1b466ab9a183f4",
    "found": "2026-12-12",
    "source": "news-ar",
@@ -1211,5 +1244,5 @@
    "status": "in-library"
   }
  ],
- "lastRun": "2026-12-12T04:35:53.153Z"
+ "lastRun": "2026-12-13T04:36:02.457Z"
 }
