@@ -2046,72 +2046,77 @@
   "679b95d1f52cdd": "2026-12-12",
   "b10b59aa8b0d38": "2026-12-13",
   "7c9b6ade972bc8": "2026-12-13",
-  "ff0f32bde5dcc8": "2026-12-13"
+  "ff0f32bde5dcc8": "2026-12-13",
+  "95912d4edef13e": "2026-12-14",
+  "9a93629ab34537": "2026-12-14",
+  "ea94af75b9190c": "2026-12-14",
+  "58166543e9d7fa": "2026-12-14",
+  "0ba4b79032a064": "2026-12-14"
  },
  "sources": {
   "mof-ar": {
    "baselined": true,
-   "lastOk": "2026-12-13",
+   "lastOk": "2026-12-14",
    "lastCount": 746
   },
   "mof-en": {
    "baselined": true,
-   "lastOk": "2026-12-13",
+   "lastOk": "2026-12-14",
    "lastCount": 26
   },
   "lrt": {
    "baselined": true,
-   "lastOk": "2026-12-13",
+   "lastOk": "2026-12-14",
    "lastCount": 1
   },
   "lrt-tp": {
    "baselined": true,
-   "lastOk": "2026-12-13",
+   "lastOk": "2026-12-14",
    "lastCount": 186
   },
   "lrt-profits": {
    "baselined": true,
-   "lastOk": "2026-12-13",
+   "lastOk": "2026-12-14",
    "lastCount": 310
   },
   "lrt-salary": {
    "baselined": true,
-   "lastOk": "2026-12-13",
+   "lastOk": "2026-12-14",
    "lastCount": 68
   },
   "lrt-capital": {
    "baselined": true,
-   "lastOk": "2026-12-13",
+   "lastOk": "2026-12-14",
    "lastCount": 51
   },
   "lrt-vat": {
    "baselined": true,
-   "lastOk": "2026-12-13",
+   "lastOk": "2026-12-14",
    "lastCount": 249
   },
   "lrt-bpt": {
    "baselined": true,
-   "lastOk": "2026-12-13",
+   "lastOk": "2026-12-14",
    "lastCount": 252
   },
   "lrt-inherit": {
    "baselined": true,
-   "lastOk": "2026-12-13",
+   "lastOk": "2026-12-14",
    "lastCount": 75
   },
   "lrt-indirect": {
    "baselined": true,
-   "lastOk": "2026-12-13",
+   "lastOk": "2026-12-14",
    "lastCount": 82
   },
   "news-ar": {
    "baselined": true,
-   "lastOk": "2026-12-13",
-   "lastCount": 60
+   "lastOk": "2026-12-14",
+   "lastCount": 57
   },
   "news-en": {
    "baselined": true,
-   "lastOk": "2026-12-13",
+   "lastOk": "2026-12-14",
    "lastCount": 36
   }
  }
