@@ -1,6 +1,39 @@
 {
  "items": [
   {
+   "id": "e87478a0b85056",
+   "found": "2026-12-15",
+   "source": "news-ar",
+   "sourceName": "Google News (Arabic): Lebanese MoF decisions",
+   "kind": "press",
+   "title": "قراران لوزير المالية يتعلقان بتمديد مهل - IMLebanon",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Qd1NockNPanJrOU1Fc0pEaHNzOGNaRE5MMXNzdmpuaVJESFVkMzNCNzNUcDE0VmNjZGFDaUZheC1FRUdfOFJtM0JGM0dWTXBaUHozOFBjVXRKdjhuaUJweUpzVndIdkJid09kUFNzSW5kd9IBd0FVX3lxTE5SSUZqeEE3OGo0NGYxU193OWduTjZ6bEhNbHhiSGRsRUlPNzVfU0ZacnJPb09pelU3NGVPeDlHQjBEVkZLU2RoTXdsaG01OF93XzNmaXdkdGhiS09rMmVTUTU4YnlFRWIzdHBoMm0yaUNtbmI4ak53?oc=5",
+   "shown": "2026-02-27",
+   "status": "in-library"
+  },
+  {
+   "id": "3676f10591d283",
+   "found": "2026-12-15",
+   "source": "news-ar",
+   "sourceName": "Google News (Arabic): Lebanese MoF decisions",
+   "kind": "press",
+   "title": "قرار من المالية حول الاعفاءات للمتضررين من الحرب - akhbaralyawm.com",
+   "url": "https://news.google.com/rss/articles/CBMipANBVV95cUxObUdrLTRSZ1BOY1NNaXNiLTFZLWZwYmNpRGNEelFvV0xmRU82OWowaTIxM1RjRmtwLTcxek1xR2RjQ1pWUjV4RGRhNHhqYlNGNV84ZFk3YUZEcmFDYWJveHAwZVByaUpkN0RLQ2dxUWQ5am1hajVQUXd0YkRWQ09hZXBka0xwSXVtQTVqa0ptcURMbGJOblBoV2R5RzEtdkw2RWE2WWExSWJLbThYN1hZbHVfRnc1dFV6aFJfRDNUeGwwaFhQWGllWVZlSFFLZGpfSFhMTGREQ2ljY2hZTWtDX09SR2NBNzNQckw0THdDQWl0dG1qT1hSdS1fbUJmRkNtSVR4aDVDcFl0a0JrLWxaWWZxVUpBM3VkejV0NjF0WHY0anlPSzhpb0FlZW8yTlRNRzZzcUFnOEQwY2NQblVfM0lhZ1FhUWRVdFY5ajVIQ0JPaXEtaWZld2prZE5NQkhabDNhY09BOEZ6TkVuWlhoelZfZ0t3ZXFJVFZnSzlIZ3JuRGhSR18zT0V2LURYa3BBT3JIMUVFZnFEdjFTUFQ1RjVtMUk?oc=5",
+   "shown": "2025-05-20",
+   "status": "new"
+  },
+  {
+   "id": "495245142e2b87",
+   "found": "2026-12-15",
+   "source": "news-ar",
+   "sourceName": "Google News (Arabic): Lebanese MoF decisions",
+   "kind": "press",
+   "title": "بشأن المنح المدرسية للعسكريين المتقاعدين في قوى الأمن.. قرار عاجل من وزير المالية - Lebanon ON",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE51X3hWcllJaEhpbEt0dTJNbXVsTS16akJsaXJUZHlJTGFoMU9JdERCOHhrcEJJYnhpT1BzTW03RWVvSVdydk9Vcjh5dWdfdw?oc=5",
+   "shown": "2026-08-26",
+   "status": "skipped"
+  },
+  {
    "id": "95912d4edef13e",
    "found": "2026-12-14",
    "source": "news-ar",
@@ -1299,5 +1332,5 @@
    "status": "in-library"
   }
  ],
- "lastRun": "2026-12-14T04:42:03.196Z"
+ "lastRun": "2026-12-15T04:36:04.283Z"
 }

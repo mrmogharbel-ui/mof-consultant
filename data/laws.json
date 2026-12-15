@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-14",
+ "asOf": "2026-12-15",
  "laws": [
   {
    "id": "itl",
@@ -1860,6 +1860,16 @@
      "sources": [
       "f34"
      ]
+    },
+    {
+     "type": "decision",
+     "ref": "Press report 2025-05-20",
+     "date": "2025-05-20",
+     "gist": "MoF document, not read yet: قرار من المالية حول الاعفاءات للمتضررين من الحرب",
+     "sources": [
+      "gnewsAR"
+     ],
+     "link": "https://news.google.com/rss/articles/CBMipANBVV95cUxObUdrLTRSZ1BOY1NNaXNiLTFZLWZwYmNpRGNEelFvV0xmRU82OWowaTIxM1RjRmtwLTcxek1xR2RjQ1pWUjV4RGRhNHhqYlNGNV84ZFk3YUZEcmFDYWJveHAwZVByaUpkN0RLQ2dxUWQ5am1hajVQUXd0YkRWQ09hZXBka0xwSXVtQTVqa0ptcURMbGJOblBoV2R5RzEtdkw2RWE2WWExSWJLbThYN1hZbHVfRnc1dFV6aFJfRDNUeGwwaFhQWGllWVZlSFFLZGpfSFhMTGREQ2ljY2hZTWtDX09SR2NBNzNQckw0THdDQWl0dG1qT1hSdS1fbUJmRkNtSVR4aDVDcFl0a0JrLWxaWWZxVUpBM3VkejV0NjF0WHY0anlPSzhpb0FlZW8yTlRNRzZzcUFnOEQwY2NQblVfM0lhZ1FhUWRVdFY5ajVIQ0JPaXEtaWZld2prZE5NQkhabDNhY09BOEZ6TkVuWlhoelZfZ0t3ZXFJVFZnSzlIZ3JuRGhSR18zT0V2LURYa3BBT3JIMUVFZnFEdjFTUFQ1RjVtMUk?oc=5"
     }
    ]
   }
