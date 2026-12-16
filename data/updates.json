@@ -1,6 +1,61 @@
 {
  "items": [
   {
+   "id": "4e8ef793972011",
+   "found": "2026-12-16",
+   "source": "mof-ar",
+   "sourceName": "MoF homepage (Arabic): decisions, notices, news",
+   "kind": "official",
+   "title": "تمديد العمل بالقرار رقم 1834 تاريخ 2026-9-18 المتعلق بتسوية غرامات التحقق والتحصيل المتوجبة عن الضريبة على القيمة المضافة",
+   "url": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1673",
+   "shown": "10 كانون الأول",
+   "status": "new"
+  },
+  {
+   "id": "10c603b45b96c7",
+   "found": "2026-12-16",
+   "source": "news-ar",
+   "sourceName": "Google News (Arabic): Lebanese MoF decisions",
+   "kind": "press",
+   "title": "وزير المالية: بيانات المالية العامة ملك للوزارة... ولا قرار بشأنها قبل ضمان حمايتها - صوت بيروت إنترناشونال",
+   "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxPNEJkMmJoTV8xZGxXd0pROHBLSVYzaGF4cGRVbDBVQVBWeXFCa2RIbjMyUDZaWUFFbl9TNzBLV0JWRjBRdzd6ZVM5NFJBaDhHOE5jQXhoZVNrZUpkbHRTYWprb1lOVDl3Y2dMQy1sNG1RQWIySERKbWNRLXM1ZkhCT1NOM21fZnZIR0dNbjRGX2kteTByNDluQWN6ajJqS0Rmd1lTdThLSGY4QWVmb2l0bXRyQTNWSWFQRktPLTdFQTNReEV6bGlzaGc5TnRGSFBDUWphdl9QVXY2NGJSTm82dzZzVUF3TURScUdvWUVwMEVjUEt4TVhFVnhrWnhxNDFZVlpFS09vRzdUZVJDQ21zVko3TTZKbnFUNVV2cXJhR0xPWHgtcXV5QXZIejliNWt0VmdTWi14RWRQVXdtUVdSVF9tRmtlc0RCR0hZRW4yUFJUMXdaMUJCaEl3?oc=5",
+   "shown": "2026-12-15",
+   "status": "skipped"
+  },
+  {
+   "id": "b1f2dfaf49bf25",
+   "found": "2026-12-16",
+   "source": "news-ar",
+   "sourceName": "Google News (Arabic): Lebanese MoF decisions",
+   "kind": "press",
+   "title": "سامي الجميّل وجّه كتاباً لوزير المالية لتنفيذ قرار مجلس شورى الدولة - MTV Lebanon",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE80RWdWSXlKV3RrdVNLekJ3UDRpV3p5eTgxYkxBR3hpWndiVWVHQmhtdF9WTVQ0c1I0eDlfUEdYNkt5VDJ6dFUwazZuaw?oc=5",
+   "shown": "2023-08-07",
+   "status": "skipped"
+  },
+  {
+   "id": "f7c5a216bdf1b3",
+   "found": "2026-12-16",
+   "source": "news-ar",
+   "sourceName": "Google News (Arabic): Lebanese MoF decisions",
+   "kind": "press",
+   "title": "مجموعة قرارات \"هامّة\" لـ وزير المالية! - Lebanon Debate",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAyTUZ0Snc5TFQyUWhNVUZ3QmFEbVlLdldTT2pRTUZmRjJDMkl2QkZRa1RrZXJNZUc5N3ZRZm1ybWZ5eWNsWXItQXJUdmt1LU1mLTZpaE5PQQ?oc=5",
+   "shown": "2023-01-26",
+   "status": "skipped"
+  },
+  {
+   "id": "ef9f86d3c6a933",
+   "found": "2026-12-16",
+   "source": "news-en",
+   "sourceName": "Google News (English): Lebanon Ministry of Finance tax",
+   "kind": "press",
+   "title": "Lebanon Was Just Rated \"Largely Compliant\" on Transparency and Exchange of Information for Tax Purposes - 961 News",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRU8tWjhRcHBabXoyNG4yVnV3Z1Z5SXU5WnNfWWM0R1hsb0Rlb1VlUUFMRFFuRjhKV1RGMzIxandaNld3YzZHT3YtR0hTRDkzVUhTZVprQm4yWFNuZ0NTQTlySmdZa0Nld0ZVZ20tc251dnlGRXlyeU1xMFdOYTlIUFBvSHpqSGVJZ3NRWW5ET2tjMmNXaVpMUFg5QUFTajdIVEFwdUcyMFdxNmFhU0gtOGdXMXdZVURqamlITzFEX2RNcHhK?oc=5",
+   "shown": "2019-08-19",
+   "status": "skipped"
+  },
+  {
    "id": "e87478a0b85056",
    "found": "2026-12-15",
    "source": "news-ar",
@@ -1332,5 +1387,5 @@
    "status": "in-library"
   }
  ],
- "lastRun": "2026-12-15T04:36:04.283Z"
+ "lastRun": "2026-12-16T04:36:09.008Z"
 }

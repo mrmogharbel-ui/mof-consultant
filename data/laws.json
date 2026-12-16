@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-15",
+ "asOf": "2026-12-16",
  "laws": [
   {
    "id": "itl",
@@ -1116,6 +1116,16 @@
       "mtv1024"
      ],
      "link": "https://www.mtv.com.lb/news/1763811"
+    },
+    {
+     "type": "decision",
+     "ref": "MoF posting 2026-12-10 (extension of the 18/9/2026 VAT fine-settlement decision)",
+     "date": "2026-12-10",
+     "gist": "MoF document, not read yet: تمديد العمل بالقرار رقم 1834 تاريخ 2026-9-18 المتعلق بتسوية غرامات التحقق والتحصيل المتوجبة عن الضريبة على القيمة المضافة",
+     "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1673",
+     "sources": [
+      "mofAR"
+     ]
     }
    ]
   },
