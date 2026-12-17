@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-16",
+ "asOf": "2026-12-17",
  "laws": [
   {
    "id": "itl",
@@ -617,13 +617,13 @@
     },
     {
      "type": "decision",
-     "ref": "Press report 2024-02-20",
+     "ref": "Three extension decisions of 20/2/2024",
      "date": "2024-02-20",
-     "gist": "MoF document, not read yet: 3 قرارات لوزير المالية تتعلق بتمديد مهل",
+     "gist": "Salary-tax returns R5, R6 and R7 for 2022 and for 2023, and any tax due, extended to 28/3/2024 inclusive. Q4 2023 stamp-duty returns and payment of entities paying periodically (public institutions, municipalities, public-benefit water projects, insurers, concession companies) extended to 15 March (the report prints 15/3/2023, apparently a misprint).",
+     "link": "https://anbaaonline.com/news/236000",
      "sources": [
-      "gnewsAR"
-     ],
-     "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxQVm5IZkFuS05TWURKZUJfUHFzTGpDczdHaXd0RTJhamtXZjJiWHdXY01McmlObUNtVFlXVjBtYmdaYm56SkJIT0xPbTU1SlVZUmoyeXltcHIxbDVfOTdRc3BTM0RydHhZU0pLWmtoVzllTkZpRUFoVzQtak9seWFuWFNWMks0cDU4WmVTV0JiNndIMkswMmIza3FHMDdyeWlxcDlDbzZCMWlVTmRrSnJlbVVpSGNtTjVkdmRsMGMyRTI4T2xmSy1mdWN6V1BIbksycDFETVlWUV9iSjlQTVJBM2RnZEY3aWhETUQtSlVOZHQ5bFdKcHFOQlcxMGo3SU52MjNpOXVJeWY4TzhZV3hkM1ZZSU84SEV5Z2hZcmxJcGlkOXhVVUVwQkhIeEFRZ1FmRG1xbUZJTXhBaVJRaHRNLVl1dkR1cG9EVUVnblZwWDhoX1pk?oc=5"
+      "anbaaFeb24"
+     ]
     },
     {
      "type": "decision",
@@ -793,6 +793,16 @@
      "date": "2026-01-29",
      "gist": "MoF document, not read yet: قرار جديد لوزير المالية.. هذا مضمونه",
      "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxQQldEQk9YOG9uaE94RGVZcm5xWExuelI5UnMwUFR2RXB2Y0hwekVUbWpMZmZMaXF0YnBvOTVUNndmUUYybDc1M290Smk2VjJjQk1VaFljcWNPa3p1aUlHQVNNeG9CakdKTndtNmF2OVJRb3ZvXzAzUWpJc3RFZHpWX3ZDOHcxUmQ3cTRvSGJNd3JYZUFpZHB2dDVXUWl6VHFVLUFTaTB4OVlMMWg3dFJyendjVV9Namg5dmpicGhnOXpHZ3VGandfYmxaZmx4czZHRUd5alhTMzFMQmF0TV94QVNXM0g0aFZWNFdSSmdpSlFtRGVKV3F3VFUxT0JDNG9lNHpwbmVVc1VqdS05UEVWa1lDdmQwZ0FZNk9jWUgyeGREM0FaN3AwdElob3FZT3ItOFZCZE5SXzR3SDVpanlSUk9OVTFWaml0LWc?oc=5",
+     "sources": [
+      "gnewsAR"
+     ]
+    },
+    {
+     "type": "decision",
+     "ref": "Press report 2026-01-29 (LBCI)",
+     "date": "2026-01-29",
+     "gist": "MoF document, not read yet: سلسلة قرارات لوزير المالية",
+     "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQLVNZNG5YcFBoYjdLSnJWRG03NDMxM09Oci0tUDQ0NFFlOGR3MVFGY1QtTmxSSk4xWk9WY1FjVTh0bnV6elpFWEdaMDVJSmJwRzhUUkZiX3lob3NCVEd2LWF1TEpydHlsMEVwaHBfSXROYm82ZmY2ZXhfUFBURzJlckhOUDlUVVlvZUY0VXJ3d2pfb3IzRkQtZ2JNR055M3ZEY2xMMDhqdEt6ekg2MEcyQVNOLTBmTHY5eGdKdGM1dXNjcHlnblB0bjdwWDE1UFpNcUpITGxJVlpuc0tsT3c2LVRqeXJRZ3FDUkZDaU5zZm5ZNXNPeWtKdlpJLVNfTjhWSkttUEVhQVhraktUNkJielFMTDRJeDZEcU40MDl1TkJfajg2Q3RrUGhWWUZFdw?oc=5",
      "sources": [
       "gnewsAR"
      ]
