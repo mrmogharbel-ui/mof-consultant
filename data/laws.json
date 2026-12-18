@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-17",
+ "asOf": "2026-12-18",
  "laws": [
   {
    "id": "itl",
@@ -1763,6 +1763,16 @@
      ],
      "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1644",
      "dateLabel": "Sep to Nov 2026, draft"
+    },
+    {
+     "type": "draft",
+     "ref": "Press report 2026-10-20 (Libnanews)",
+     "date": "2026-10-20",
+     "gist": "MoF document, not read yet: Budget 2027: an additional £14,000 billion, tax reforms removed and new benefits granted - Libnanews",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPamh5X0NrNG1wc1FkMHlMQjFQZ21iRGdpb2kxSWFQZjVuY0dzM1lCUGxqa3gwVTB1dkJlOHBkQzA0OGVRM3BDOEM5czJqM2d1d0N2SFpBTXRab0h6RWZZNC1nQk1ibWt5aG13NUF1Y09iOTFZOGZXSHZ5aGY0UjRpeDV2UHQ1UU9xS0w5VUVRMVpqejhodnZZbEtaX1gtWHVZeUp0MU8xcXk2QXNM?oc=5",
+     "sources": [
+      "gnewsEN"
+     ]
     },
     {
      "type": "decision",

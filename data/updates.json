@@ -1,6 +1,72 @@
 {
  "items": [
   {
+   "id": "d13e5cabbfcfb0",
+   "found": "2026-12-18",
+   "source": "mof-ar",
+   "sourceName": "MoF homepage (Arabic): decisions, notices, news",
+   "kind": "official",
+   "title": "دعوة الإعلان المدير رقم 885-2026 تاريخ 15-12-2026",
+   "url": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1676",
+   "shown": "17 كانون الأول",
+   "status": "skipped"
+  },
+  {
+   "id": "484781f7396ba9",
+   "found": "2026-12-18",
+   "source": "news-ar",
+   "sourceName": "Google News (Arabic): Lebanese MoF decisions",
+   "kind": "press",
+   "title": "قرارات جديدة لوزير المالية.. هذا مضمونها - Lebanon 24",
+   "url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxQUTdSUUtsM01Cakt5MC1GN1ZtdXVZbERTNDNkb25fNXVYUm0zNjlPWWpSNWZIWGpSYWtHbXFlZHYyNEo2NHVpc09NQldBR3R1dmlLS2h6a2RrRnFQT2NxWF8wWlYzblIwV1g2T3hMbV9YU1YyWF9Wb09SUzdHRGdGcklrb2pwWU51SFNNS2pDQlFGMXVPLWxUZWgwSzFTNkxYT2RyRk40SWpNbTA3ZEE1NHBJUXQ4RXNHMzdMaGU2TE9Pb1B6Skc0T2w3cDBybkItRUp1TWhxOHNvQ1oydE5NRS1RYUU0akdqWUgweUVFLV84R3UwSUlHTkxJdmpPWTVxMFFRcGJTalhScWNMSmdjRE9HT2xlSk83dWRibkJIWVRnRHFqajhxcU9TeElidVR4ZUNISzJJdWJlMUtCQzJnUUVUbGxCd01FNC1ZR040ZndGeWt6czdaS0hKeno1Y2Vyd0RETTVDY3lWUQ?oc=5",
+   "shown": "2026-11-04",
+   "status": "in-library"
+  },
+  {
+   "id": "0391ec69d45bf5",
+   "found": "2026-12-18",
+   "source": "news-ar",
+   "sourceName": "Google News (Arabic): Lebanese MoF decisions",
+   "kind": "press",
+   "title": "قرار لوزير المال حول طرق تأدية رسم الطابع المالي - annahar.com",
+   "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxNbGZhaGpvLVBZeURzbm0tdEF3RHUtcERCNEU2dGt2RmpVN3d6Rk5OdmdEQzBZeGRNXzAwbmtkSUg5WXlFWnZidXVyVVNzc1ctelBZTnRrdm96Q0NWbzVyMGdhOWlhMGlacnQ4NnJKSWJHbU8ybE1veFJlOFlQdlJpdzQ4TUg5V2szbHBlYzJvbkJDaTFrM3h0WEFVTVp1dkxKZzNkWHFBTk1oV2hGbWd4YmJwejdMcWRYdVdnV2kyVTg3c1VCMlk3OHJhMVdmWWVtQktiU3ZPVF9GbGxjUU9QbFI0bk9RMENhNkVrNVZFT2o2OG5VYWVWT3l1UUc2bW45SzRuanVZM2s5Wi1fR1VDRHFMYkRDZW9PUnZ2a0hCcTJ0VkQ1N3dKa2hMckgwVV9LeXV1dDJUdkxVbmF4N000MXEzSzgwUXJ2eTU5dVBQQkhIeW1raWNDOUpWcExPZzFUdXBFMEVrSWpFY0hKQU93NTUzYUg5RlRYQUVmR0d3LUZiTEVxVndGWU9JakQ0cjdXSmlqdUhfRHZYc28?oc=5",
+   "shown": "2025-12-31",
+   "status": "in-library"
+  },
+  {
+   "id": "1975178d7f988e",
+   "found": "2026-12-18",
+   "source": "news-ar",
+   "sourceName": "Google News (Arabic): Lebanese MoF decisions",
+   "kind": "press",
+   "title": "قرار لوزير المالية حول تسوية الغرامات - MTV Lebanon",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9XVjcyS0hfM0dhbm9HMjRzMks3WVhEWU1rcHY1ZEw3dmFtQVJsbVFjQ09lOGpjM1NFRGdGQ1NJUVJWclBzOU5lRWlybw?oc=5",
+   "shown": "2023-12-21",
+   "status": "new"
+  },
+  {
+   "id": "a0451a02e7e944",
+   "found": "2026-12-18",
+   "source": "news-ar",
+   "sourceName": "Google News (Arabic): Lebanese MoF decisions",
+   "kind": "press",
+   "title": "وزير المالية اللبناني للحدث: قانون الانتظام المالي الخاص بإعادة أموال المودعين سيصدر العام المقبل - Lebanon ON",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9LT3lubTE4a29kX0FmR0VrcUpnMTY4cFJycUdWaVZiYktjR2lMZkFRcDcwYkVTVldXUzFCVkRkLWJHbmROdmIyeWZxU255QQ?oc=5",
+   "shown": "2026-12-17",
+   "status": "skipped"
+  },
+  {
+   "id": "69aa3e27f24258",
+   "found": "2026-12-18",
+   "source": "news-en",
+   "sourceName": "Google News (English): Lebanon Ministry of Finance tax",
+   "kind": "press",
+   "title": "Budget 2027: an additional £14,000 billion, tax reforms removed and new benefits granted - Libnanews",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPamh5X0NrNG1wc1FkMHlMQjFQZ21iRGdpb2kxSWFQZjVuY0dzM1lCUGxqa3gwVTB1dkJlOHBkQzA0OGVRM3BDOEM5czJqM2d1d0N2SFpBTXRab0h6RWZZNC1nQk1ibWt5aG13NUF1Y09iOTFZOGZXSHZ5aGY0UjRpeDV2UHQ1UU9xS0w5VUVRMVpqejhodnZZbEtaX1gtWHVZeUp0MU8xcXk2QXNM?oc=5",
+   "shown": "2026-10-20",
+   "status": "new"
+  },
+  {
    "id": "bd91dcd714bcc7",
    "found": "2026-12-17",
    "source": "news-ar",
@@ -1420,5 +1486,5 @@
    "status": "in-library"
   }
  ],
- "lastRun": "2026-12-17T04:36:04.469Z"
+ "lastRun": "2026-12-18T04:35:53.384Z"
 }
