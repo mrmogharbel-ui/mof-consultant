@@ -1,6 +1,17 @@
 {
  "items": [
   {
+   "id": "5c67758b1bc491",
+   "found": "2026-12-19",
+   "source": "news-ar",
+   "sourceName": "Google News (Arabic): Lebanese MoF decisions",
+   "kind": "press",
+   "title": "وزير المالية: كان يمكن اتخاذ قرارات شعبوية سريعة لكن مسؤوليتنا كانت أن نمنع الانهيار لا أن نفاقمه - LBCI Lebanon",
+   "url": "https://news.google.com/rss/articles/CBMi0ARBVV95cUxPT25meVM0UVV0Q1cxS1BzTlV2cHFoaGZvcXY1b1Y2blZVTTJ2UFdMM3d4R0Y2NlBrak5qcC1MVUtSSHBON1VCQ1FRYmg0dTJDLVNvZS0wdDN5UTNzOW14MkJ6enZlbU12dmdWdkwzTVhIdGNnVE5acjk5ekdIc0pNUVFGUGZETzRudm1heDhxZ0JjWkVzYWJyOEhfOUFsN2tpOGc0bEphekE4eTZZTjdnczJ5ZjNUR21fWWtuRkhVbVlXRTBacks5U3Q2a0JiNllaWl9iN2JyZW54SE5xM2kyNTJnNnNIUEN0VmM0WDRBZnIwSzQ3UWlBam0tN3FxTVMycEFFMmFvbG5kSzNKR3NiZ1pDWHdDRXNZUkxtSm9YR2lZN1d4NGlGYVRNLVJ4Z2kwTHJsQnVYLUgxZ1Ayak5kek5ib0V5N2dQRzBGVDdfYWUwU3RHeTVzXzBXVTRBWEM3LUJfa1RuVEJfUjZ1RHJSUkNBYjBlQWFiVm1ucTZKS052SklJVjBaR0NDWnNaZW9sNTNrdGgyOVNZTjVHZEdnTk9uQ3M2U09KQW9vem9XRXNfaHpPZHFISkdQZFJjSU1QVlZxNU03M1NLMVRTRklRYmtUNmMzUEFmeWZKUlZlTG95ZTJSdnBPYWFidHFGSTFyT25oekFwWkhqRHJNLW1VUU83bzVtUGdLa1dybDJQcDdCSENoY0g0eDJHRUJlUk5zRXBkOGowTklOVC03QkloUWxQTjE4VzM2aXdnd2NHeFFwZnp4UzdEU2hkVXk4MDBu?oc=5",
+   "shown": "2026-04-26",
+   "status": "skipped"
+  },
+  {
    "id": "d13e5cabbfcfb0",
    "found": "2026-12-18",
    "source": "mof-ar",
@@ -1486,5 +1497,5 @@
    "status": "in-library"
   }
  ],
- "lastRun": "2026-12-18T04:35:53.384Z"
+ "lastRun": "2026-12-19T04:36:17.024Z"
 }
