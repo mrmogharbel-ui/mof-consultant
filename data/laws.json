@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-18",
+ "asOf": "2026-12-20",
  "laws": [
   {
    "id": "itl",
@@ -644,6 +644,16 @@
       "gnewsAR"
      ],
      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE85WWJ4UVVmNjM0cHI5N0hsY2RCZUNIdW5ublJZY0pxNFdjQXNJaVpYdFFLR0p0T2x1Q2J6Mk43aDVKSGFGa0RCNE5aS0w2cVpjWEtYT0JQQUFoR1RQa2N1WVRsbVIyQdIBa0FVX3lxTE9XV3NSNTlaQUxpMzFMcERLUWFCUUN2akREdHozOVo3ek5KYTdGalc3ZjVvQUU0WUw3VTBDTDRJalZ6SVpNQm1XWWFVbGw2TGtfbV9vTkRMVll6akJDMVE1R1drdmRERkRxMjlr?oc=5"
+    },
+    {
+     "type": "decision",
+     "ref": "Press report 2024-07-25",
+     "date": "2024-07-25",
+     "gist": "MoF document, not read yet: ثلاثة قرارات لوزير الماليّة تتعلّق بتمديد مهل - MTV Lebanon",
+     "sources": [
+      "gnewsAR"
+     ],
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9BNlBoVUJacWxvdGxhTGVJSEs4LWphLWxqSkxzZkR3OUxEeUhfTEtQd0l5RUNiZ3dycTNnUTl5QXFfbVV5ZDdWMW5Ocw?oc=5"
     },
     {
      "type": "decision",

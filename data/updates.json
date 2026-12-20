@@ -1,6 +1,39 @@
 {
  "items": [
   {
+   "id": "d4346543621ee9",
+   "found": "2026-12-20",
+   "source": "news-ar",
+   "sourceName": "Google News (Arabic): Lebanese MoF decisions",
+   "kind": "press",
+   "title": "قرار لوزير المال بتمديد المهل القانونية للمكلفين بالضرائب والرسوم بسبب الحرب الاسرائيلية على لبنان - Elnashra",
+   "url": "https://news.google.com/rss/articles/CBMitwNBVV95cUxPSVRMOUhHMDNtY0xVMXNET3lXYVZCZzVubE51Z3R1RkVnTEI4aWdxZ244b2VwQWVwRWlkRGZscXozc1F4S2I5Zjl4RlVRRU1OcGtWZDhZa2RrXzFOUnZwV1lRNjBLZTctbEpISG1kZjlQajBYZGg0MEJUTTdlY2c2QWw2d09ER0ltNHRqc2tSWFlmbHhSLVNfRXZNMGR0RnZZRElLdFE5UHdfMS1SWXJ0b0NMNk1YTVdrUXpfN0gtQXdFRE9rUV9tdjRheDVsVFhfUkZOcDVqMERQdjBOVHNqU1pIMDNVSWdkVjZ3MjVfNGRNenBFc2hPMXFlUF82b0dqZUJTU05qZ2ZPQ29IN19Hd1RPQlpkUFhNdjJzY0dGUmlIY19ZVi01eGlsMUdiT2dMSHZFU2c5Y3lXa0d5aG53aFNaaFVxN0FyMUkxcWpoMGQ5amFRZ3l5cVVQcWgwalVPRXpYY2E0SWJPdV9JNXlTaU9xLXVHejlpX1hFVHYzNE9YRXdEZ0U2LXlfWEhxWVRfeDh3U1VOdzJUTmZ6UWlzSlE5LTVSc2tUUk1JLWlSWFB0N0lPSExR?oc=5",
+   "shown": "2026-03-31",
+   "status": "in-library"
+  },
+  {
+   "id": "b49f9e98777e45",
+   "found": "2026-12-20",
+   "source": "news-ar",
+   "sourceName": "Google News (Arabic): Lebanese MoF decisions",
+   "kind": "press",
+   "title": "ثلاثة قرارات لوزير الماليّة تتعلّق بتمديد مهل - MTV Lebanon",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9BNlBoVUJacWxvdGxhTGVJSEs4LWphLWxqSkxzZkR3OUxEeUhfTEtQd0l5RUNiZ3dycTNnUTl5QXFfbVV5ZDdWMW5Ocw?oc=5",
+   "shown": "2024-07-25",
+   "status": "new"
+  },
+  {
+   "id": "714d4ac60bde84",
+   "found": "2026-12-20",
+   "source": "news-en",
+   "sourceName": "Google News (English): Lebanon Ministry of Finance tax",
+   "kind": "press",
+   "title": "Lebanon’s Court of Audit recommends electronic tax stamps - L'Orient Today",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcURIcl9aMWZneDNRb2tVRmN5VjJ1OWpqSGpka1ljYzhmMkpRS1JRdFF4ODVrZGRsSkpuNUlQaERFMkFoNUowdjFVM2dTdWhRZ2h3NU5GNEtZaWoxZnFSZFkySUFjSWo4UExYSDlXOXlwT3FTWnFWcmFFdlpXT2QzTHVoRjNVV2E3VjFhM1dfSkZ0NTJQV0UtUmpYNmU2TDV3ZUVDTDB2bkpXOHdQclE?oc=5",
+   "shown": "2024-05-16",
+   "status": "skipped"
+  },
+  {
    "id": "5c67758b1bc491",
    "found": "2026-12-19",
    "source": "news-ar",
@@ -1497,5 +1530,5 @@
    "status": "in-library"
   }
  ],
- "lastRun": "2026-12-19T04:36:17.024Z"
+ "lastRun": "2026-12-20T04:35:55.431Z"
 }
