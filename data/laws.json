@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-20",
+ "asOf": "2026-12-21",
  "laws": [
   {
    "id": "itl",
@@ -657,13 +657,13 @@
     },
     {
      "type": "decision",
-     "ref": "Press report 2024-08-01",
+     "ref": "Three extension decisions, Aug 2024",
      "date": "2024-08-01",
-     "gist": "MoF document, not read yet: وزير المالية أصدر 3 قرارات تتعلق بتمديد مهل",
+     "gist": "Three decisions. Annual salary returns R5, R6 and R7 with payment: 2022 operations extended for the last time to 16/8/2024, 2023 operations to 30/8/2024. Personal built-property return and payment for property with 2023 revenue above LBP 40 million: extended to 30/8/2024.",
      "sources": [
-      "gnewsAR"
+      "elnAug24"
      ],
-     "link": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxPWEJ4bi05ZnFTaUFTQUtXel9ESU9leWtLbUt1djFlSG9KdlpiVUl1RXZrU25fa2ltODVHaXEwMHkxWFRCaFdhUWdqSFhSOFN0Mk1idnhWclh0Y2t1VHlPdlpoWXV4bGZZQ2tYZmJHQkFucmJMb3IxdnZ0bl9LVkxOdGo5Y2tCYTZEUWdmdUh2djlaWC1FX1VYd01WMXp4ZWZUNTA3UW43LTVONGo2UHpSblJNZHN3UXVUdXdhQTVYY2ZuOVZsSHBJUnkyM2FCN0ZvczBndkJ0bDRpRkZGc196RlJIN1BkVjkweURLSXFpeERIeUUyajhpN0FCS29vQ1Q0ZUxKZVAyTUhRTWNlVmxELUluTV9GdmYwY2FDV0ZiVnhMaUdGdGNORGt6NlNJakVYaFRKYlM2b1lwYUNaVGFXNlAzU0o3cDdMNklCZTZqV0JZYVlFd05yM1A4RFM3ZGxwbnFGR19lV3hjbmVnWkFuSHY0bzAydw?oc=5"
+     "link": "https://www.elnashra.com/news/show/1679172/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9-%D8%A3%D8%B5%D8%AF%D8%B1-%D9%82%D8%B1%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AA%D8%AA%D8%B9%D9%84%D9%82-%D8%A8%D8%AA%D9%85%D8%AF%D9%8A%D8%AF-%D9%85%D9%87%D9%84"
     },
     {
      "type": "notice",
@@ -707,13 +707,13 @@
     },
     {
      "type": "decision",
-     "ref": "Press report 2025-01-15",
+     "ref": "Two extension decisions, Jan 2025",
      "date": "2025-01-15",
-     "gist": "MoF document, not read yet: وزير المالية أصدر قرارين يتعلقان بتمديد مهل تصاريح وتأدية ضريبة",
+     "gist": "Two decisions extend to 31/1/2025: 2024 salary-tax returns and payment for Q1 to Q4, with the Q2 to Q4 2024 returns and payment under ITL arts. 41 and 42; and the Q4 2024 stamp duty return of periodic-payment bodies (public institutions, municipalities, insurance funds).",
      "sources": [
-      "gnewsAR"
+      "elnJan25"
      ],
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9oaFJHQVRZMklqcjRDWWdYZTlyYXVndlNTSW91d1lZdnJyRnloRUNwNkJlazA4SVQ3cXhONGZ5ZFpqVzZUTnNFZDhpdnFFMGhjdG5EMFBlTE43SmVUWENrTjV2enQ?oc=5"
+     "link": "https://www.elnashra.com/news/show/1706532/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9-%D8%A3%D8%B5%D8%AF%D8%B1-%D9%82%D8%B1%D8%A7%D8%B1%D9%8A%D9%86-%D9%8A%D8%AA%D8%B9%D9%84%D9%82%D8%A7%D9%86-%D8%A8%D8%AA%D9%85%D8%AF%D9%8A%D8%AF-%D9%85%D9%87%D9%84-%D8%AA%D8%B5%D8%A7%D8%B1%D9%8A%D8%AD"
     },
     {
      "type": "decision",
@@ -735,16 +735,6 @@
       "gnewsAR"
      ],
      "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNQVg5RXk0Mm1CUU1wUnZ1SThQaHlEVEtyR1cybXRDNWJwdXByRDBwSkJzU2pJQkRGSDVYUHJJWm5EMThaazlOMGJBQkxHX2xoRE5obWhHT29mZWdpdWlWMHE2b040NC1aVUV3Q1N2VEtUTVFsT1NQajF6Um5MclJFUUlCLWctMUxwMmFMclVXRy13TDI4NDZMVzRXVlNnTjJ3cFpvYXB4dzZsX1B6RzdEalhrN3psVlVCWHg5elh0LWVvNU5Zc254SGRXOWEzY2JUcm1Lc3RIVFhxNmJRZXUzWkdWU0xsME05Q1ZGX0VXcWw4c2YxUGZvSVpTMU1QVXRCNjZqLUp5TEtIbHNiQmZhMDVNREVhS29sbjljM0VpcnNmVjlkbFZyMHo0eU0wVnVpc1JXb3ZQNTJQMnpVLXZheGZRRXVtTW9TYkE?oc=5"
-    },
-    {
-     "type": "decision",
-     "ref": "Press report 2025-06-25",
-     "date": "2025-06-25",
-     "gist": "MoF document, not read yet: وزير المال يعدّل هذا القرار",
-     "sources": [
-      "gnewsAR"
-     ],
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5BTmZpZ1BxVUxCVUV4Q2diZTR4OVRnaTVRSDVGcDd5b3kyNzVqVm5ldVJPRHJqVXZtUld5Zm9mUGhIeXFKeVpMQWhEZw?oc=5"
     },
     {
      "type": "law",
@@ -1133,19 +1123,10 @@
      "date": "2026-12-01",
      "gist": "Settlement of VAT verification and collection fines on self-assessment documents issued from 16/11/2022 (Decision 834/1) extended again, to 30/12/2026 inclusive, citing the security situation and the economy.",
      "sources": [
+      "mofAR",
       "mtv1024"
      ],
-     "link": "https://www.mtv.com.lb/news/1763811"
-    },
-    {
-     "type": "decision",
-     "ref": "MoF posting 2026-12-10 (extension of the 18/9/2026 VAT fine-settlement decision)",
-     "date": "2026-12-10",
-     "gist": "MoF document, not read yet: تمديد العمل بالقرار رقم 1834 تاريخ 2026-9-18 المتعلق بتسوية غرامات التحقق والتحصيل المتوجبة عن الضريبة على القيمة المضافة",
-     "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1673",
-     "sources": [
-      "mofAR"
-     ]
+     "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1673"
     }
    ]
   },
@@ -1288,13 +1269,13 @@
     },
     {
      "type": "notice",
-     "ref": "Press report 2026-08-03",
+     "ref": "Transfer-fee department moved",
      "date": "2026-08-03",
-     "gist": "MoF document, not read yet: Ministry of Finance: Transfer Tax Dept Closure",
+     "gist": "The transfer-fee and indirect-tax departments closed 3 to 5/8/2026 and reopened 6/8/2026 at the Ministry of Finance, Corniche en-Nahr, Adliyeh roundabout, ground floor (moved from the Bechara El Khoury building).",
      "sources": [
-      "gnewsEN"
+      "imlTransfer26"
      ],
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcVhGbm1ZZ2NCXzZsQ3pJd1BZaTNydnc4bWd5UEZEaDN2Q014bHRQX3hXSy1Jd3BJMzN1QkhOV19pY0IzelNwMEJfNjhibl9oRThMNmZFZTZ5T0Z1QzR3NVluN25FYXIyWW1qZmlUUE1zTEdhNVh4Tlo1MzVrOGs3di1Odi00QW9SMDlubkhwcEpSaUM5VC1KV3JBR0ZGdFB6LU5oa2NfN2ctcGtUZlU5OEdyd3hSQm9KVWk2MVJB?oc=5"
+     "link": "https://www.imlebanon.org/2026/08/03/finance-ministry345-2/"
     },
     {
      "type": "decision",
@@ -1536,13 +1517,13 @@
    "branches": [
     {
      "type": "decision",
-     "ref": "Press report 2024-07-30",
+     "ref": "Land registry fees at LBP 1,507.50 (Jul 2024)",
      "date": "2024-07-30",
-     "gist": "MoF document, not read yet: قرار لوزير المالية بتمديد مهلة احتساب الرسوم على أساس 1507.50 ليرة للدولار بأمانات السجل العقاري",
+     "gist": "Land registry fees could still be calculated at LBP 1,507.50 per USD until 30/10/2024 at the Mount Lebanon (Jbeil) registry offices and until 31/8/2024 at all others, for contracts entered in the daily register before 1/12/2022 and contracts drawn up or provisionally recorded before 15/11/2022 (as reported).",
      "sources": [
-      "gnewsAR"
+      "elnReg24"
      ],
-     "link": "https://news.google.com/rss/articles/CBMisANBVV95cUxPckp0MjhmZTVvQzZSVEVBb19hZTdGNVF4X3J2WEwyTFRDTVdpcGZBMHlHUVB4a3BtTlJjLXhIRVVFa0l6TDBMQUswWDBJQmFJODBPMi1qblk2NTBZM1VlZ0NCQUpPdEVwOG9BX3BMdzFaUjl0Yzh0YXpBSUZXMEtyMnluTy14dmwtOUo1R2dWWk9GRl9mZXhhNE9MSUlsNGtjRTFOSVQxdjIyX3R3TFlueldpV3l5bmg1TDJmSHlxU1BRYU5rNWNsNS1BNXptb1E3Rzh2N2pYY1V1REw3dUs3UW9YSlZTZVF4QmhidHVmN0FXV245U2wzWmFaZ0JabXJZUE94UWdQRzVHYlhxS0ZLYUVncG5rRWphVzYzOUpjWU1MSXp6b0xSNFRHenNJZnZxWUFQQ3JEcFFxM2F4dGowYXFBZkU4eWhoNzJLeWRCeTZrcFdKazZtT1VMZjk1YVhXWUF5SXNwSXdrS25WSXBIRFV4NnBXTW1JdjFVbklwSXdSVWszQWJZY3lHU09PbS1LaV8wVzhpSUZzaDVOdklRby1WVWhBbzl1Q1ZQN2NkXzQ?oc=5"
+     "link": "https://www.elnashra.com/news/show/1678914/%D9%82%D8%B1%D8%A7%D8%B1-%D9%84%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9-%D8%A8%D8%AA%D9%85%D8%AF%D9%8A%D8%AF-%D9%85%D9%87%D9%84%D8%A9-%D8%A7%D8%AD%D8%AA%D8%B3%D8%A7%D8%A8-%D8%A7%D9%84%D8%B1%D8%B3%D9%88%D9%85-%D8%B9%D9%84%D9%89-%D8%A3"
     },
     {
      "type": "notice",
@@ -1553,6 +1534,16 @@
      "sources": [
       "gnewsAR"
      ]
+    },
+    {
+     "type": "decision",
+     "ref": "Decision 601/1",
+     "date": "2025-06-25",
+     "gist": "Amends Decision 363/1 of 27/3/2025: last extension, to 30/9/2025 inclusive, for valuing property subject to transfer and registration fees. Only contracts drawn up before 15/11/2022 and entered in the daily register from 1/1/2021 to 30/11/2022. For divided built property the registry uses the latest rental value in the built-property tax system.",
+     "sources": [
+      "iml601"
+     ],
+     "link": "https://www.imlebanon.org/2025/06/25/jaber-new-decisions/"
     },
     {
      "type": "law",
@@ -1692,12 +1683,12 @@
     },
     {
      "type": "notice",
-     "ref": "Press report 2025-08-21",
+     "ref": "Municipalities: 2023 mobile-phone fee shares",
      "date": "2025-08-21",
-     "gist": "MoF document, not read yet: جابر وقّع قرار توزيع مستحقات البلديات والاتحادات من رسوم الهاتف الخلوي بقيمة 2247 مليار ليرة",
-     "link": "https://news.google.com/rss/articles/CBMitwNBVV95cUxOb2plTTRjY0x1RnU4MElLVFQ4S3FvTDJ6bmtrNTA2MDJFOHhOUkRGSm54YUJNS25GLTZVTUdUU3cyeFlFUUhRbHZQN283N2o4eVdFeFY2MHFpTGtPQlIyb1dXR1E3eHBEaFROM2pIU0tCcjV5UUUtVlB5REtIUlhqckJMSHpTeGw1VHVvY3gzcFNCbEUzVzc5LVNmcFN5VDZXVkpsLWpVNy1ZY210YzdFNW9JWHQ2NWtXb2RLZDRWNERNRkl6ZlpFVmpLb2hnN0c5WEFOQ3g4OGFjZThmSmRVUU5PbXJIek5XcGh5NDJiVGtGSGMzUkpNMmVhWThWdzlzU2tQd3lYTE94cEtBZU11U3VDQ0gzdHFpQWtnNDk4NUhLSnQ1VDk1RnFEaVU3c0dZdUdzd1k1ZURVNnNxdk12M1VIOEs4dUhZeGIwckhHX0VUTlZRdHIzSG9yNG4yMXZhLWtFYjBNYk5GQTJSQTltR3QxbEhsT0tDNkJWSHE1c1VOU0J1aDJUNGFMQ3lXYWYxazlFdFQ3LVY3Y1dHRUFmMVM4aUxnRnZzVWh0ZU9FWkNIdllyaHFr?oc=5",
+     "gist": "Distributes the 2023 mobile-phone fee shares of municipalities and municipal unions: LBP 2,247,089,216,000, under schedules prepared by the Ministry of Interior.",
+     "link": "https://www.imlebanon.org/2025/08/21/jaber-municipalities/",
      "sources": [
-      "gnewsAR"
+      "imlMun25"
      ]
     },
     {
@@ -1776,12 +1767,12 @@
     },
     {
      "type": "draft",
-     "ref": "Press report 2026-10-20 (Libnanews)",
+     "ref": "2027 Draft Budget, Cabinet changes",
      "date": "2026-10-20",
-     "gist": "MoF document, not read yet: Budget 2027: an additional £14,000 billion, tax reforms removed and new benefits granted - Libnanews",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPamh5X0NrNG1wc1FkMHlMQjFQZ21iRGdpb2kxSWFQZjVuY0dzM1lCUGxqa3gwVTB1dkJlOHBkQzA0OGVRM3BDOEM5czJqM2d1d0N2SFpBTXRab0h6RWZZNC1nQk1ibWt5aG13NUF1Y09iOTFZOGZXSHZ5aGY0UjRpeDV2UHQ1UU9xS0w5VUVRMVpqejhodnZZbEtaX1gtWHVZeUp0MU8xcXk2QXNM?oc=5",
+     "gist": "2027 draft budget as amended by the Cabinet: spending up from LBP 614,945bn to LBP 628,868bn. As reported, art. 24 (offshore company shares), art. 37 (vacant housing) and art. 62 (port surpluses) were removed; a one-time option to claim back VAT paid since 1/1/2023 was added (art. 49). Not law yet.",
+     "link": "https://en.libnanews.com/budget-2027-an-additional-14-000-billion-tax-reforms-removed-and-new-benefits-granted",
      "sources": [
-      "gnewsEN"
+      "lib2027"
      ]
     },
     {

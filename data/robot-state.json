@@ -2077,68 +2077,68 @@
  "sources": {
   "mof-ar": {
    "baselined": true,
-   "lastOk": "2026-12-20",
+   "lastOk": "2026-12-21",
    "lastCount": 748
   },
   "mof-en": {
    "baselined": true,
-   "lastOk": "2026-12-20",
+   "lastOk": "2026-12-21",
    "lastCount": 26
   },
   "lrt": {
    "baselined": true,
-   "lastOk": "2026-12-20",
+   "lastOk": "2026-12-21",
    "lastCount": 1
   },
   "lrt-tp": {
    "baselined": true,
-   "lastOk": "2026-12-20",
+   "lastOk": "2026-12-21",
    "lastCount": 186
   },
   "lrt-profits": {
    "baselined": true,
-   "lastOk": "2026-12-20",
+   "lastOk": "2026-12-21",
    "lastCount": 310
   },
   "lrt-salary": {
    "baselined": true,
-   "lastOk": "2026-12-20",
+   "lastOk": "2026-12-21",
    "lastCount": 68
   },
   "lrt-capital": {
    "baselined": true,
-   "lastOk": "2026-12-20",
+   "lastOk": "2026-12-21",
    "lastCount": 51
   },
   "lrt-vat": {
    "baselined": true,
-   "lastOk": "2026-12-20",
+   "lastOk": "2026-12-21",
    "lastCount": 249
   },
   "lrt-bpt": {
    "baselined": true,
-   "lastOk": "2026-12-20",
+   "lastOk": "2026-12-21",
    "lastCount": 252
   },
   "lrt-inherit": {
    "baselined": true,
-   "lastOk": "2026-12-20",
+   "lastOk": "2026-12-21",
    "lastCount": 75
   },
   "lrt-indirect": {
    "baselined": true,
-   "lastOk": "2026-12-20",
+   "lastOk": "2026-12-21",
    "lastCount": 82
   },
   "news-ar": {
    "baselined": true,
-   "lastOk": "2026-12-20",
-   "lastCount": 62
+   "lastOk": "2026-12-21",
+   "lastCount": 60
   },
   "news-en": {
    "baselined": true,
-   "lastOk": "2026-12-20",
-   "lastCount": 34
+   "lastOk": "2026-12-21",
+   "lastCount": 36
   }
  }
 }
