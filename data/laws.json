@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-21",
+ "asOf": "2026-12-22",
  "laws": [
   {
    "id": "itl",
@@ -129,6 +129,18 @@
      "sources": [
       "pwcOT"
      ]
+    },
+    {
+     "type": "decision",
+     "ref": "Bank real-estate revaluation decision",
+     "date": "2025-08-05",
+     "dateLabel": "Aug 2025 (reported 5/8/2025)",
+     "gist": "Under Law 330/2024 art. 2, banks may revalue real estate acquired in settlement of debts through a sworn appraiser, taking 2024 as the first revaluation year; gains go to sub-account 103 and may not exceed market value. Rates to use (LBP per USD): 1,507.5 to 31/1/2023; 15,000 from 1/2/2023 to 31/1/2024; 89,500 from 1/2/2024 to 31/5/2025; BdL rate from 1/6/2025.",
+     "sources": [
+      "lbciReval",
+      "gnewsAR"
+     ],
+     "link": "https://www.lbcgroup.tv/infographics/lebanon-business/871179/%D9%82%D8%B1%D8%A7%D8%B1-%D9%84%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9-%D8%A8%D8%AA%D8%AD%D8%AF%D9%8A%D8%AF-%D8%A7%D9%84%D8%A3%D8%AD%D9%83%D8%A7%D9%85-%D8%A7%D9%84%D8%AE%D8%A7%D8%B5%D8%A9-%D8%A8%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D8%AA%D9%82%D9%8A%D9%8A%D9%85-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AA%D9%85%D9%84%D9%83/ar"
     },
     {
      "type": "decision",
@@ -624,6 +636,18 @@
      "sources": [
       "anbaaFeb24"
      ]
+    },
+    {
+     "type": "decision",
+     "ref": "Six extension decisions of May 2024",
+     "date": "2024-05-16",
+     "dateLabel": "May 2024 (reported 16/5/2024)",
+     "gist": "Extended: Q1 2024 C10 (arts. 41-42), Q1 2024 VAT return and payment, and built-property personal returns to 28/6/2024; Q1 2024 salary-tax returns to 30/6/2024; 2023 annual income-tax return with M18 and payment (was 31/5/2024) to 15/7/2024; lump-sum taxpayers' e-filed F1, F3, M7, M18 and 2023 tax to 25/6/2024.",
+     "sources": [
+      "chk6dec",
+      "gnewsAR"
+     ],
+     "link": "https://checklebanon.com/?p=95705"
     },
     {
      "type": "decision",

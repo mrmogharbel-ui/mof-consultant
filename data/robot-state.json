@@ -2072,73 +2072,80 @@
   "5c67758b1bc491": "2026-12-19",
   "d4346543621ee9": "2026-12-20",
   "b49f9e98777e45": "2026-12-20",
-  "714d4ac60bde84": "2026-12-20"
+  "714d4ac60bde84": "2026-12-20",
+  "89bbefa68ec65c": "2026-12-22",
+  "fad2526e3b3e5d": "2026-12-22",
+  "7fe1e719f0c46d": "2026-12-22",
+  "a22736538d35ef": "2026-12-22",
+  "50f61c61eb6a51": "2026-12-22",
+  "122f7c4b81cf17": "2026-12-22",
+  "107ebdd7cafe52": "2026-12-22"
  },
  "sources": {
   "mof-ar": {
    "baselined": true,
-   "lastOk": "2026-12-21",
+   "lastOk": "2026-12-22",
    "lastCount": 748
   },
   "mof-en": {
    "baselined": true,
-   "lastOk": "2026-12-21",
+   "lastOk": "2026-12-22",
    "lastCount": 26
   },
   "lrt": {
    "baselined": true,
-   "lastOk": "2026-12-21",
+   "lastOk": "2026-12-22",
    "lastCount": 1
   },
   "lrt-tp": {
    "baselined": true,
-   "lastOk": "2026-12-21",
+   "lastOk": "2026-12-22",
    "lastCount": 186
   },
   "lrt-profits": {
    "baselined": true,
-   "lastOk": "2026-12-21",
+   "lastOk": "2026-12-22",
    "lastCount": 310
   },
   "lrt-salary": {
    "baselined": true,
-   "lastOk": "2026-12-21",
+   "lastOk": "2026-12-22",
    "lastCount": 68
   },
   "lrt-capital": {
    "baselined": true,
-   "lastOk": "2026-12-21",
+   "lastOk": "2026-12-22",
    "lastCount": 51
   },
   "lrt-vat": {
    "baselined": true,
-   "lastOk": "2026-12-21",
+   "lastOk": "2026-12-22",
    "lastCount": 249
   },
   "lrt-bpt": {
    "baselined": true,
-   "lastOk": "2026-12-21",
+   "lastOk": "2026-12-22",
    "lastCount": 252
   },
   "lrt-inherit": {
    "baselined": true,
-   "lastOk": "2026-12-21",
+   "lastOk": "2026-12-22",
    "lastCount": 75
   },
   "lrt-indirect": {
    "baselined": true,
-   "lastOk": "2026-12-21",
+   "lastOk": "2026-12-22",
    "lastCount": 82
   },
   "news-ar": {
    "baselined": true,
-   "lastOk": "2026-12-21",
-   "lastCount": 60
+   "lastOk": "2026-12-22",
+   "lastCount": 57
   },
   "news-en": {
    "baselined": true,
-   "lastOk": "2026-12-21",
-   "lastCount": 36
+   "lastOk": "2026-12-22",
+   "lastCount": 38
   }
  }
 }

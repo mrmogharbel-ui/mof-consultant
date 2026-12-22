@@ -1,6 +1,83 @@
 {
  "items": [
   {
+   "id": "89bbefa68ec65c",
+   "found": "2026-12-22",
+   "source": "news-ar",
+   "sourceName": "Google News (Arabic): Lebanese MoF decisions",
+   "kind": "press",
+   "title": "وزير المالية يحدد أصول استيفاء رسم خروج المسافرين جواً وبحراً - Elnashra",
+   "url": "https://news.google.com/rss/articles/CBMisANBVV95cUxQTVExRW5HOTVJbjVzclI3b3VqbmVTa29WeW0wRExqbXNiUnRXUk0yUEFHSnkxNk1RSU1IVFZfMWVOaFdPNDhtYWQySVRYZi1WXzV4c3Q5VjBpaXMza200TlRreFZpek02OHJoOW1wSUdjZW13VzRkdlphck5TX2p4SzUxTE9rNEtYVTdCdWlUaGtPY0RjM1F5RUstNkV2SDlkMExzWDI2V2N3c0pDRmF1WlB6N0Y1b2hEbmNIaUpONDFzVEJ1a3k5YlpPZDVObWgxcW92V1lCemVPbkc0cHNwNHR3Y0QyOGxHclFnSjByYmswb0dublIzdmh0RU5pWml4U3ZvUF8xRFhqYWFRSlJrQ0FZRzFXb1JIOEdwUVNBWDRGX2N3YlFBd1llRFMzNURyRmlfTlFfM21rV1VuTkFvVHhnUFRhckFCTllucGZfQlo3ZGltamNSc1drWEhVTUl0NC1qRkc2djNhZHZ5a1dpdTh3M0RocU14ck45SGxlaU5sWXl6QTdZazJhRW1zUExNcHJ6cUE3dF9IOHg0SjhQQ1Q5SDZSdms3NTZuRFp4Qlc?oc=5",
+   "shown": "2026-07-24",
+   "status": "in-library"
+  },
+  {
+   "id": "fad2526e3b3e5d",
+   "found": "2026-12-22",
+   "source": "news-ar",
+   "sourceName": "Google News (Arabic): Lebanese MoF decisions",
+   "kind": "press",
+   "title": "بدء جلسة مجلس الوزراء المخصصة للاستماع إلى تقرير وزير المالية بشأن موازنة 2027 - Elnashra",
+   "url": "https://news.google.com/rss/articles/CBMisANBVV95cUxNOWhxaDM1QkZySGEyVUZ4TmZUWENoQVRNZ1M1UUtHNnlvNTlUTU9SdVAydjM5QVBpS1E2WlpPTEVibWpKblEwWGdsNkNzRGp2eE9oLXhTSHZITFJlejZsc1FvZThFOFQ3b0tua3FxeDE2WGhGa0hPUnZWZDgwaUNjdUxzeTVEcHFZYlpYWFpZaFhhZUtRZnFqRmhXMUplUDZub3BrU3RCWExoRnBvTnNNMUF1bWpNX2NaUUVyMFFDRHN4ZlJPNnhfRm5pdFJER1ZPZ1FBNUtrUFFPajlWWWx2bGRudnFFTWlmbmxJajlpMEhENnUyc2xuN3VraTllV1ZpODVwb0VTaF9IeXJoUzAtSVJxWG02eVpzckU0aGgyS2otYV9jSi1WVHFRYjJPYU5RVjJReHVFSEhUdFcwYlVBZnZBSlV6X3RZNVdtSjJHSFhOc19FOWdqMXEybmlvRG90a1FyemRsOGZJdEdhOUVqRUg2c2lCcFVPeDVQMS1vUlBtbGNfZTNWY2NKQjNlNWxxeEtnUDVLRGduQ2xiTnFGcmYxVV9LVkF5RW1kbXFSMUo?oc=5",
+   "shown": "2026-09-08",
+   "status": "skipped"
+  },
+  {
+   "id": "7fe1e719f0c46d",
+   "found": "2026-12-22",
+   "source": "news-ar",
+   "sourceName": "Google News (Arabic): Lebanese MoF decisions",
+   "kind": "press",
+   "title": "6 قرارات لوزير المالية تتعلق بتمديد مهل وتصاريح - Elnashra",
+   "url": "https://news.google.com/rss/articles/CBMilgNBVV95cUxPZmpqZzRjVXFBRGFJSF9OVkZxLWRPeWRoQ0tyeG5vNFR5MlZsenpkd3R2VmpIWmhNVHJlQWhPTEtjN2FkcFZGNk0yRUtHRkNjcEY5X0ZHQmtPVnJjVTQyMzJSN2Zzb0VGWWw5QlIzMnpwZWQySnI2OExlMUh4RE9Fd1VuT1lHVnhDOGFuSEtfd0JUSFY0VlYwNmdDQTBaYVBUcEpaeUV6V3NLWkI1bXlFX3pOZ3pmZXFiZ2FnTFFwYWNsTGhhRmVIYnhpcU9wV09uSlkweENmRzZuQXNqZW9PcWR5S0FuV2Z2QktsUVBjSmlmbW1idUU4MTdMV2padzFkUkNiUDIweHhLQnVqZ3dmV1hYckdWYkNBaGNaSlZDR1hUd1Vxc1o0a3I5VmNsMGxJTUhiSUJTQ241MXdCWm1kOVgtZ3lFa3NCU0xRVUtuXzFlT1FKR0xkWE43azE1NmpIRTJmbFhLREQwcW5iSzIwdU53aWx4cU80RnZnRGxyTWhfc1ZoNDJ5SmFtWnJVTXdtS2trb1BB?oc=5",
+   "shown": "2024-05-16",
+   "status": "in-library"
+  },
+  {
+   "id": "a22736538d35ef",
+   "found": "2026-12-22",
+   "source": "news-ar",
+   "sourceName": "Google News (Arabic): Lebanese MoF decisions",
+   "kind": "press",
+   "title": "قرار لوزير المالية بتحديد الأحكام الخاصة بإعادة تقييم العقارات المتملكة إستيفاء لدين من قبل المصارف - LBCI Lebanon",
+   "url": "https://news.google.com/rss/articles/CBMi5gRBVV95cUxOUldGVW1YMW03b01DbWo4RkRNVmJtS3RmNktseE5lU0J0ZVk4ejlIOVYzbWRCZ2lRZjN2MDg1cjhEQlkwVzA3RURRbmI5OUxZTzMtdjNoTVJUWVBKWVBrbjgyTFh2R0diaGtKR1pyMzNkbVVCRjFESWt5cTFORU9oWWxIZXcwRlg4Y0hLOG1BX0x4bmVxWXJCaFFocVY5d201dlJEUXUwcml4aENPU3JpSTdDaUVhajJHaFQzV3lDZUNIcFRaSnM4TFdVZmZJV0Zab3dOeFExUk12T3BCcGlCdFhlZGJwaTFScTJxOTM0X0ExNnk5allYZ2lVakZfX2FqS1hwdmZISDlrY0RCQUhPU3hLU0pncVJMZDlENjBreDJvSVAtMDVjSGdpNU1FeHBvVHprSTBxMHVYWF9CV0RaWThFbS1YanRCRGZKNGJWTW1vakNHbDB4endvRnVEcHNoSEMybGxLamV3V0EtLUlkLWlMdlZkd3pfTnVlN3VGVmVQbmxESlJ2YlJEay1vSEtJYlVlUGFxc3kzd1oyeFp1SU91dzFqNXdlODUzYUJKNnpkTlB5ZFZ1bk5qdTVqQkNobU9TOXZFbG1kbUVRdXB0SU00bnd3TEJwRXI3cEdPNWxaV085WmdEclpBTWx5dWg2bDhmQTlOSUgwY0xZNWg4WGN1U05ud1hUWW1hbVo4YU5RX3lEYmJPaVFINk5IdFB4NGdUS1FPQjh3R2gxRzFBMXdEbFJBbEpVRXU5bEtWMlhrZUJEeGdnaTZlejJKRFQ1cjhqYjdZMkYzcldnTUh6SzhqaTJNdw?oc=5",
+   "shown": "2025-08-05",
+   "status": "in-library"
+  },
+  {
+   "id": "50f61c61eb6a51",
+   "found": "2026-12-22",
+   "source": "news-en",
+   "sourceName": "Google News (English): Lebanon Ministry of Finance tax",
+   "kind": "press",
+   "title": "How to Inquire About Taxes Online in Lebanon? - وردنا",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZUlCVU5zWHFCNlBlT3J2OUxKNVQtYl9ISlo2N1kycG4zZVFHZ2J0VXBWVnh3SzF1bHdPQkJscHRBSFlhOFktX2stQkNmeng4UWc4MVBKNnYwYTEtdnFCUldvU1doc09rYWJXZm1peVRSUEN6cEhXTHk2a3plZmxZU2ZfdG1GRGtTOVV6SW0tOHUwQQ?oc=5",
+   "shown": "2026-09-09",
+   "status": "skipped"
+  },
+  {
+   "id": "122f7c4b81cf17",
+   "found": "2026-12-22",
+   "source": "news-en",
+   "sourceName": "Google News (English): Lebanon Ministry of Finance tax",
+   "kind": "press",
+   "title": "Automatic exchange of bank data with Switzerland from 2021. Shared information will cover tax matters - Businessnews.com.lb",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB5dGplZkhGdHZmV085Zk5ENENfRGZZRXZFM1c3NXpWRWwxN3FhTmRtUU1kWFhfWVpycEtoaExyZ2VuMTNEc3l6cVdQbFR5TWxBdnNkdFRxWV82b0VUYVRoeXlnajRxRW9VaTF1RndTckFfSWdVa01ndmt3RQ?oc=5",
+   "shown": "2019-12-13",
+   "status": "skipped"
+  },
+  {
+   "id": "107ebdd7cafe52",
+   "found": "2026-12-22",
+   "source": "news-en",
+   "sourceName": "Google News (English): Lebanon Ministry of Finance tax",
+   "kind": "press",
+   "title": "Online tax payment soon. Pending agreement between banks and MoF - Businessnews.com.lb",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9pcGF6bzN6TF90dzltVXRIdUpsTWNGSDRBM3I0R0U2bUduLXpDRkpHVlY4bVhjVFQxX1VQRV9qWVczQU03emVNMEN4V0hnTnZZT0FMN1dWWVZ1V2JpclhtM09zZkU5QWN3QkhUY2NsY1F2OWFSa01YYUh5VQ?oc=5",
+   "shown": "2013-05-15",
+   "status": "skipped"
+  },
+  {
    "id": "d4346543621ee9",
    "found": "2026-12-20",
    "source": "news-ar",
@@ -1530,5 +1607,5 @@
    "status": "in-library"
   }
  ],
- "lastRun": "2026-12-21T04:36:14.474Z"
+ "lastRun": "2026-12-22T04:36:06.770Z"
 }
