@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-22",
+ "asOf": "2026-12-23",
  "laws": [
   {
    "id": "itl",
@@ -988,6 +988,16 @@
       "mofAR"
      ],
      "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1656"
+    },
+    {
+     "type": "decision",
+     "ref": "Press report 2024-10-08 (fines settlement)",
+     "date": "2024-10-08",
+     "gist": "MoF document, not read yet: قرار لوزير المالية يتعلق بتحديد أسس تسوية غرامات التحقق والتحصيل المفروضة",
+     "sources": [
+      "gnewsAR"
+     ],
+     "link": "https://news.google.com/rss/articles/CBMi3wRBVV95cUxQajFKUmV4WGM5Umd0M2VtX0ZISC14LVE3RExDVS1SOW9HMGtlbjFmWEplZ3ZxYklzR3pFT3M5d1gtdTUwVm55eWs5bGVheG1YRldCRHlKaElRV2xBM1BYUktKeWpSUnpEakdJejUyVEx4OHZYZENCSkVfRzBQeFdYUWgxeUs3VG94ZXRXTTAxYjNsVTh5NnNNU05yRWRfSHNNRnNVOEpxNTlLNnUzU3piVW5pc3hPLTVMMFR1SDJCaERXS01RX0VMWFV3a09ESmpvUnFyTlAwbUJhVGxUazVRWi15emd6c3hjamtsRHlkTEMyYmtsMDVfaFhtSmoxeGF3bzZaQW85aGhYWE4wZkxtdnFSNGw5UHBxVXoxSHZRV2JOVHdXWTBpS2F5U1o2T0VzOU0tLWhOamtzWjV6aXZpLW9qQkdlNmFlVHBKSEFpZ3hPUXFjSnZWR2pIdXNFNmw2OU10WC1uVnM5VVdpUkw0eWxyaEk2OUFqdkVxYjhBN1cxblEwNGRfRjZFVkNHOEpvUHZudnY0VUVpemxPZmlvV1IwNzFvVm1CMFZ5NFZiYU1zOVZUOGFkUllYTGdsdEVDVTlwcll0ai1jejk5dmNDYzZlUi1VRkpOdlRsMkpyV1hKZVhMbzZFZWlYLU83NmpzRFdHUFJxR3VGZFpIZWhITWJfZXVzQmZsdEhBNkRDWFprUVdlQkpqUU9tVkI3N0F3SmFUek1KMWtyWlFtSmtTdTJrREI5OVJKQ1RxdGFSTVROaHhDRmlnY29qWW1IdFNIYVlvNjlrX0RDWllSajk4?oc=5"
     }
    ]
   },
@@ -1609,6 +1619,18 @@
       "mofAR"
      ],
      "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1637"
+    },
+    {
+     "type": "decision",
+     "ref": "Real-estate deadlines suspension (Mar 2025)",
+     "date": "2025-03-11",
+     "dateLabel": "Mar 2025 (reported 11/3/2025)",
+     "gist": "Legal and contractual deadlines in real-estate matters are suspended from 8/10/2023 to 31/3/2025 inclusive, including the 3-year deadline to register sale contracts and irrevocable powers of attorney before the fee doubles (2019 Budget art. 53), the 6-month deadline to declare new buildings and the 3-day fee deadline to keep registration priority. Deadlines already running restart on 1/4/2025 for their remaining time; those that began during the suspension run in full from 1/4/2025.",
+     "sources": [
+      "lbciReDeadlines",
+      "gnewsAR"
+     ],
+     "link": "https://www.lbcgroup.tv/news/lebanon/842686/%D9%82%D8%B1%D8%A7%D8%B1-%D9%84%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9-%D9%8A%D8%AA%D8%B9%D9%84%D9%82-%D8%A8%D9%85%D9%87%D9%84-%D9%85%D8%B1%D8%AA%D8%A8%D8%B7%D8%A9-%D8%A8%D8%B4%D8%A4%D9%88%D9%86-%D8%B9%D9%82%D8%A7%D8%B1%D9%8A%D8%A9/ar"
     }
    ]
   },

@@ -1,6 +1,39 @@
 {
  "items": [
   {
+   "id": "2c1c6796b1fc23",
+   "found": "2026-12-23",
+   "source": "news-ar",
+   "sourceName": "Google News (Arabic): Lebanese MoF decisions",
+   "kind": "press",
+   "title": "وزير مالية لبنان يكشف لـCNN الاقتصادية مصير رواتب القطاع العام وإعادة الإعمار بموازنة 2026 - CNN الاقتصادية",
+   "url": "https://news.google.com/rss/articles/CBMingVBVV95cUxPa3Nhb2REbS1WS0xCMmMxR3RjT1BxNENSaWg5R01VTlNDUkJ1ZUVUWGNJMnVqTHUwcWVPOXF5dHgwT2lNWEFGb2E5RlBMT2lDMWJKUTllWVJjQk9HSkJ5SFlLbDZCRFV3bU16cGkwR2RKUXdvMHQydF9pZ3lnODdPb29WUFB1MC1ULTl2MWxYcmpiVGNCU21IS3ZWMTN4cWNzaE1LU3JNWlBsOTdDSFdUd21ZRHpBOE02SXU5UW1PeUVmb1JWS3RBeHg4Z3MzRTZrdzhVTDc2eFBKcFRZVUVCdHZrRmxZbUlUQVoxYjRkN0szSEUxVWZURm1kM0lSM0pmLUplUlNxRDZNbHhqbGRfcHYtcU9TZXVrelRzMlNTd0FINHBpaElSX0hrTGxMdGdDQVI4RVRHc2FybW9VbnNVMHI5YlhNRUl2R2k0VzZGLWlnSHpyXzlGcnJGSEJYZzI4QjlWaFpJQ3JPT282R0s4WkUxTG94VTRaNWhSX1QycUg4ZEhqelZwZWVrQ3BTZWtUTlVHMTlmdTFnRnVjLTVqS1ZaWDZtMUdXZFZMV3RERFFpajZxX1JYd0VkcW1FM0NsMDZjNXpIM1dmRjc4TzBMVTZqYkVEdEtJZ0tadUpESEhWQ1FNNHlSa0RDRWgta1Bnd1E1Qm1iOExwX2V2Z0RsOVFmei1Rdk44eEhWaDRzcEFTOXpPVVZyNHhMMWYxSzgwSGRaR21ZbHRmMW02UXpQMVpYeGZwUjJPNDliR2NnS19qclhrdExMNHQ4MjMyOUJuVkVPcVFtWS0zYzlKQXJJMmplQUNGcjVGaDBsOTlMaUdQR1AyZHFWbEJRdTYyUldkdTJjYThfRHlCbjQtXzdiclN3NlRfMU9YdG5HX3Zn?oc=5",
+   "shown": "2026-02-02",
+   "status": "skipped"
+  },
+  {
+   "id": "25897163c2dab5",
+   "found": "2026-12-23",
+   "source": "news-ar",
+   "sourceName": "Google News (Arabic): Lebanese MoF decisions",
+   "kind": "press",
+   "title": "وزير المالية أصدر قراراً يتعلق بالمهل المرتبطة بشؤون عقارية - Elnashra",
+   "url": "https://news.google.com/rss/articles/CBMitwNBVV95cUxOWEY2bmVZODZIYlloUXJoaW1TeTZ3aFlRbUFyMUN3cy1LTTJQQThyZlZjNEh5am1PME8wY1JiLXZzLWlIY3dFY2lWZHpKVXhIWjItSTl5Tm5tTE0wMWVGOVRHUF9yRERlZjhmQXl5T3ZXRUZWTGhFbXN3cE9sZlFRUGZFeHlQTk80QlRVVldScVgzN0VDZ3pKN21WdXB1cUhscWpTc3pxaWRmVGdXcjVTMWEwZF9NTHlPRjlLdGhwMktRdVhrbUItLXBjRXU5SnVIZEt3eUN5Q2FXSmF6N2ttbllNX1pyV0NPZ0hpTGMxd1dhOV9OTUtpb3UtR1ZHcWJycEVsdnNDWTdJMENrTmdlVm9jcldZd3hTNmt6endaVWZxT0ZlMU5GbkxzbjBjLVRuUUg1QVBPRzNab0hzcnRJLXdXY1ktUTlMdV83eXBvMWdubUlFaTE3em1nbTFGZmhRaUZNWmxkUGo3c2ZTWnJqbDBPdV8xdXJwdnRPeGNoUGhZcF91TGoxSENSUU5HM2d5bGVrSE1RZ3JxZVR5aWU5V1h1RC1Kd051VlEzcHJwT2YxT0dpTTRv?oc=5",
+   "shown": "2025-03-11",
+   "status": "in-library"
+  },
+  {
+   "id": "840bbc987676d0",
+   "found": "2026-12-23",
+   "source": "news-ar",
+   "sourceName": "Google News (Arabic): Lebanese MoF decisions",
+   "kind": "press",
+   "title": "قرار لوزير المالية يتعلق بتحديد أسس تسوية غرامات التحقق والتحصيل المفروضة - LBCI Lebanon",
+   "url": "https://news.google.com/rss/articles/CBMi3wRBVV95cUxQajFKUmV4WGM5Umd0M2VtX0ZISC14LVE3RExDVS1SOW9HMGtlbjFmWEplZ3ZxYklzR3pFT3M5d1gtdTUwVm55eWs5bGVheG1YRldCRHlKaElRV2xBM1BYUktKeWpSUnpEakdJejUyVEx4OHZYZENCSkVfRzBQeFdYUWgxeUs3VG94ZXRXTTAxYjNsVTh5NnNNU05yRWRfSHNNRnNVOEpxNTlLNnUzU3piVW5pc3hPLTVMMFR1SDJCaERXS01RX0VMWFV3a09ESmpvUnFyTlAwbUJhVGxUazVRWi15emd6c3hjamtsRHlkTEMyYmtsMDVfaFhtSmoxeGF3bzZaQW85aGhYWE4wZkxtdnFSNGw5UHBxVXoxSHZRV2JOVHdXWTBpS2F5U1o2T0VzOU0tLWhOamtzWjV6aXZpLW9qQkdlNmFlVHBKSEFpZ3hPUXFjSnZWR2pIdXNFNmw2OU10WC1uVnM5VVdpUkw0eWxyaEk2OUFqdkVxYjhBN1cxblEwNGRfRjZFVkNHOEpvUHZudnY0VUVpemxPZmlvV1IwNzFvVm1CMFZ5NFZiYU1zOVZUOGFkUllYTGdsdEVDVTlwcll0ai1jejk5dmNDYzZlUi1VRkpOdlRsMkpyV1hKZVhMbzZFZWlYLU83NmpzRFdHUFJxR3VGZFpIZWhITWJfZXVzQmZsdEhBNkRDWFprUVdlQkpqUU9tVkI3N0F3SmFUek1KMWtyWlFtSmtTdTJrREI5OVJKQ1RxdGFSTVROaHhDRmlnY29qWW1IdFNIYVlvNjlrX0RDWllSajk4?oc=5",
+   "shown": "2024-10-08",
+   "status": "new"
+  },
+  {
    "id": "89bbefa68ec65c",
    "found": "2026-12-22",
    "source": "news-ar",
@@ -1607,5 +1640,5 @@
    "status": "in-library"
   }
  ],
- "lastRun": "2026-12-22T04:36:06.770Z"
+ "lastRun": "2026-12-23T04:35:50.233Z"
 }
