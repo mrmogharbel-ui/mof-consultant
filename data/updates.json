@@ -1,6 +1,28 @@
 {
  "items": [
   {
+   "id": "807a68cfc4c6b2",
+   "found": "2026-12-26",
+   "source": "news-ar",
+   "sourceName": "Google News (Arabic): Lebanese MoF decisions",
+   "kind": "press",
+   "title": "إعفاءات وتنزيلات جديدة في رسم الانتقال... قرار من وزير المالية - https://www.akhbaralyawm.com/",
+   "url": "https://news.google.com/rss/articles/CBMi8wNBVV95cUxNR2xxNWhiTS1QUEhmTUxWSmI1OVljWGkwNG5GNEc3aWF4RnllcWNaMEVYWjY0VHlsUUpnOWpyZUUtM3NBQ2NCQW5zTHVsVUU1V2g1RUd3ZkJuNXJmVHUzRzdqeDFhaVlRbGFBYlNzc3g1SkRaejZqRGZ6M045WC14NnRtMkZnaGUyNTBDaGUxNUV4eW85SFhKMi1waVZJcUdsaVBCMWhyVUpHYTA0YVpjckVDU1B2cm5SNk9xc3FyLXdtNmo3aWFUY1cwdEMtdm8xY1hSWWZDWnJXb3Iyb0FDdXRMNC1Qc1VmQUptdDVvSTRUY2NPX1E5ckVlMDZPT2tzbjNTTXQzOVRoUmFkRlFxQUNST242eU53Ynl2STZ6VlE3NmhNa2ZIeWszZjZrVThsNFoySm5tYXl4UDlXdk9fVDV6UnhxME9YcVVKUTg1cHI1MnF4bjFVeG9WX3NtNmo5ZFFJRzQ2bDJ4Q2ZDdUJOV2VXcWhUa1hZNnFQU1ZmRWQyVXA2aC16R3J2ZVF2bGMyT1dlRmxKX0tVWHFWdnpzRGZLX0lFdGtlU3NPdDFnNmxHM2dkbkxha1UwWDZKeUhzVG83T0swbmNXNDRRRzdfWUNSb0dpc0lTSm9HTzdVdFFOVjA4dnV2RDd6Z2JKdFpmd0k0?oc=5",
+   "shown": "2026-09-28",
+   "status": "new"
+  },
+  {
+   "id": "388273ca6faa29",
+   "found": "2026-12-26",
+   "source": "news-ar",
+   "sourceName": "Google News (Arabic): Lebanese MoF decisions",
+   "kind": "press",
+   "title": "3 قرارات تتعلق بتمديد المهل أصدرها وزير المالية يوسف الخليل - صوت بيروت إنترناشونال",
+   "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxPQko3MzlfdGh1endwc1YweHFVeE5XYVJSdHBKLU5fSWNiNXgzN1RnYm5YNUgtb2F0TXFmaTVUZnROU3pTSjRTRFpyMHppVDdnLWM2elVzWms0ZXliS0ZKVmhOYnZ5UjZCejRQbHpFTXNXMHY2bEM5OU0zMWt1Yk5LU0RudE4zdndvMGpfbVd5WTdNbWxSNlBPbUNCbXVEVjVEREQyN2laU25FTzJKelp5VF8zQ1hyeW9KbzBNc2piX0NHXzFJMjN1SzR4NHhpaEZuai1JMjBWd2FQZklrZ2NYWXg4ajNzZmtvT0U1TXZndzRyTnFxdmx2WHVDQnZQUHBHSFM2QmV1OWE0UHdBSkhOcVFZSWpQb2JuNlRlYjZJM3A3WlF2MHlLeUZmcWJtNjBnQkVXVFVXX1pyelFLaW9oNFpJMFAyTFIwSkFpUlVMRG9lREZvY2FKOXJIZXY?oc=5",
+   "shown": "2024-08-01",
+   "status": "in-library"
+  },
+  {
    "id": "ef71b4d57068c0",
    "found": "2026-12-24",
    "source": "news-ar",
@@ -1651,5 +1673,5 @@
    "status": "in-library"
   }
  ],
- "lastRun": "2026-12-25T04:36:00.715Z"
+ "lastRun": "2026-12-26T04:36:01.666Z"
 }

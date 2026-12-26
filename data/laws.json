@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-23",
+ "asOf": "2026-12-26",
  "laws": [
   {
    "id": "itl",
@@ -1321,6 +1321,16 @@
       "mofAR"
      ],
      "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1640"
+    },
+    {
+     "type": "decision",
+     "ref": "Press report 2026-09-28",
+     "date": "2026-09-28",
+     "gist": "MoF document, not read yet: إعفاءات وتنزيلات جديدة في رسم الانتقال... قرار من وزير المالية - https://www.akhbaralyawm.com/",
+     "sources": [
+      "gnewsAR"
+     ],
+     "link": "https://news.google.com/rss/articles/CBMi8wNBVV95cUxNR2xxNWhiTS1QUEhmTUxWSmI1OVljWGkwNG5GNEc3aWF4RnllcWNaMEVYWjY0VHlsUUpnOWpyZUUtM3NBQ2NCQW5zTHVsVUU1V2g1RUd3ZkJuNXJmVHUzRzdqeDFhaVlRbGFBYlNzc3g1SkRaejZqRGZ6M045WC14NnRtMkZnaGUyNTBDaGUxNUV4eW85SFhKMi1waVZJcUdsaVBCMWhyVUpHYTA0YVpjckVDU1B2cm5SNk9xc3FyLXdtNmo3aWFUY1cwdEMtdm8xY1hSWWZDWnJXb3Iyb0FDdXRMNC1Qc1VmQUptdDVvSTRUY2NPX1E5ckVlMDZPT2tzbjNTTXQzOVRoUmFkRlFxQUNST242eU53Ynl2STZ6VlE3NmhNa2ZIeWszZjZrVThsNFoySm5tYXl4UDlXdk9fVDV6UnhxME9YcVVKUTg1cHI1MnF4bjFVeG9WX3NtNmo5ZFFJRzQ2bDJ4Q2ZDdUJOV2VXcWhUa1hZNnFQU1ZmRWQyVXA2aC16R3J2ZVF2bGMyT1dlRmxKX0tVWHFWdnpzRGZLX0lFdGtlU3NPdDFnNmxHM2dkbkxha1UwWDZKeUhzVG83T0swbmNXNDRRRzdfWUNSb0dpc0lTSm9HTzdVdFFOVjA4dnV2RDd6Z2JKdFpmd0k0?oc=5"
     }
    ]
   },
