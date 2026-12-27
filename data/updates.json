@@ -1,6 +1,28 @@
 {
  "items": [
   {
+   "id": "254d116153321e",
+   "found": "2026-12-27",
+   "source": "news-ar",
+   "sourceName": "Google News (Arabic): Lebanese MoF decisions",
+   "kind": "press",
+   "title": "قرار جديد من المالية: إعفاءات ضريبية جديدة لمالكي العقارات غير السكنية - https://www.akhbaralyawm.com/",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5EbHVlVXFfdnV4UEswdVVmei1Va1NwOGk5aVlIRDJIMWUyVnBySF9maTRfcTVkbXNWWmRHcFFLY1FjNWxBd25iSE5RTWI2blBsVEE?oc=5",
+   "shown": "2026-01-27",
+   "status": "in-library"
+  },
+  {
+   "id": "5730fd52ea3ca6",
+   "found": "2026-12-27",
+   "source": "news-ar",
+   "sourceName": "Google News (Arabic): Lebanese MoF decisions",
+   "kind": "press",
+   "title": "«الفاريز» وقّعت العقد... و«الماليّة» تنتظر قرار الديوان: التدقيق الجنائي ينطلق خلال أيام - Al Akhbar",
+   "url": "https://news.google.com/rss/articles/CBMihgVBVV95cUxPQmgyUXI3QTc3eU5GWTJFV1ZuWDFsb2tLbTFUQ042UUdxbVhqV25ubjdLQlVsTFlyQU5VaHZaUTdSanBvT19kbjVQSjF2b1hQNHp2YVQ3UFliWk81cVhPR0N0YUJfbFh0VmtoLUh0XzVXV1VFN0RWNGkzTHNLY1VXU1pEcFpvM3d3Mk0tSERiYUVxdVNRNXJra1gzY1piTGxCWk81UHh0SXp4dFBFTnlnZ2JrckVvZ3NPTWdsTUpHOGJxSW5NcXZvTHFiX2Vfb1RpZkhyRG5oRlVDeGJIUlJXcXZLNFpxVDRicUFrR29tSWdOTTNDZzI5cTZLMldnT2NhZGZMdGx0eUVpSXhGM25rRlQ2blBOTFpLOEpfc0xWWmU5TlJLZXhoMXZsQWdBZXdSbjRJd2lKVDM4Mk5qM1Bya2JwOUNfVmtmV1pPWlllbXBFa0N3eVJ1bmdFaWZUbWN5V291c2ZJT2VIblNLYzYxdUxfUE00NjVKakR0VDVGYVFIV3RCd2RNRGk0VlA0SERJemZFWVBkWjdxQ2oyLWsteHNfVVJsNHhjY210MlZUdVN3Nmt6a2UyZXZWOVBpR0RwUF9KZHNHaHd5eHpWaXMyUlJ4RDU2UkZ1bnhzMEF5MG92VWdqSkx2clRlTEIyU3JaYmdOak9VTUpvYk9MU3F1dFo3bGpFS0ZaM0FvNWREU0FNUEhnanFCSTYyMUpTZ3VBdWdUbnZ6Q0Q2NUhVNU5PODBiUS10WklaNUtNWFJOR2dNMXMxdFk5OUJ1UmdpS3FIM01BNEVpaEtORzdLM0NhWWlWc1N6eXYyYk1tUEx6d0pUal9LbFk5YjYzaWJGcFo4cFdKVTNn?oc=5",
+   "shown": "2021-08-30",
+   "status": "skipped"
+  },
+  {
    "id": "807a68cfc4c6b2",
    "found": "2026-12-26",
    "source": "news-ar",
@@ -1673,5 +1695,5 @@
    "status": "in-library"
   }
  ],
- "lastRun": "2026-12-26T04:36:01.666Z"
+ "lastRun": "2026-12-27T04:35:59.574Z"
 }
