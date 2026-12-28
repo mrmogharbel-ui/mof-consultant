@@ -1,6 +1,28 @@
 {
  "items": [
   {
+   "id": "baa79a35ed217b",
+   "found": "2026-12-28",
+   "source": "news-ar",
+   "sourceName": "Google News (Arabic): Lebanese MoF decisions",
+   "kind": "press",
+   "title": "قرار لوزير المالية بتمديد مهل عقارية - LBCI Lebanon",
+   "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxOdzdwUS05dVl2Um95TzdNeUdJcVd3UjJTMWc5X2tmM0x3QjNHbmowVlVnaTFOS0NjR2FLVmZrNktKZXBkaFZPVXhCZmtmX2FlRVFlUjU5b3BfdjB0akE3Y1AtX0RLMEFHMGRlcDY2Zlh5eE9JcjdkV2dPVHhoM0MxTDZDU2NJdElPemZLUUlhRGpzY3NoSjNxU056MG0tbXhFd2MxRDdkdnpfcnQtczhObVJvc0F1WlVWSDJmQkpCM2E1WU52QTA3eTBDUkJoMVM3QV9fOVRFMVZVMlVENEx1c0FJRklUZlpCUmZUV0piODE4YVRVWEpHbXlfaGdwbVY0SDU2djUtZlplWXRYSm5OZ215cS1pMUM0dm5RRDVCUE5Ba2ktbXc2WWdhMXRaSGFPLVYwOEx4WkdIT0FqVDBETTNET040enRYMzNTRllVdnhUQWZpcDAzU0ZyS2xTYmpsTEZucVhYVjhEeXprTnRTVA?oc=5",
+   "shown": "2025-02-20",
+   "status": "in-library"
+  },
+  {
+   "id": "9be393a3dbe867",
+   "found": "2026-12-28",
+   "source": "news-ar",
+   "sourceName": "Google News (Arabic): Lebanese MoF decisions",
+   "kind": "press",
+   "title": "أكد وزير المالية ياسين جابر أن الدولة اتخذت قراراً واضحاً ومسؤولاً يقوم على حماية الاستقرار الوطني وتأمين استمرارية المرافق العامة والخدمات الأساسية، بالتوازي مع الحفاظ الكامل على حقوق موظفي القطاع العام. وأوضح جابر أن الحكومة واجهت واقعاً مالياً وإنسانياً غير مسبوق نتيجة ا - Lebanon ON",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE92VUdWbENWTUNJLXBpbWx5Wm9QVUZ2UmZHQkl5QzRvc2lNeVUwY0JnSV9MaU9SN3JiUjhuYS1MM0trOEJuaHhrZEF1VWg5Zw?oc=5",
+   "shown": "2026-04-26",
+   "status": "skipped"
+  },
+  {
    "id": "254d116153321e",
    "found": "2026-12-27",
    "source": "news-ar",
@@ -1695,5 +1717,5 @@
    "status": "in-library"
   }
  ],
- "lastRun": "2026-12-27T04:35:59.574Z"
+ "lastRun": "2026-12-28T04:35:58.273Z"
 }
