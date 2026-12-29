@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-28",
+ "asOf": "2026-12-29",
  "laws": [
   {
    "id": "itl",
@@ -1161,6 +1161,17 @@
       "mtv1024"
      ],
      "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1673"
+    },
+    {
+     "type": "notice",
+     "ref": "MoF reminder: Q4 2026 VAT returns",
+     "date": "2026-12-28",
+     "dateLabel": "Dec 2026 (reported 28/12/2026)",
+     "gist": "MoF reminded VAT taxpayers that the legal period for filing Q4 2026 periodic VAT returns and paying the tax due begins on 1/1/2027. Late filers face Customs collecting a 1.5% deposit on the value of each import under Decision 801/1 of 15/9/2026.",
+     "link": "https://dailybeirut.com/en/lebanon-news/ministry-of-finance-urges-taxpayers-to-submit-vat-returns-before-january-2027-de/",
+     "sources": [
+      "dbVatQ4"
+     ]
     }
    ]
   },

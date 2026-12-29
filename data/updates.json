@@ -1,6 +1,28 @@
 {
  "items": [
   {
+   "id": "a294a12baee3ca",
+   "found": "2026-12-29",
+   "source": "news-ar",
+   "sourceName": "Google News (Arabic): Lebanese MoF decisions",
+   "kind": "press",
+   "title": "قرار لوزير المالية بتخفيض غرامات - LBCI Lebanon",
+   "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxQV24wQmNsb19qMGZLM3JPczBtNGJuS1FRUnBmS0FtV3JWSEVFSG5vVC05OWZyMUo0OGVzWDJWYl9CSWFSbkVEcTQtVmF1Z0RCX203VEJWQ3JFbXZodU5RQlRWRkdBdktHOGpDLXRqZTBaTGFTbmFQR2Njc2h0WkU2VmJQSHFwQ0o3eDlWTnI0a1ZreG5QX1VHU0NDMFpRRTZNaERnYTM3eDBGbm9sYzRfRFFkanI5RmVaMlNNVGFBMnNDOGI4X2hKU0dIOGQ5c01vUXhzREJFQnpqMG8xMFh3aU5yXzJxU3VpcXFGX3Q2RWdQendmMjh4LVBaVzFNTzFSZ0d3a3lVOVpmaHZMb1dqaFQ0WGdpQ3dJMTZkTjdyS1pvZ3hRa29JSTVQTkp3eVliVElwQjM0TE9wUXpXMGdyN0E0MXRwWDZyWi1lZjBrd0pGMGY5Vktz?oc=5",
+   "shown": "2025-03-12",
+   "status": "in-library"
+  },
+  {
+   "id": "dfe861c012c317",
+   "found": "2026-12-29",
+   "source": "news-en",
+   "sourceName": "Google News (English): Lebanon Ministry of Finance tax",
+   "kind": "press",
+   "title": "Ministry of Finance Urges Taxpayers to Submit VAT Returns Before January 2027 Deadline - Daily Beirut",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeW55R1JYOUpMaXdXR2cwczRWc0VxaG9CTjRrWm41WjJ5bjRtWWI1Y3ZXZXJweG5HMzdJRlRlQUs5WGIxUi13MnhJMUJSazRsZUYzeXJRdDdWWGdIMG8xMzRvMkx1aXh2VFpXSkcxVVpnWWdaRF95VDJzbHoxRkozQXJOdkRoVUdKdHh6MTZaWmlkNFVrMFhDRFhPYnVhZFpmOXdWTldOQlN3c3NXaFNEWjd3YVhkbVB6YXhKdkV3?oc=5",
+   "shown": "2026-12-28",
+   "status": "in-library"
+  },
+  {
    "id": "baa79a35ed217b",
    "found": "2026-12-28",
    "source": "news-ar",
@@ -1717,5 +1739,5 @@
    "status": "in-library"
   }
  ],
- "lastRun": "2026-12-28T04:35:58.273Z"
+ "lastRun": "2026-12-29T04:36:04.871Z"
 }
