@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-29",
+ "asOf": "2026-12-30",
  "laws": [
   {
    "id": "itl",
@@ -1491,6 +1491,17 @@
       "mofAR"
      ],
      "link": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1611"
+    },
+    {
+     "type": "decision",
+     "ref": "MoF decision on fiscal stamp supply",
+     "date": "2022-12-23",
+     "dateLabel": "Dec 2022 (reported 23/12/2022)",
+     "gist": "To break the monopoly and price manipulation of fiscal stamps, the Finance Minister decided to supply the market the following week with 5 million LBP 1,000 stamps and 5 million LBP 5,000 stamps. The decision number was not given in the report.",
+     "link": "https://nna-leb.gov.lb/ar/news/213878/%D9%82%D8%B1%D8%A7%D8%B1-%D9%84%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A%D8%A9-%D9%85%D9%86%D8%B9%D8%A7-%D9%84%D9%84%D8%A7%D8%AD%D8%AA%D9%83%D8%A7%D8%B1-%D9%88%D8%A7%D9%84%D8%AA%D9%84%D8%A7%D8%B9%D8%A8-%D8%A8%D8%A7%D8%B3%D8%B9%D8%A7%D8%B1%D8%A7%D9%84",
+     "sources": [
+      "nnaStamps2022"
+     ]
     }
    ]
   },
