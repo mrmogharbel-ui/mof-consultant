@@ -1,6 +1,39 @@
 {
  "items": [
   {
+   "id": "01f1e87ca0384c",
+   "found": "2026-12-31",
+   "source": "mof-ar",
+   "sourceName": "MoF homepage (Arabic): decisions, notices, news",
+   "kind": "official",
+   "title": "تعليمات تتعلق بتاريخ بدء تطبيق غرامات المادة 117 مكرر من قانون الإجراءات الضريبية المعدلة بموجب المادة الثامنة عشرة من قانون الموازنة العامة للعام 2026",
+   "url": "https://finance.gov.lb/ar-lb/Pages/Pdf-Preview.aspx?dt=OL1678",
+   "shown": "30 كانون الأول",
+   "status": "in-library"
+  },
+  {
+   "id": "2fe7411e33d27b",
+   "found": "2026-12-31",
+   "source": "news-ar",
+   "sourceName": "Google News (Arabic): Lebanese MoF decisions",
+   "kind": "press",
+   "title": "وزير المالية وقّع قرار صرف 37.5 مليون دولار للبلديات واتحاداتها من عائدات الخلوي لعام 2024 - LBCI Lebanon",
+   "url": "https://news.google.com/rss/articles/CBMixARBVV95cUxPcXd2Qkk2T3k4eFJ3VUtER01sX0NjSkZtc3RNdWFjYXJUQXdZTjFwajc2REdyd0FkbmR0OTNPNmFIQWJ6SWZzVC1BR2JSbnVEcDVHTUFmZGR3SU4wYnZjS2ZjLU9rV013YlFqM05vMHFOZFctdU9wMnhJdXZMLXN2X3NTbmI3bFU0OU9BUXBUamZaNE1ZQXlwYm95SkgyMGFuZnVsN0JQai1RSUplYllrSXN1UjJXM3ZjUkx0RmVPaE1NMzFGb0JxQ1kwd1hyem8zMmpQSWFNRnE5Mk1MWGhXU3VjRWJIOUZrd1VqLWRBRnEwTEMyZjFBb2RuaFZISnFTSEd3dURuZHlhRHNjaXcyM2xIc1J3WUFkNnNEQTQ4T0Yyb1o0aWxsemEzejJHLThSbjdrZUtuRE9JUzlpX2c1NWZRM3FHa3RDMFhWQkVUekhaT293ckJRcG1mUmFEUVIxTVFkUDhIaXlXbEhvTFd6UVg4ZmVQcWp6d203dXBQWWhNOWhxSDhITmJvZDU4U1kzQWQ0OEV2SGdVTWdFVWI0OWd3eDNDWThTOWlnYUZ4OUJYQ0lZSU5qUjF3X2tRdlR4eFdFTkRhMi1vX0x2Wk5PbE9xV1hHbTJ5MjkxWGJYNTJjcGx6c0VTcDFrUzBDdkRBemxVY29adnRQRW0xTG1OMVNyV3o2NWZaZHF5SXhfaEp4NVNCYXRWUTFta25BeUlWMlVYU2RscWdWUFNxaXoyNzBZbDdTbk9FRE9obXpIamNSMTBD?oc=5",
+   "shown": "2025-12-24",
+   "status": "new"
+  },
+  {
+   "id": "bd0229a9c2cdff",
+   "found": "2026-12-31",
+   "source": "news-ar",
+   "sourceName": "Google News (Arabic): Lebanese MoF decisions",
+   "kind": "press",
+   "title": "قرار جديد لوزير المالية - IMLebanon",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5wV3hwbndwLWRGVlJseGNLRWQxOG1Uek1QSkw5NXNSWk16M2RzbjgtSHF0bkl5eWVDeDEteTJ6aUR1ZGdFeU9ZclhpZktENkdIUHBvZi04dnZtVjhEZ1FxTENhTWREUG5t0gFuQVVfeXFMT1dWVUpNZ2k1UG9ENUlkdWczLXZaUVdhQWtzeEV4S3QtSk1Hbnpzd2x4endFbEVXWFJ1cDZzSTRMLWkyY1E3NV9EbFBSLW1BTWIyNFM5MTBJeE96MzhFVi1BR29CamZrenhnbFg5WVE?oc=5",
+   "shown": "2024-10-31",
+   "status": "new"
+  },
+  {
    "id": "6d2687b275ee8d",
    "found": "2026-12-30",
    "source": "news-ar",
@@ -1772,5 +1805,5 @@
    "status": "in-library"
   }
  ],
- "lastRun": "2026-12-30T04:36:11.931Z"
+ "lastRun": "2026-12-31T04:36:06.295Z"
 }
