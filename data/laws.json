@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-31",
+ "asOf": "2027-01-01",
  "laws": [
   {
    "id": "itl",
@@ -1191,6 +1191,17 @@
      "link": "https://dailybeirut.com/en/lebanon-news/ministry-of-finance-urges-taxpayers-to-submit-vat-returns-before-january-2027-de/",
      "sources": [
       "dbVatQ4"
+     ]
+    },
+    {
+     "type": "decision",
+     "ref": "Decision 1154/1",
+     "date": "2026-12-31",
+     "gist": "New settlement of VAT verification and collection fines on assessment documents issued from 16/11/2022, for violations up to 31/12/2026: relative verification fines cut 75%, fixed fines 60%, late-payment fines 65%, if the tax and reduced fines are paid by 29/1/2027 inclusive. Fines under LBP 200,000 (or USD/EUR 3) are excluded, and reductions above LBP 60bn (about USD 667,000) need Cabinet approval.",
+     "link": "https://www.mtv.com.lb/news/1773307",
+     "sources": [
+      "mtv1154",
+      "almodon1154"
      ]
     }
    ]

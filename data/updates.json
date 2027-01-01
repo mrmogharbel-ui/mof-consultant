@@ -1,6 +1,28 @@
 {
  "items": [
   {
+   "id": "6aba2f4fa6409d",
+   "found": "2027-01-01",
+   "source": "news-ar",
+   "sourceName": "Google News (Arabic): Lebanese MoF decisions",
+   "kind": "press",
+   "title": "قرار جديد لوزير المالية بشأن غرامات الـTVA.. اليكم التفاصيل - aljadeed",
+   "url": "https://news.google.com/rss/articles/CBMiogRBVV95cUxOeVg0Y2dvTlhvbXNwSmhEbWdpN3UxVFZVa2VGa0ViWDdsemsxX3gtcFI5VkdvT3pJdXRrSTlDRHpUZjM2Tk90azRrMkZrTGNzLXZTS0lhQ01yTE1mTk01clFRbjdPRWRvMGRVSHQzeTU2aldHOHRTalBDYlFaZHZ2bXctNEdmdjVoc0xTZVlGMWdKZFlWQ1c3TEFrcmh3WHI1QXU0WndzSlY4dENRZmZ1WlA0Yy1XTWU3cmpibkd5U2gxVDFRUm9kbUV3ZW4ySVZ5cWJiSlFwZS01N3c3RlRnUU8zbEVqOS16bUdaQU5vNnRmTWt3ZDAzMEtwX1ZFUTZQZHRSMlJPSW9XVGpWcEVGZm5rd3hLeGhMWC03TEstejFsTDlhcUxEYXdpcFhUUmpEQUhrSi1KSnlWaGZYWmZ3UVZHU2hPT1pqVVlKbnM2VFdYNnBGZVhBWDlvS2pGeHd4MmN5NUc2VDd0T2FOU09uODVQdlJpeHFpRUlZVWEwdGpHVW42UzR5ZGJNa0trdzRZUzRUeTl4aHZ3UGs1NkFlOEgtWlRYQzdoRlVHQmFIdTE3SVJwdG5vZkk4R2NQNWU0X3V0VHRUZEMwU1p3Y24xSi15NkE1bkJTS1dOSEQwWXlKNmtxaXprbGRSRXpjYXhBUWpVV0pFeGEwZ2VOc1hNZlQySmlrZ2ZYRTVJRkdsTXpaQWVRLWpZbDJmR2pub0lGTEE?oc=5",
+   "shown": "2026-12-31",
+   "status": "in-library"
+  },
+  {
+   "id": "7ca5187983c310",
+   "found": "2027-01-01",
+   "source": "news-ar",
+   "sourceName": "Google News (Arabic): Lebanese MoF decisions",
+   "kind": "press",
+   "title": "قراران لوزير المالية يتعلقان بتمديد مهل - Lebanonfiles",
+   "url": "https://news.google.com/rss/articles/CBMi-gNBVV95cUxQRXl2eG1BeTVYYlFVcWlFMVM4b2ZnRGpXLWNLUWE0ajZ4cGFJeHViQ1Z3T1NiOTNHYnBMY0lHMGNXNjZLcjJNamRQbzFCX0oybkRrUTVlVUcwcGM4OU1SMDNyZ3YxeU9GbHI1cElMU1RWem5WWnc0ZXphTmFFZG1yaWk3UTZlUE1IY3l3WnhVVkJvQkZUQ0F6aFhETHkxcjV3QmVIZlF6NlFuV0pIdkt4QWJvZEQxUlNxb3RlVVlsbURGN0xNVFJ2QkN5YmZKX1J3Z1JwcHdrY3FhNlNzcG9RTlFmUDJfOUticElNZ0dGMzUtQjdlZFpuQ2RUUnBfWmJibzhvTWliTzNpal9xOHBVQWpoV29KZHZfc1ZDVVU3SGxHMjdna0tZNFJJdTZKckFBQU5PUEJVaWkwSmpLWVdzN2ZFZ2E4MjVOZERpSlFxRHVEMW1QRlhoRzRLRXhzZEJxWHlTZVNnRlJtRHFCclJkcTQzbUhCS0R0N1puQV9oZXZXUFAwbmxBdVlvUjZXQzd5RXVmZ2ZEOE5NamRoR1htVkRBUnB5eEhxWUgtU216a2Y2Q2NOcE15eUIzdzFLekJyOVJ2NjRIamFINEV5MHFCTEY5dGR0c0ZqQnFpVjdubVlMczROWDMzV1ZrLUF1b2pnOUM4aWdRWmNKZw?oc=5",
+   "shown": "2026-02-27",
+   "status": "in-library"
+  },
+  {
    "id": "01f1e87ca0384c",
    "found": "2026-12-31",
    "source": "mof-ar",
@@ -1805,5 +1827,5 @@
    "status": "in-library"
   }
  ],
- "lastRun": "2026-12-31T04:36:06.295Z"
+ "lastRun": "2027-01-01T04:36:06.898Z"
 }

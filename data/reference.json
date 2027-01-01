@@ -372,6 +372,13 @@
    "base": true
   },
   {
+   "date": "2027-01-29",
+   "what": "Last day to settle VAT verification and collection fines with the Decision 1154/1 reductions (75% / 60% / 65%)",
+   "basis": "Decision 1154/1",
+   "link": "https://www.mtv.com.lb/news/1773307",
+   "base": false
+  },
+  {
    "date": "2027-01-31",
    "what": "VAT return Q4 2026 (one month after the quarter)",
    "basis": "Law 40/2026",
