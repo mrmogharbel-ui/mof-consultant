@@ -1,6 +1,28 @@
 {
  "items": [
   {
+   "id": "93ba1f2bbfc70e",
+   "found": "2027-01-02",
+   "source": "news-ar",
+   "sourceName": "Google News (Arabic): Lebanese MoF decisions",
+   "kind": "press",
+   "title": "للمتضررين من الاعتداءات الإسرائيلية.. قرار لوزير المالية - aljadeed",
+   "url": "https://news.google.com/rss/articles/CBMiqwRBVV95cUxQVktxMlZpYWNURVM5b3Z0SUtZUDFIM0Jud3JNS0Q2aHdpZUpfcGlXR0htU3pwNFF0ZXZ5QklRS19iZWpTOVlQWkdlVWxNTWZFVkozcTd3UGNEQXZ0U1BPeUlmZ2Q0Z2VjME1QTDlpa3Z0ZUNjRHpnaTNQWVJyU0lSUkhuenZaQ0pkT0hDR01iN29JQW5wTzk5cmg2RzJPTHFmTlUxSVROaFRrcVRTczMxWnF3bTVydmxPTGVtaWs0ck9yTC1nZDc5YmlPaTBFQURUY3RYX09UTFR5dS1ZcXhvSUljMWJWOHdPaWN3M2g2Y2E2SlpTNzh3TFYyLUNVak5qdUh3d25ScTd0bzgtYmtnUFlSWUM5b1NxdEFNeVJkaVdNR0Npd3Z4UWhRQURPd0s0SE9DUEFLb2JMekN6WEN6SS1vS2IwWWpSRFJ1cnYtN3J2Skxtc21Yb3FkX0hRdDNvdkpqQmUwZVNSdmZQWC0zc3RuMG42dXNMZDdsTXI1VnBHbi1LY0szOW9LWnA3TU5qTU5mMFREeU9LYmtiLWFQdUhqSW10M3BGYV9BWmt3ZmJKUDRXUXl6aV9HZ3ZXOFY5Z1plaWhiMjJ5b25OTFB3WkpZZmJwaTh4eHNzT1A0SFpyZGVTLVdYcTdOVjAxeU1yb2o4NW9EYU94bGhsREpWVFF1TlM1dEVKVFJ2b0hvY3hKdEh3d0xiLUlEZUdYdHRkMHNLWDl3Q0VKR28?oc=5",
+   "shown": "2026-12-09",
+   "status": "new"
+  },
+  {
+   "id": "26500ecba6e66b",
+   "found": "2027-01-02",
+   "source": "news-en",
+   "sourceName": "Google News (English): Lebanon Ministry of Finance tax",
+   "kind": "press",
+   "title": "UAE Ministry of Finance updates the Tax Procedures and Administrative Penalties for tax non-compliance as per April 2026 - Deloitte",
+   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOOXNmQ3J2aUFqMDdGVWRta1VEOExvdzM2eW5QdkNPVlRZTmVhSFZNOG5ULUVFT2dyWEZsWWFLOHdEbkRFVHBRWWtocVdhOHVNelNMTlZvd1pvbm9YLUZtcTlFTXM4YjRtYllFTkp5OVdZb0pCRDBlNXdmcFZSSG9PUFhveGF4UWp5M1pmS041aGh1RURybHhHWG9tS3VGajVoMDRZeHdha2JrSlJSZ0REUGdJX1JpTjJadmphYTFBRTBvYXZXdGNsSHJxcXF6U1VBcm9XWmxnRXZlZGMzYklMakVtNjN3U2VHLU16Y3AybTZycnQ2S1o4NTVzRW0wRm5LQVRmSzl6TnNxaVJ6cEZGblVaYnc?oc=5",
+   "shown": "2026-04-20",
+   "status": "skipped"
+  },
+  {
    "id": "6aba2f4fa6409d",
    "found": "2027-01-01",
    "source": "news-ar",
@@ -1827,5 +1849,5 @@
    "status": "in-library"
   }
  ],
- "lastRun": "2027-01-01T04:36:06.898Z"
+ "lastRun": "2027-01-02T04:37:36.675Z"
 }
